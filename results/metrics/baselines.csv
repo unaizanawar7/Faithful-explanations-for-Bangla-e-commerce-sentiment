@@ -1,0 +1,2 @@
+model,seed,C,dev_macro_f1,test_accuracy,test_macro_f1,n_test
+tfidf_lr,42,10,0.9148,0.9224,0.9223,1301
