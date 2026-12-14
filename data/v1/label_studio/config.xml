@@ -1,0 +1,16 @@
+<View>
+  <Header value="Given label: $label" size="4"/>
+  <Header value="Highlight every word that supports this label (see the guidelines). Never change the label." size="6"/>
+  <Labels name="rationale" toName="text" showInline="true">
+    <Label value="Key word" background="#FFD54F"/>
+  </Labels>
+  <Text name="text" value="$text" granularity="word"/>
+  <Header value="Flags: tick all that apply" size="5"/>
+  <Choices name="flags" toName="text" choice="multiple" showInline="true">
+    <Choice value="Mixed sentiment"/>
+    <Choice value="Negation"/>
+    <Choice value="Sarcasm"/>
+    <Choice value="Reads machine-translated"/>
+    <Choice value="Label looks wrong"/>
+  </Choices>
+</View>

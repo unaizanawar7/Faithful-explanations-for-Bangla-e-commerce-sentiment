@@ -1,0 +1,222 @@
+{
+  "Negative": [
+    {
+      "id": "bec01877",
+      "sentence": "পিষনটি খুব সূক্ষ্ম ছিল ফলে একটি তিক্ত এবং অতিরিক্ত নিষ্কাশিত চোলাই ছিল",
+      "english": "The grind was too fine resulting in a bitter and overextracted brew"
+    },
+    {
+      "id": "bec05550",
+      "sentence": "খারাপভাবে সম্পাদিত নকশা বিশ্রী হ্যান্ডলিং নেতৃত্বে",
+      "english": "Poorly executed design leads to awkward handling"
+    },
+    {
+      "id": "bec04032",
+      "sentence": "সুগন্ধযুক্ত শ্যাম্পু চুলের স্বাস্থ্যের উপর বিরূপ প্রভাব ফেলে",
+      "english": "Scented shampoos adversely affect hair health"
+    },
+    {
+      "id": "bec07844",
+      "sentence": "পর্দায় একটি লক্ষণীয় নীল আভা ছিল বিকৃত রঙের সঠিকতা",
+      "english": "A noticeable blue tint on the screen was distorted color accuracy"
+    },
+    {
+      "id": "bec03144",
+      "sentence": "কার্ল ক্রিম আমার কার্লগুলিকে সংজ্ঞায়িত করেনি সেগুলিকে ফ্রিজি এবং অনির্ধারিত রেখে গেছে",
+      "english": "The curl cream didn't define my curls leaving them frizzy and undefined"
+    },
+    {
+      "id": "bec03580",
+      "sentence": "উদ্ভিজ্জ ক্রিস্পার ফল বেশি দিন তাজা রাখে না যা অকালে নষ্ট হয়ে যায়",
+      "english": "Vegetable crisper does not keep fruit fresh for long which spoils prematurely"
+    },
+    {
+      "id": "bec01849",
+      "sentence": "গঠনের অভাবে পোশাকটি শরীরে আকারহীন দেখায়",
+      "english": "The dress looks shapeless on the body due to the lack of structure"
+    },
+    {
+      "id": "bec08638",
+      "sentence": "ফুট ক্রিমটিতে একটি শক্তিশালী ঔষধি গন্ধ রয়েছে যা প্রয়োগের পরে দীর্ঘ সময় ধরে থাকে এটি ব্যবহারে অপ্রীতিকর করে তোলে",
+      "english": "The foot cream has a strong medicinal smell that lingers long after application making it unpleasant to use"
+    }
+  ],
+  "Neutral": [
+    {
+      "id": "bec07014",
+      "sentence": "অতিরিক্ত ব্যবহারে ত্বকের জ্বালা হতে পারে",
+      "english": "Overuse may cause skin irritation"
+    },
+    {
+      "id": "bec04857",
+      "sentence": "পণ্যটি খুব ভালো কাজ করে না মাঝারি মানের",
+      "english": "The product does not work very well and is of average quality"
+    },
+    {
+      "id": "bec04684",
+      "sentence": "ইকো মোড থাকার কথা",
+      "english": "Eco mode is supposed to be there"
+    },
+    {
+      "id": "bec07785",
+      "sentence": "শীতল তবে ব্যতিক্রমী নয়",
+      "english": "Cool but not exceptional"
+    },
+    {
+      "id": "bec06660",
+      "sentence": "পুঁতি তৈরির কিটের আনুষঙ্গিক পাসযোগ্য",
+      "english": "Accessories for bead making kits are passable"
+    },
+    {
+      "id": "bec00426",
+      "sentence": "তাই মূল্য কার্যকারিতা সীমিত হতে পারে",
+      "english": "Hence price effectiveness may be limited"
+    },
+    {
+      "id": "bec05825",
+      "sentence": "টুথপেস্টের গন্ধ কিছুটা মৃদু",
+      "english": "The smell of the toothpaste is mild"
+    },
+    {
+      "id": "bec03914",
+      "sentence": "ব্যবহার করার সময় নড়াচড়া করলে পানি সরে যায়",
+      "english": "Movement during use will drain the water"
+    }
+  ],
+  "Positive": [
+    {
+      "id": "bec02093",
+      "sentence": "খেতে খেতে কখন যে শেষ হয়ে যায় টের পাই না",
+      "english": "I don't feel when it ends when I eat"
+    },
+    {
+      "id": "bec01898",
+      "sentence": "বিউটি সোপটি ত্বকের আর্দ্রতা ধরে রাখে",
+      "english": "The beauty soap retains moisture in the skin"
+    },
+    {
+      "id": "bec06664",
+      "sentence": "মোবাইলটির ফেস আইডি অত্যন্ত কার্যকর",
+      "english": "Face ID of the mobile is very effective"
+    },
+    {
+      "id": "bec07247",
+      "sentence": "প্রতিটি ড্রয়ার ও ক্যাবিনেট মসৃণভাবে খোলে ও বন্ধ হয়",
+      "english": "Every drawer and cabinet opens and closes smoothly"
+    },
+    {
+      "id": "bec02686",
+      "sentence": "সানভেজা ম্যাকবুক প্রো চার্জার একটি বাজেটে একটি গেমচেঞ্জার",
+      "english": "The Sanveza MacBook Pro Charger is a gamechanger on a budget"
+    },
+    {
+      "id": "bec08155",
+      "sentence": "মেকআপ কিটটির আকার খুবই কমপ্যাক্ট",
+      "english": "The size of the makeup kit is very compact"
+    },
+    {
+      "id": "bec00832",
+      "sentence": "শিশুটি প্রতিদিন সকালে দুধ খায়",
+      "english": "The child takes milk every morning"
+    },
+    {
+      "id": "bec01211",
+      "sentence": "দীর্ঘস্থায়ী হওয়ায় পরিবেশবান্ধব",
+      "english": "Eco-friendly as it lasts longer"
+    }
+  ],
+  "neutral_with_contrast": [
+    {
+      "id": "bec01269",
+      "sentence": "স্বাদ ঠিক তবে কিছুটা ভারী",
+      "english": "The taste is ok but a bit heavy"
+    },
+    {
+      "id": "bec03594",
+      "sentence": "স্মার্ট ফ্লাওয়ার পটটি গাছকে পানি দেয় তবে অ্যাপ ব্যবহার জটিল",
+      "english": "The smart flower pot waters the plants but the app is complicated to use"
+    },
+    {
+      "id": "bec02424",
+      "sentence": "ফ্রেশ ব্রেথের জন্য এটি বেশ কার্যকর তবে মাঝে মাঝে অতিরিক্ত মেন্টলের কারণে অস্বস্তি হয়",
+      "english": "It is quite effective for fresh breath but sometimes the excess menthol causes discomfort"
+    },
+    {
+      "id": "bec01890",
+      "sentence": "লুকটা ভালো কিন্তু রঙ তেমনটা নয়",
+      "english": "The look is good but the color is not"
+    },
+    {
+      "id": "bec01200",
+      "sentence": "ডিজাইন ভালো তবে সাইজ বড় এসেছে",
+      "english": "The design is good but the size is big"
+    },
+    {
+      "id": "bec04998",
+      "sentence": "আঁচড় ফেলে না তবে পালিশ করে না",
+      "english": "Does not scratch but does not polish"
+    },
+    {
+      "id": "bec02266",
+      "sentence": "সহজে স্টোর করা যায় তবে জায়গা বেশি লাগে",
+      "english": "Easy to store but takes up space"
+    },
+    {
+      "id": "bec06953",
+      "sentence": "হ্যাঁ এটি ইংরেজিতে কাজ করবে তবে সামঞ্জস্যের সমস্যা থাকতে পারে",
+      "english": "Yes it will work in English but may have compatibility issues"
+    }
+  ],
+  "latin_containing": [
+    {
+      "id": "bec00364",
+      "label": "Neutral",
+      "sentence": "দাম অনুযায়ী ভালো তবে পানীয়টি কিছুটা বেশি গা dark ়"
+    },
+    {
+      "id": "bec00612",
+      "label": "Negative",
+      "sentence": "seams খারাপভাবে চাঙ্গা এবং ছিঁড়ে প্রবণ হয়"
+    },
+    {
+      "id": "bec01216",
+      "label": "Positive",
+      "sentence": "খুব মুগ্ধদারুণ কাজ করে out of দাওয়া যায়"
+    },
+    {
+      "id": "bec01237",
+      "label": "Negative",
+      "sentence": "একটি অপ্রীতিকর রাসায়নিক গন্ধ সঙ্গে একটি প্রাপ্ত subpar উপকরণ এবং দরিদ্র উত্পাদন প্রক্রিয়া ইঙ্গিত"
+    },
+    {
+      "id": "bec03130",
+      "label": "Neutral",
+      "sentence": "BPAমুক্ত প্লাস্টিক ব্যবহার করা হয়েছে যা স্বাস্থ্যকর তবে বোতলটি স্বচ্ছ নয় অস্বচ্ছ"
+    },
+    {
+      "id": "bec03188",
+      "label": "Negative",
+      "sentence": "বিছানা ফ্রেম খারাপভাবে নির্মিত দুর্বল জয়েন্টগুলোতে যে সামান্য নড়াচড়া সঙ্গে জোরে creak সঙ্গে"
+    },
+    {
+      "id": "bec03645",
+      "label": "Negative",
+      "sentence": "একটি অগোছালো ব্যাপার ঢালা ড্রিবলিং spout তৈরি"
+    },
+    {
+      "id": "bec03724",
+      "label": "Negative",
+      "sentence": "কুয়াশা একটি ত্রুটিপূর্ণ স্প্রেয়ার ছিল যা সর্বত্র squirted"
+    },
+    {
+      "id": "bec03944",
+      "label": "Positive",
+      "sentence": "Tk হিসাবে ভালোই খারাপ বলার কোনো উপায় ই নাই প্যাকেজিং ও ভালো প্যাকেজিং এ out of দাওয়া যায়"
+    },
+    {
+      "id": "bec04185",
+      "label": "Negative",
+      "sentence": "দীর্ঘায়িত aftertaste প্রভাবিত পানীয় উপভোগ"
+    }
+  ]
+}

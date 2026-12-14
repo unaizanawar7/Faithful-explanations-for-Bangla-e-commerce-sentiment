@@ -1,0 +1,135 @@
+{
+  "source_file": "BanglaEcomReviewCorpus.xlsx",
+  "rows_in_file": 8685,
+  "missing": {
+    "sentence_raw": 0,
+    "label_raw": 0,
+    "english": 0
+  },
+  "raw_label_values": {
+    "Positive": 3012,
+    "Negative": 2881,
+    "Neutral": 2792
+  },
+  "rows_after_dropping_empty": 8685,
+  "label_counts": {
+    "Positive": 3012,
+    "Negative": 2881,
+    "Neutral": 2792
+  },
+  "words_per_review": {
+    "min": 1,
+    "p25": 6.0,
+    "median": 7.0,
+    "mean": 8.06,
+    "p75": 10.0,
+    "p95": 15.0,
+    "max": 34
+  },
+  "words_per_review_by_label": {
+    "Negative": {
+      "min": 1,
+      "p25": 7.0,
+      "median": 10.0,
+      "mean": 10.0,
+      "p75": 12.0,
+      "p95": 16.0,
+      "max": 34
+    },
+    "Neutral": {
+      "min": 2,
+      "p25": 5.0,
+      "median": 7.0,
+      "mean": 7.05,
+      "p75": 9.0,
+      "p95": 11.0,
+      "max": 17
+    },
+    "Positive": {
+      "min": 1,
+      "p25": 5.0,
+      "median": 6.0,
+      "mean": 7.15,
+      "p75": 8.0,
+      "p95": 14.0,
+      "max": 23
+    }
+  },
+  "chars_per_review": {
+    "min": 6,
+    "p25": 34.0,
+    "median": 45.0,
+    "mean": 50.0,
+    "p75": 62.0,
+    "p95": 93.0,
+    "max": 249
+  },
+  "reviews_under_3_words": 107,
+  "script_mix": {
+    "Bangla only": 8669,
+    "Bangla + Latin mixed": 16
+  },
+  "with_emoji": 0,
+  "with_zero_width_joiner_chars": 0,
+  "with_negator_by_label_pct": {
+    "Negative": 13.8,
+    "Neutral": 26.2,
+    "Positive": 6.0
+  },
+  "with_contrast_word_by_label_pct": {
+    "Negative": 1.2,
+    "Neutral": 47.1,
+    "Positive": 0.8
+  },
+  "english_translation_present": 8685,
+  "rows_in_exact_duplicate_groups": 0,
+  "rows_in_duplicate_groups_after_normalising": 24,
+  "duplicate_groups": 12,
+  "duplicate_groups_with_conflicting_labels": 0,
+  "dropped_conflicting_label_rows": 0,
+  "dropped_duplicate_rows": 12,
+  "rows_after_dedupe": 8673,
+  "label_counts_after_dedupe": {
+    "Positive": 3007,
+    "Negative": 2876,
+    "Neutral": 2790
+  },
+  "split_sizes": {
+    "train": 6071,
+    "dev": 1301,
+    "test": 1301
+  },
+  "split_label_counts": {
+    "train": {
+      "Positive": 2105,
+      "Negative": 2013,
+      "Neutral": 1953
+    },
+    "dev": {
+      "Positive": 451,
+      "Negative": 432,
+      "Neutral": 418
+    },
+    "test": {
+      "Positive": 451,
+      "Negative": 431,
+      "Neutral": 419
+    }
+  },
+  "key_overlap_between_splits": {
+    "train_dev": 0,
+    "train_test": 0,
+    "dev_test": 0
+  },
+  "pilot_label_counts": {
+    "Positive": 35,
+    "Negative": 33,
+    "Neutral": 32
+  },
+  "annotation_label_counts": {
+    "Positive": 347,
+    "Negative": 331,
+    "Neutral": 322
+  },
+  "pilot_ids_in_test": 0
+}

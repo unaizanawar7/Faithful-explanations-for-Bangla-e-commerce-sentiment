@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Secrets: API keys never go in the repo
+.env
+*.env
+*api_key*
+*apikey*
+
+# Model weights and checkpoints (keep these on Kaggle or Drive)
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+checkpoints/
+models/
+wandb/
+
+# OS and editor files
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
