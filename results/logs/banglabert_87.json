@@ -1,0 +1,71 @@
+{
+  "model": "banglabert",
+  "hf_name": "csebuetnlp/banglabert",
+  "seed": 87,
+  "normalizer": true,
+  "smoke_test": false,
+  "hparams": {
+    "lr": 2e-05,
+    "batch_size": 32,
+    "max_length": 128,
+    "max_epochs": 5,
+    "patience": 2,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.1
+  },
+  "max_grad_norm": 1.0,
+  "n": {
+    "train": 6071,
+    "dev": 1301,
+    "test": 1301
+  },
+  "truncated": {
+    "train": 0,
+    "dev": 0,
+    "test": 0
+  },
+  "epochs_run": 5,
+  "best_epoch": 5,
+  "dev_macro_f1": 0.9512,
+  "test_accuracy": 0.9577,
+  "test_macro_f1": 0.9576,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.6521,
+      "dev_accuracy": 0.9301,
+      "dev_macro_f1": 0.9298
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.1849,
+      "dev_accuracy": 0.9477,
+      "dev_macro_f1": 0.9475
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.1052,
+      "dev_accuracy": 0.9516,
+      "dev_macro_f1": 0.9511
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.0734,
+      "dev_accuracy": 0.9493,
+      "dev_macro_f1": 0.9489
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.0516,
+      "dev_accuracy": 0.9516,
+      "dev_macro_f1": 0.9512
+    }
+  ],
+  "minutes": 1.5,
+  "gpu": "Tesla T4",
+  "versions": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "transformers": "5.20.2"
+  }
+}

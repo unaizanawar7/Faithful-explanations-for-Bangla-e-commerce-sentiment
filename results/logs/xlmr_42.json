@@ -61,7 +61,7 @@
       "dev_macro_f1": 0.9297
     }
   ],
-  "minutes": 3.1,
+  "minutes": 3.2,
   "gpu": "Tesla T4",
   "versions": {
     "python": "3.13.16",
