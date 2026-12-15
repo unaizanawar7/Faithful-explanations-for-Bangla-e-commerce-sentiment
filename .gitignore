@@ -22,6 +22,9 @@ checkpoints/
 models/
 wandb/
 
+# Upload bundle for the Kaggle dataset (scripts/make_kaggle_bundle.py)
+kaggle_bundle.zip
+
 # OS and editor files
 Thumbs.db
 desktop.ini

@@ -53,8 +53,8 @@ Every explanation ends up as one importance score per word, where word *i* is th
 | --- | --- | --- |
 | LIME | Encoders | Perturbs whole words (500 samples, fixed seed); the word weights are the scores |
 | SHAP (Partition explainer) | Encoders | Text masker splitting on whitespace, so features are words |
-| Integrated Gradients | Encoders, including 8-bit and 4-bit | 50 steps from a \[PAD\] baseline; subword scores are summed into their word |
-| Random baseline | Every model | Uniform random scores, averaged over 5 draws |
+| Integrated Gradients | Encoders, including 8-bit and 4-bit | 50 steps from a \[PAD\] baseline, or 200 if the completeness error averages more than 5% of the score gap; subword scores are summed into their word |
+| Random baseline | Every model | Uniform random scores; every metric is averaged over 5 random draws |
 | Extractive self-explanation | LLMs | The ranked key words: rank 1 gets the highest score; words not named get 0 |
 | Counterfactual self-explanation | LLMs | Not a word score; tested directly: does the model's own edit flip its label? |
 
@@ -120,7 +120,7 @@ All code follows these conventions so that every number in the paper traces back
 | BanglaBERT input | Apply the BanglaBERT normalizer to each token, then join with spaces; assert the token count is unchanged |
 | Seeds | 13, 42 and 87 for training; 42 for LIME, SHAP and any sampling |
 | Predictions | `results/predictions/<model>_<seed>.jsonl`: id, predicted label, three probabilities |
-| Word scores | `results/attributions/<model>_<seed>_<method>.jsonl`: id, predicted label, one score per word |
+| Word scores | `results/attributions/<model>_<seed>_<method>_<review_set>.jsonl`: id, predicted label, one score per word |
 | LLM outputs | `results/llm/<model>_<setting>.jsonl`: id, raw answer, parsed label, key words, counterfactual, parse status |
 | Metrics | `results/metrics/<metric>.csv`, one row per model, seed and method |
 | Human marks | Excel marking workbooks, converted to Label Studio-style JSON by scripts/excel\_to\_labelstudio.py, in `annotations/pilot/` and `annotations/main/`; a 1 typed under word i marks word i |
@@ -133,6 +133,7 @@ All code follows these conventions so that every number in the paper traces back
 
 | Date | Change | Reason |
 | --- | --- | --- |
+| 15 Dec 2026 | Integrated Gradients rises from 50 to 200 steps if its completeness error averages more than 5% of the score gap; random-baseline metrics are averaged over 5 draws; attribution files carry the review set in their name | Settled from the code review of the explanation notebook, before any real results |
 | 15 Dec 2026 | RQ4 compression fixed as 8-bit and 4-bit post-training quantization | Quantization is one of the methods in the supervisor's 2025 CMES paper; it needs no retraining and keeps gradients for Integrated Gradients |
 | 15 Dec 2026 | Target venue: a Q1 journal directly, with no workshop paper first | Decided by the project lead |
 | 14 Dec 2026 | Second dataset changed from BECS to EComReviews-BD | The main corpus has almost no Banglish; EComReviews-BD keeps Banglish and English as written |

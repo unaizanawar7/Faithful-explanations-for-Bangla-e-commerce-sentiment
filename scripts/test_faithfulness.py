@@ -159,6 +159,19 @@ def test_subwords_to_words():
     assert np.allclose(scores, [0.6, 0.4, 0.5])         # special tokens' 9s are dropped
 
 
+def test_ig_error_share():
+    # mean |error| = 0.06, mean |gap| = 1.0; signs do not matter
+    assert close(F.ig_error_share([0.1, -0.02], [1.0, -1.0]), 0.06)
+    assert F.ig_error_share([0.1, -0.02], [1.0, -1.0]) > 0.05      # above 5%: rerun with 200 steps
+    assert F.ig_error_share([0.01, 0.01], [0.5, -0.5]) < 0.05      # 0.02: keep 50 steps
+    assert close(F.ig_error_share([0.0, 0.0, 0.09], [1.0, 1.0, 1.0]), 0.03)   # a mean, not a median (0)
+    # pooled, not per review: the per-review shares are 1.0 and 0.02 (mean 0.51), but
+    # mean |error| / mean |gap| = 0.0105 / 0.5005, about 0.021
+    assert close(F.ig_error_share([0.001, 0.02], [0.001, 1.0]), 0.0105 / 0.5005)
+    assert F.ig_error_share([0.0, 0.0], [0.0, 0.0]) == 0.0
+    assert F.ig_error_share([0.1], [0.0]) == float("inf")
+
+
 def test_bootstrap_ci():
     assert F.bootstrap_ci([0.25] * 10) == (0.25, 0.25)
     v = np.r_[np.zeros(50), np.ones(50)]

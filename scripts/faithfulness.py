@@ -15,6 +15,10 @@ A word is removed by deleting it ("delete") or by putting the model's mask token
 place, one mask token per word ("mask"). An explanation with several score draws (the
 random baseline) gets every metric averaged over its draws.
 
+Integrated Gradients is checked by completeness: a review's word scores should add up to its
+score gap p(y | x) - p(y | baseline). ig_error_share gives the mean error over a run's reviews
+as a share of the mean gap; the protocol uses 200 steps instead of 50 when it is above 5%.
+
 Command line:
     python scripts/faithfulness.py summarize <review_set>
 rebuilds results/metrics/faithfulness_<review_set>.csv from every per-review file in
@@ -172,6 +176,18 @@ def sum_into_words(subword_scores, words_of_subwords, n_words):
         if w is not None:
             scores[w] += value
     return scores
+
+
+def ig_error_share(errors, gaps):
+    """Integrated Gradients' completeness error as a share of the score gap, over a set of reviews:
+    mean |error| / mean |gap|. Per review, gap = p(y | x) - p(y | baseline) and error = the sum of
+    the word scores - gap. Pooling over reviews before dividing keeps a review whose gap is
+    close to zero from deciding the result on its own."""
+    errors = np.abs(np.asarray(errors, dtype=float))
+    gaps = np.abs(np.asarray(gaps, dtype=float))
+    if gaps.mean() == 0:
+        return 0.0 if errors.mean() == 0 else float("inf")
+    return float(errors.mean() / gaps.mean())
 
 
 # ---------------------------------------------------------------- summaries
