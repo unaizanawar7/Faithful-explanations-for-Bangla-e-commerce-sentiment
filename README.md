@@ -11,10 +11,10 @@ When an AI model labels a Bangla product review as positive, negative or neutral
 | Path | Contents |
 | --- | --- |
 | `data/raw/` | The original BanglaEcomReviewCorpus v2 spreadsheet (source and license in `SOURCE.md`) |
-| `data/v1/` | Frozen train/dev/test splits, the pilot and annotation sets, Label Studio files, the data audit |
+| `data/v1/` | Frozen train/dev/test splits, the pilot and annotation sets, the Excel marking workbook, the data audit |
 | `scripts/` | Data preparation now; training, explanation and evaluation code as it is written |
 | `notebooks/` | Kaggle and Colab notebooks for the GPU runs |
-| `annotations/pilot/`, `annotations/main/` | Label Studio exports from the human markers |
+| `annotations/pilot/`, `annotations/main/` | Filled marking workbooks from the human markers, and their JSON conversions |
 | `results/` | Predictions, attribution scores and metric tables |
 | `docs/` | Annotation guidelines, the evaluation protocol and notes |
 | `paper/` | The paper draft and its figures |

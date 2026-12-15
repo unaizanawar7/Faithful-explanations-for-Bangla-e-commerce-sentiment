@@ -204,7 +204,7 @@ def main(folder, set_path, out_path):
 
     def add(scope, statistic, a, b, value, lo=np.nan, hi=np.nan, n_reviews=None, n_units=None):
         rows.append(dict(scope=scope, statistic=statistic, marker_a=a, marker_b=b,
-                         value=round(float(value), 4), ci_low=round(float(lo), 4), ci_high=round(float(hi), 4),
+                         value=float(value), ci_low=float(lo), ci_high=float(hi),
                          n_reviews=n_reviews, n_units=n_units))
 
     for scope in ["all"] + LABELS:
@@ -235,7 +235,8 @@ def main(folder, set_path, out_path):
 
     table = pd.DataFrame(rows).astype({"n_reviews": "Int64", "n_units": "Int64"})
     out_path.parent.mkdir(parents=True, exist_ok=True)
-    table.to_csv(out_path, index=False, encoding="utf-8")
+    # Round once, on writing; the printed report rounds the unrounded values (no double rounding)
+    table.round({"value": 4, "ci_low": 4, "ci_high": 4}).to_csv(out_path, index=False, encoding="utf-8")
     report(folder, set_path, reviews, ids, markers, marks, table, notes, out_path)
 
 

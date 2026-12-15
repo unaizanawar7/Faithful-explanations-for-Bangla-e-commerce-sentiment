@@ -2,7 +2,8 @@
 
 Covers plan tasks 1.4 (data audit) and 1.6 (frozen preprocessing + split),
 and prepares the pilot set (100 dev items) and the annotation set
-(1,000 test items) plus Label Studio import files.
+(1,000 test items). The Excel marking workbooks are built from these by
+scripts/make_marking_workbook.py.
 
 Usage:
     python prepare_data.py <path/to/BanglaEcomReviewCorpus.xlsx> <output_dir>
@@ -11,7 +12,7 @@ Design decisions (keep in sync with the protocol):
 - Text is Unicode NFC-normalised, whitespace-collapsed, and punctuation and
   emojis are split off as their own tokens. `text` is the tokens joined by
   single spaces, so word i is always the i-th whitespace token. Models,
-  explainers, Label Studio and the metrics all use this same `text`.
+  explainers, the marking workbooks and the metrics all use this same `text`.
 - The BanglaBERT normaliser (csebuetnlp/normalizer) is NOT applied here. It is
   applied at model-input time in the training notebook, which must check that
   it leaves the number of tokens unchanged.
@@ -92,7 +93,6 @@ def main(src, out):
     out = Path(out)
     (out / "splits").mkdir(parents=True, exist_ok=True)
     (out / "annotation").mkdir(parents=True, exist_ok=True)
-    (out / "label_studio").mkdir(parents=True, exist_ok=True)
 
     df = pd.read_excel(src, sheet_name=0)
     df = df.rename(columns={"Sentence": "sentence_raw", "Sentiment": "label_raw",
@@ -199,11 +199,6 @@ def main(src, out):
         part[cols].to_json(out / "annotation" / f"{name}.jsonl", orient="records", lines=True, force_ascii=False)
         part[["id", "label", "text", "english"]].to_csv(
             out / "annotation" / f"{name}.csv", index=False, encoding="utf-8-sig")
-        # Label Studio import: annotators see the text and the given label, not the English
-        tasks = [{"data": {"review_id": r.id, "text": r.text, "label": r.label}}
-                 for r in part.sample(frac=1, random_state=SEED).itertuples()]
-        (out / "label_studio" / f"{name}_tasks.json").write_text(
-            json.dumps(tasks, ensure_ascii=False, indent=1), encoding="utf-8")
     audit["pilot_label_counts"] = {k: int(v) for k, v in pilot["label"].value_counts().items()}
     audit["annotation_label_counts"] = {k: int(v) for k, v in ann["label"].value_counts().items()}
     audit["pilot_ids_in_test"] = len(set(pilot["id"]) & set(test["id"]))

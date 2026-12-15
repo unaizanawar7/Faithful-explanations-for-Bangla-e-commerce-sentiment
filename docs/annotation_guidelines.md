@@ -12,14 +12,14 @@ All examples below are real reviews from the dataset's dev split; none of them i
 
 ## What you see and what you do
 
-Each item in Label Studio shows one review, split into words, with the label it already has: Positive, Negative or Neutral.
+Each marker gets an Excel file. On its Mark tab, every review takes two rows: a grey row with the review's words, one per cell, and a white row underneath for your marks. Column C shows the label the review already has.
 
 1. Read the whole review once before marking anything.
-2. Click every word that supports the given label. The rules below say which words count.
-3. Tick any of the five flags that apply.
-4. Submit and move to the next review.
+2. Type 1 under every word that supports the given label; the word turns yellow. The rules below say which words count.
+3. Type 1 in any of the five flag columns that apply.
+4. If nothing should be marked, type 1 under Nothing to mark. A green tick under Done shows the review is finished.
 
-You never change the label or the review text. If you disagree with the label, tick **Label looks wrong** and carry on.
+You never change the words, the label or the order of the rows. If you disagree with the label, type 1 under **Label looks wrong** and carry on.
 
 ## Marking rules
 
@@ -97,5 +97,6 @@ These rules are first guesses. The pilot on 16 December tests them, and the rule
 
 | Version | Date | Change |
 | --- | --- | --- |
+| v1.2 | 15 Dec 2026 | Marking moves from Label Studio to an Excel workbook |
 | v1.1 | 14 Dec 2026 | Rules for mixed Neutral reviews, machine-translated text and punctuation; real examples; emoji rule and Banglish flag removed |
 | v1 | 14 Dec 2026 | First draft for the pilot |

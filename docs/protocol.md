@@ -41,7 +41,7 @@ Two fine-tuned encoders, one classical baseline and two LLMs are compared; Bangl
 | XLM-R base (xlm-roberta-base) | Same settings, no normalizer | 13, 42, 87 |
 | Qwen3-8B (open) | 4-bit on a free Kaggle T4, thinking mode off, greedy decoding; zero-shot and 3-shot (one example per label from train) | Deterministic |
 | One closed LLM through an API | Zero-shot, temperature 0, same prompt | Deterministic |
-| BanglaBERT 8-bit and 4-bit | bitsandbytes quantization of each fine-tuned seed, plus one setting replicated from the supervisor's 2025 CMES paper | 13, 42, 87 |
+| BanglaBERT 8-bit and 4-bit | bitsandbytes post-training quantization of each fine-tuned seed, following the quantization approach in the supervisor's 2025 CMES paper | 13, 42, 87 |
 
 Every LLM answers in one JSON object: the label, the key words ranked by importance (copied exactly from the review), and a minimally edited review that would flip the label. Label probabilities come from the logits of the three label words; for the closed model, only its discrete answer is used.
 
@@ -123,7 +123,7 @@ All code follows these conventions so that every number in the paper traces back
 | Word scores | `results/attributions/<model>_<seed>_<method>.jsonl`: id, predicted label, one score per word |
 | LLM outputs | `results/llm/<model>_<setting>.jsonl`: id, raw answer, parsed label, key words, counterfactual, parse status |
 | Metrics | `results/metrics/<metric>.csv`, one row per model, seed and method |
-| Human marks | Label Studio exports in `annotations/pilot/` and `annotations/main/`; selections map to word indices by character overlap |
+| Human marks | Excel marking workbooks, converted to Label Studio-style JSON by scripts/excel\_to\_labelstudio.py, in `annotations/pilot/` and `annotations/main/`; a 1 typed under word i marks word i |
 | Gold rationales | `annotations/gold/gold_rationales.jsonl`: id, word indices, flags, adjudication note |
 | Notebooks | `notebooks/NN_name.ipynb`, run in order; GPU runs on Kaggle, with outputs copied back into `results/` |
 | Secrets | API keys live in a `.env` file that git ignores, never in code or notebooks |
@@ -133,4 +133,6 @@ All code follows these conventions so that every number in the paper traces back
 
 | Date | Change | Reason |
 | --- | --- | --- |
+| 15 Dec 2026 | RQ4 compression fixed as 8-bit and 4-bit post-training quantization | Quantization is one of the methods in the supervisor's 2025 CMES paper; it needs no retraining and keeps gradients for Integrated Gradients |
+| 15 Dec 2026 | Target venue: a Q1 journal directly, with no workshop paper first | Decided by the project lead |
 | 14 Dec 2026 | Second dataset changed from BECS to EComReviews-BD | The main corpus has almost no Banglish; EComReviews-BD keeps Banglish and English as written |

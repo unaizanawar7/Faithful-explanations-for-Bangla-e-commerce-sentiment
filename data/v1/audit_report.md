@@ -41,7 +41,7 @@ Stratified by label, 70/15/15, `random_state=42`. No text appears in more than o
 
 ## Preprocessing decisions
 
-- Text is Unicode NFC-normalised, whitespace is collapsed, and punctuation (including the danda ।) is split into its own tokens. `text` is the tokens joined by single spaces, so word *i* is always the *i*-th whitespace token. Models, explainers, Label Studio and the metrics all use this field.
+- Text is Unicode NFC-normalised, whitespace is collapsed, and punctuation (including the danda ।) is split into its own tokens. `text` is the tokens joined by single spaces, so word *i* is always the *i*-th whitespace token. Models, explainers, the marking workbooks and the metrics all use this field.
 - The BanglaBERT normaliser (csebuetnlp/normalizer) is not applied in these files. Apply it at model-input time in the training notebook, and assert that it leaves the token count unchanged for every review.
 - Dedupe: rows whose punctuation-free text matches an earlier row are dropped (`dropped_rows.csv`); groups with conflicting labels would be dropped entirely (there were none).
 - IDs are `bec` + the Excel row number (for example, `bec00364` is row 364 of the spreadsheet).
