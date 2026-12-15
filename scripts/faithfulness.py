@@ -204,9 +204,11 @@ def bootstrap_ci(values, n_boot=N_BOOT, seed=SEED, level=0.95):
 
 def summarize(per_review, n_boot=N_BOOT, seed=SEED):
     """One row per model, seed, method and removal: the mean of every metric over reviews,
-    with 95% bootstrap CIs (over reviews) for AOPC comprehensiveness, AOPC sufficiency and flip rate."""
+    with 95% bootstrap CIs (over reviews) for AOPC comprehensiveness, AOPC sufficiency and flip rate.
+    An LLM's rows have no seed (empty); they are kept, as their own group."""
+    per_review = per_review.assign(seed=per_review["seed"].astype("Int64"))
     rows = []
-    for key, g in per_review.groupby(GROUP, sort=True):
+    for key, g in per_review.groupby(GROUP, sort=True, dropna=False):
         row = dict(zip(GROUP, key), n_reviews=len(g))
         for col, name in [("aopc_comp", "aopc_comp"), ("aopc_suff", "aopc_suff"), ("flip", "flip_rate")]:
             row[name] = float(g[col].mean())
