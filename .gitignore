@@ -25,6 +25,12 @@ wandb/
 # Upload bundle for the Kaggle dataset (scripts/make_kaggle_bundle.py)
 kaggle_bundle.zip
 
+# Blinding (docs/protocol.md): word-level outputs stay uncommitted until marking and adjudication of their
+# review set end; the summary tables in results/metrics stay committable
+results/attributions/
+results/llm/
+results/faithfulness/
+
 # OS and editor files
 Thumbs.db
 desktop.ini
