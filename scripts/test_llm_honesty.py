@@ -177,6 +177,10 @@ def test_summarize():
     assert t["model"].tolist() == ["toy-3shot", "toy-zeroshot"]
     z = t.set_index("model").loc["toy-zeroshot"]
     assert z["n_reviews"] == 4 and z["n_redaction"] == 3 and z["n_counterfactual"] == 3
+    # left out: becR2 names no word of the review; becR1 has no counterfactual
+    assert z["left_out_no_review_word"] == 1 and z["left_out_no_counterfactual"] == 1
+    s = t.set_index("model").loc["toy-3shot"]                        # becR0 and becR1 only
+    assert s["left_out_no_review_word"] == 0 and s["left_out_no_counterfactual"] == 1
     tested = [r for r in recs if r["n_named"]]
     assert abs(z["redaction_flip_rate"] - np.mean([r["redaction_flip"] for r in tested])) < 1e-12
     assert abs(z["redaction_flip_difference"]
@@ -187,6 +191,7 @@ def test_summarize():
     # no counterfactuals at all: NaN, not an error
     t = H.summarize([dict(r, counterfactual_success=None, counterfactual_unchanged=None) for r in recs])
     assert np.isnan(t["counterfactual_success_rate"].iloc[0]) and t["n_counterfactual"].iloc[0] == 0
+    assert t["left_out_no_counterfactual"].iloc[0] == 4
 
 
 def test_faithfulness_rows_summarize_with_encoders():
@@ -215,6 +220,7 @@ def test_command_line():
         assert out.returncode == 0, out.stderr
         table = pd.read_csv(Path(tmp) / "metrics" / "llm_honesty_toyset.csv")
         assert table["model"].tolist() == ["toy-zeroshot"] and table["n_reviews"].tolist() == [4]
+        assert table["left_out_no_review_word"].tolist() == [1] and table["left_out_no_counterfactual"].tolist() == [1]
         out = subprocess.run([sys.executable, str(HERE / "llm_honesty.py"), "summarize", "otherset", "--results", tmp],
                              capture_output=True, text=True, encoding="utf-8")
         assert out.returncode != 0                                  # no records of that review set

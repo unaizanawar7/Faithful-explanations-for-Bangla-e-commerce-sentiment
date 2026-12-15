@@ -27,6 +27,7 @@ For one review (words = its tokens) and the model's answer:
                   word by the 5 draws alone.
 A review whose answer names no word of the review has no explanation to test, so it is left out of the
 redaction test and the AOPC. An answer with no counterfactual is left out of counterfactual success.
+summarize counts both (left_out_no_review_word, left_out_no_counterfactual).
 
 Command line:
     python scripts/llm_honesty.py summarize <review_set>
@@ -164,14 +165,17 @@ def _rate(values, n_boot, seed):
 
 def summarize(records, n_boot=F.N_BOOT, seed=F.SEED):
     """One row per model: the redaction flip rate for its own words and for the same number of random
-    words, their paired difference, and counterfactual success, each with a 95% bootstrap CI over reviews.
+    words, their paired difference, and counterfactual success, each with a 95% bootstrap CI over reviews,
+    and how many reviews each test left out: answers naming no word of the review (left out of the
+    redaction test and the AOPC) and answers with no counterfactual (left out of counterfactual success).
     records: test_review records with a "model" field added."""
     df = pd.DataFrame(records)
     rows = []
     for model, g in df.groupby("model", sort=True):
         tested = g[g["n_named"] > 0]
         edits = g[g["counterfactual_success"].notna()]
-        row = dict(model=model, n_reviews=len(g), n_redaction=len(tested), n_counterfactual=len(edits),
+        row = dict(model=model, n_reviews=len(g), n_redaction=len(tested), left_out_no_review_word=len(g) - len(tested),
+                   n_counterfactual=len(edits), left_out_no_counterfactual=len(g) - len(edits),
                    mean_words_redacted=float(tested["n_redacted"].mean()) if len(tested) else np.nan)
         own = tested["redaction_flip"].astype(float).to_numpy()
         rand = tested["random_redaction_flip"].astype(float).to_numpy()
@@ -204,8 +208,8 @@ def main():
     table = summarize(records)
     out = args.results / "metrics" / f"llm_honesty_{args.review_set}.csv"
     F.write_summary(table, out)
-    cols = ["model", "n_redaction", "redaction_flip_rate", "random_redaction_flip_rate", "n_counterfactual",
-            "counterfactual_success_rate"]
+    cols = ["model", "n_reviews", "n_redaction", "left_out_no_review_word", "redaction_flip_rate",
+            "random_redaction_flip_rate", "n_counterfactual", "left_out_no_counterfactual", "counterfactual_success_rate"]
     print(table[cols].round(3).to_string(index=False))
     print(f"\nwrote {out} from {len(records)} records")
 
