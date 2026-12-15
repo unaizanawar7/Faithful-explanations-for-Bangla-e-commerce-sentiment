@@ -2,10 +2,6 @@
 
 When an AI model labels a Bangla product review as positive, negative or neutral, can we trust the reason it gives? This project measures whether explanations from fine-tuned encoders (BanglaBERT, XLM-R) and large language models are **faithful** (they reflect what the model actually relied on) and **plausible** (they match the words people mark as the reason), including after the models are compressed.
 
-- Lead: Unaiza Nawar Tanisha
-- Supervisor: Dr. Mohammad Rashedur Rahman, North South University
-- Course: CSE498R, Fall 2026
-
 ## Repository layout
 
 | Path | Contents |
