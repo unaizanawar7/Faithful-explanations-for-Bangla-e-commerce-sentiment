@@ -1,0 +1,90 @@
+{
+  "model": "xlmr",
+  "seed": 42,
+  "review_set": "annotate_test1000",
+  "smoke_test": false,
+  "weights": "/kaggle/input/notebooks/unaizanawartanisha/notebook52de5662e2/models/xlmr_42",
+  "n_reviews": 1000,
+  "accuracy": 0.941,
+  "methods": [
+    "lime",
+    "shap",
+    "ig",
+    "random"
+  ],
+  "settings": {
+    "seed": 42,
+    "lime_samples": 500,
+    "shap_max_evals": 500,
+    "ig_steps": [
+      50,
+      200,
+      500
+    ],
+    "ig_max_error_share": 0.05,
+    "ig_batch": 50,
+    "random_draws": 5,
+    "ks": [
+      1,
+      5,
+      10,
+      20,
+      50
+    ],
+    "removals": [
+      "delete",
+      "mask"
+    ],
+    "mask_token": "<mask>",
+    "max_length": 128
+  },
+  "integrated_gradients": {
+    "steps_used": 500,
+    "passed": true,
+    "error_share": 0.01317369554752835,
+    "max_error_share": 0.05,
+    "checks": {
+      "50": {
+        "error_share_of_gap": 0.8374566643050124,
+        "mean_abs_error": 0.46304954075887506,
+        "mean_abs_gap": 0.5529235845811199,
+        "median_abs_error": 0.22546490677632391,
+        "p90_abs_error": 1.0612653711577877,
+        "max_abs_error": 6.2200211505405605
+      },
+      "200": {
+        "error_share_of_gap": 0.11296807225317611,
+        "mean_abs_error": 0.062462711453445084,
+        "mean_abs_gap": 0.5529235845811199,
+        "median_abs_error": 0.0034406594932079315,
+        "p90_abs_error": 0.18421766217798,
+        "max_abs_error": 2.3228623373433948
+      },
+      "500": {
+        "error_share_of_gap": 0.01317369554752835,
+        "mean_abs_error": 0.007284046964319714,
+        "mean_abs_gap": 0.5529235845811199,
+        "median_abs_error": 9.107869118452072e-06,
+        "p90_abs_error": 0.005488095688633624,
+        "max_abs_error": 1.5280860215425491
+      }
+    }
+  },
+  "seconds": {
+    "lime": 497.3,
+    "shap": 102.8,
+    "ig": 1816.2,
+    "random": 0.0,
+    "faithfulness": 102.2
+  },
+  "gpu": "Tesla T4",
+  "versions": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "transformers": "5.20.2",
+    "lime": "0.2.0.1",
+    "shap": "0.54.1",
+    "captum": "0.9.0",
+    "numpy": "2.1.3"
+  }
+}

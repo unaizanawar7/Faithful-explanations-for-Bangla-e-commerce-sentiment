@@ -1,0 +1,78 @@
+{
+  "model": "xlmr",
+  "seed": 13,
+  "review_set": "pilot_dev100",
+  "smoke_test": false,
+  "weights": "/kaggle/input/notebooks/unaizanawartanisha/notebook52de5662e2/models/xlmr_13",
+  "n_reviews": 100,
+  "accuracy": 0.93,
+  "methods": [
+    "lime",
+    "shap",
+    "ig",
+    "random"
+  ],
+  "settings": {
+    "seed": 42,
+    "lime_samples": 500,
+    "shap_max_evals": 500,
+    "ig_steps": 50,
+    "ig_steps_rerun": 200,
+    "ig_max_error_share": 0.05,
+    "ig_batch": 50,
+    "random_draws": 5,
+    "ks": [
+      1,
+      5,
+      10,
+      20,
+      50
+    ],
+    "removals": [
+      "delete",
+      "mask"
+    ],
+    "mask_token": "<mask>",
+    "max_length": 128
+  },
+  "integrated_gradients": {
+    "steps_used": 200,
+    "passed": true,
+    "max_error_share": 0.05,
+    "checks": {
+      "50": {
+        "error_share_of_gap": 0.4149562419732154,
+        "mean_abs_error": 0.26467683381401,
+        "mean_abs_gap": 0.6378427579626441,
+        "median_abs_error": 0.11948227137327194,
+        "p90_abs_error": 0.8174521208740771,
+        "max_abs_error": 1.8054168429225683
+      },
+      "200": {
+        "error_share_of_gap": 0.03252053424169609,
+        "mean_abs_error": 0.02074298725114204,
+        "mean_abs_gap": 0.6378427579626441,
+        "median_abs_error": 0.001496200799010694,
+        "p90_abs_error": 0.0574108753586188,
+        "max_abs_error": 0.3625286780297756
+      }
+    }
+  },
+  "seconds": {
+    "lime": 57.4,
+    "shap": 13.0,
+    "ig": 68.4,
+    "random": 0.0,
+    "faithfulness": 10.9
+  },
+  "gpu": "Tesla T4",
+  "versions": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "transformers": "5.20.2",
+    "lime": "0.2.0.1",
+    "shap": "0.54.1",
+    "captum": "0.9.0",
+    "numpy": "2.1.3"
+  }
+}

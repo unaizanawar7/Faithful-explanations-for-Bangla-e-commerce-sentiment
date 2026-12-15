@@ -1,0 +1,109 @@
+{
+  "model": "banglabert-4bit",
+  "seed": 87,
+  "review_set": "pilot_dev100",
+  "smoke_test": false,
+  "weights": "/kaggle/input/notebooks/unaizanawartanisha/notebook52de5662e2/models/banglabert_87",
+  "n_reviews": 100,
+  "accuracy": 0.97,
+  "methods": [
+    "lime",
+    "shap",
+    "ig",
+    "random"
+  ],
+  "settings": {
+    "seed": 42,
+    "lime_samples": 500,
+    "shap_max_evals": 500,
+    "ig_steps": [
+      50,
+      200,
+      500
+    ],
+    "ig_max_error_share": 0.05,
+    "ig_batch": 50,
+    "random_draws": 5,
+    "ks": [
+      1,
+      5,
+      10,
+      20,
+      50
+    ],
+    "removals": [
+      "delete",
+      "mask"
+    ],
+    "mask_token": "[MASK]",
+    "max_length": 128
+  },
+  "integrated_gradients": {
+    "steps_used": 500,
+    "passed": true,
+    "error_share": 0.008902777202031573,
+    "max_error_share": 0.05,
+    "checks": {
+      "50": {
+        "error_share_of_gap": 0.8316128146430702,
+        "mean_abs_error": 0.5547360002063215,
+        "mean_abs_gap": 0.6670604281686247,
+        "median_abs_error": 0.15706107509322464,
+        "p90_abs_error": 1.0832090454176089,
+        "max_abs_error": 5.825489088892937
+      },
+      "200": {
+        "error_share_of_gap": 0.11511353326359475,
+        "mean_abs_error": 0.07678768278681673,
+        "mean_abs_gap": 0.6670604281686247,
+        "median_abs_error": 0.0020352937281131744,
+        "p90_abs_error": 0.19433876317925763,
+        "max_abs_error": 1.2075571119785309
+      },
+      "500": {
+        "error_share_of_gap": 0.008902777202031573,
+        "mean_abs_error": 0.005938690372277051,
+        "mean_abs_gap": 0.6670604281686247,
+        "median_abs_error": 0.0009114504791796207,
+        "p90_abs_error": 0.010057059396058334,
+        "max_abs_error": 0.15651476383209229
+      }
+    }
+  },
+  "seconds": {
+    "lime": 15.9,
+    "shap": 12.5,
+    "ig": 115.9,
+    "random": 0.0,
+    "faithfulness": 15.4
+  },
+  "gpu": "Tesla T4",
+  "versions": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "transformers": "5.20.2",
+    "lime": "0.2.0.1",
+    "shap": "0.54.1",
+    "captum": "0.9.0",
+    "numpy": "2.1.3",
+    "bitsandbytes": "0.51.0",
+    "accelerate": "1.15.0"
+  },
+  "quantization": {
+    "kind": "4bit",
+    "library": "bitsandbytes",
+    "load_in_4bit": true,
+    "bnb_4bit_quant_type": "nf4",
+    "bnb_4bit_compute_dtype": "float16",
+    "bnb_4bit_use_double_quant": false,
+    "llm_int8_skip_modules": [
+      "classifier"
+    ],
+    "other_layers": "float32"
+  },
+  "ig_gradient_check": {
+    "review": "bec00159",
+    "gradient_norm": 0.003198313759639859,
+    "reviews_with_all_zero_scores": 0
+  }
+}

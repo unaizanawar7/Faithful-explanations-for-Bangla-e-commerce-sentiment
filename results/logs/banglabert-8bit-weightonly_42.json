@@ -1,0 +1,47 @@
+{
+  "model": "banglabert-8bit-weightonly",
+  "seed": 42,
+  "weights": "/kaggle/input/notebooks/unaizanawartanisha/notebook52de5662e2/models/banglabert_42",
+  "quantization": {
+    "kind": "8bit-weightonly",
+    "library": "bitsandbytes",
+    "load_in_8bit": true,
+    "llm_int8_threshold": 6.0,
+    "llm_int8_skip_modules": [
+      "classifier"
+    ],
+    "other_layers": "float32",
+    "compute": "float32 with no activation rounding: every 8-bit layer replaced by a float32 linear layer holding its dequantized int8 weights"
+  },
+  "smoke_test": false,
+  "n": {
+    "test": 1301
+  },
+  "test_accuracy": 0.9554,
+  "test_macro_f1": 0.9554,
+  "model_size_mb": 422.0,
+  "unquantized": {
+    "test_accuracy": 0.9547,
+    "test_macro_f1": 0.9546,
+    "model_size_mb": 422.0
+  },
+  "same_label_as_unquantized": 0.9992,
+  "settings": {
+    "max_length": 128,
+    "batch": 128,
+    "predict": "float32 inputs, softmax of the logits"
+  },
+  "gpu": "Tesla T4",
+  "versions": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "transformers": "5.20.2",
+    "lime": "0.2.0.1",
+    "shap": "0.54.1",
+    "captum": "0.9.0",
+    "numpy": "2.1.3",
+    "bitsandbytes": "0.51.0",
+    "accelerate": "1.15.0",
+    "scikit-learn": "1.6.1"
+  }
+}
