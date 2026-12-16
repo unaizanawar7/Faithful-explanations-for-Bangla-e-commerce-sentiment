@@ -1,0 +1,94 @@
+{
+  "model": "banglabert-8bit-weightonly",
+  "seed": 42,
+  "review_set": "annotate_test1000",
+  "smoke_test": false,
+  "weights": "/kaggle/input/notebooks/unaizanawartanisha/notebook52de5662e2/models/banglabert_42",
+  "n_reviews": 1000,
+  "accuracy": 0.953,
+  "methods": [
+    "ig"
+  ],
+  "settings": {
+    "seed": 42,
+    "lime_samples": 500,
+    "shap_max_evals": 500,
+    "ig_steps": [
+      50,
+      200,
+      500
+    ],
+    "ig_max_error_share": 0.05,
+    "ig_batch": 50,
+    "random_draws": 5,
+    "ks": [
+      1,
+      5,
+      10,
+      20,
+      50
+    ],
+    "removals": [
+      "delete",
+      "mask"
+    ],
+    "mask_token": "[MASK]",
+    "max_length": 128
+  },
+  "integrated_gradients": {
+    "steps_used": 200,
+    "passed": true,
+    "error_share": 0.021714178073858514,
+    "max_error_share": 0.05,
+    "checks": {
+      "50": {
+        "error_share_of_gap": 0.42966058415418856,
+        "mean_abs_error": 0.2858533795588737,
+        "mean_abs_gap": 0.6653004490081221,
+        "median_abs_error": 0.09665087796747684,
+        "p90_abs_error": 0.7971980852074921,
+        "max_abs_error": 6.699515292420983
+      },
+      "200": {
+        "error_share_of_gap": 0.021714178073858514,
+        "mean_abs_error": 0.01444645242238039,
+        "mean_abs_gap": 0.6653004490081221,
+        "median_abs_error": 5.855457857251167e-05,
+        "p90_abs_error": 0.024050121195614352,
+        "max_abs_error": 0.9223782680928707
+      }
+    }
+  },
+  "seconds": {
+    "ig": 480.3,
+    "faithfulness": 23.1
+  },
+  "gpu": "Tesla T4",
+  "versions": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "transformers": "5.20.2",
+    "lime": "0.2.0.1",
+    "shap": "0.54.1",
+    "captum": "0.9.0",
+    "numpy": "2.1.3",
+    "bitsandbytes": "0.51.0",
+    "accelerate": "1.15.0"
+  },
+  "quantization": {
+    "kind": "8bit-weightonly",
+    "library": "bitsandbytes",
+    "load_in_8bit": true,
+    "llm_int8_threshold": 6.0,
+    "llm_int8_skip_modules": [
+      "classifier"
+    ],
+    "other_layers": "float32",
+    "compute": "float32 with no activation rounding: every 8-bit layer replaced by a float32 linear layer holding its dequantized int8 weights"
+  },
+  "ig_gradient_check": {
+    "review": "bec00002",
+    "gradient_norm": 0.4327694773674011,
+    "reviews_with_all_zero_scores": 0
+  }
+}
