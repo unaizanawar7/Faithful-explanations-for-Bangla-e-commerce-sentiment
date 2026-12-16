@@ -1,0 +1,80 @@
+﻿test_id,train_id,cosine,test_label,train_label,test_script,test_text,train_text
+ecb00482,ecb00355,1.0,Neutral,Neutral,Banglish,valoi motamoti,MotAmoti valoi
+ecb00571,ecb01380,1.0,Positive,Positive,Bangla,সবাই নিতে পারেন … অনেক ভালো,"অনেক ভালো , সবাই নিতে পারেন ,"
+ecb02498,ecb02807,1.0,Positive,Positive,English,"Recommend , Good Quality",good quality . recommend
+ecb03126,ecb08717,1.0,Positive,Positive,Banglish,bhalo product,product bhalo 😊
+ecb03521,ecb03085,1.0,Positive,Positive,English,"Works good , fast charging",good . fast charging works
+ecb06287,ecb15074,1.0,Positive,Positive,Banglish,Khub Valo product . .,product khub valo
+ecb08712,ecb04668,1.0,Positive,Positive,English,As expected good quality .,Good quality as expected
+ecb09952,ecb15725,1.0,Positive,Positive,English,very nice good product,good product very nice
+ecb11253,ecb00119,1.0,Positive,Neutral,Bangla,ভালো আছে মোটামুটি,মোটামুটি ভালো আছে
+ecb11710,ecb10336,1.0,Positive,Positive,English,good product good Delivery,good delivery good product
+ecb14896,ecb15556,1.0,Positive,Positive,Bangla,মোটামুটি সাউন্ড কোয়ালিটি ভালো দাম অনুযায়ী,দাম অনুযায়ী সাউন্ড কোয়ালিটি মোটামুটি ভালো
+ecb15060,ecb01872,1.0,Positive,Positive,English,thanks good quality .,Good quality ! thanks !
+ecb20223,ecb12051,1.0,Positive,Positive,English,"product original , satisfied",original product … satisfied
+ecb20465,ecb13152,1.0,Positive,Positive,English,sound clear,Clear sound
+ecb20645,ecb04882,1.0,Neutral,Neutral,English,quality decent,decent quality
+ecb17454,ecb18626,0.9816,Neutral,Neutral,Banglish,3 ta earphone order korsi massage kore bolsilam 3 ta colour dite akta black akta white akta red masssage read korse kinto kono reply dey nai 3 tai black colour diye dise aijonno 3 star disi but earphone er sound quality valo er ageo uiisii earphone use korsi onek valo hoy aijonno abar oder dise jara nite chan nite paren rider vai er behavior onek valo chilo,3 ta earphone order korsi massage kore bolsilam 3 ta colour dite akta black akta white akta red masssage read korse kinto konো reply dey nai 3 tai black colour diye dise aijonno 3 star disi but earphone er sound quality valo er ageo uiisii earphone use korsi onek valo hoy aijonno abar oder dise jara nite chan nite paren rider vai er behavior onek valo chilo
+ecb04837,ecb04727,0.978,Negative,Negative,Banglish,duplicate mone holo,duplicate product mone holo
+ecb01597,ecb10454,0.9768,Positive,Neutral,English,good item,good item good
+ecb10524,ecb04203,0.9761,Neutral,Positive,English,Quite good Good,quite good
+ecb02700,ecb12806,0.9755,Neutral,Positive,English,mind blowing,Good Mind Blowing .
+ecb15031,ecb11246,0.9716,Positive,Positive,English,Good product 👌 👍 nice ❤️ 🔥,Good product Nice product .
+ecb03900,ecb12765,0.9675,Positive,Positive,English,Good Product Quality .,Quality product good product
+ecb05155,ecb19983,0.9665,Neutral,Positive,English,not good not bad 🙂 💚,"Not bad , good ."
+ecb13277,ecb13626,0.9651,Negative,Negative,English,product was good but the delivery system very bad,product was good but delivery system very bad
+ecb10796,ecb06264,0.9595,Neutral,Neutral,English,nc product,nc
+ecb18203,ecb18302,0.9593,Positive,Positive,Bangla,সাউন্ড ভালো চার্জ ২–৩ দিন থাকে,সাউন্ড খুব ভালো চার্জ ২–৩ দিন থাকে
+ecb17448,ecb18625,0.9564,Positive,Positive,Banglish,headphone kub blo . ai dam a headphone kub vlo . package o silo vlo . . .,Original Product . Recommended seller 🖤 headphone kub blo . ai dam a headphone kub vlo . package o silo vlo . . .
+ecb14621,ecb16106,0.9541,Positive,Positive,English,Good i love it,Good product i love it
+ecb01799,ecb06536,0.9537,Positive,Neutral,English,quality top notch,Top notch !
+ecb18352,ecb18287,0.9515,Positive,Positive,English,sound quality awesome cheap price,awesome sound cheap price
+ecb03811,ecb00872,0.9513,Positive,Positive,English,"good quality product , thank you seller and daraz .",good quality and thank you seller and daraz 👌
+ecb04860,ecb04908,0.9499,Positive,Positive,Banglish,original peyechi,original product peyechi
+ecb20379,ecb20423,0.9447,Positive,Positive,English,The service was outstanding and the staff was incredibly friendly . Highly recommended ! ”,The service was outstanding and the staff was incredibly friendly .
+ecb00650,ecb08788,0.9443,Positive,Positive,English,nice and authentic product .,nice and authentic .
+ecb06796,ecb03519,0.9443,Negative,Positive,Banglish,valo nah,product valo nah
+ecb13633,ecb13284,0.9374,Positive,Positive,English,Absolutely top notch product . Sound quality excellent,"Absolutely Top Notch Product , The sound quality was excellent ."
+ecb10438,ecb19356,0.9373,Positive,Positive,English,Best . Fast delivery,Best Product ❤️ Fast Delivery
+ecb16076,ecb12380,0.9343,Neutral,Neutral,Bangla,যেমনটা চেয়েছি ঠিক তেমনটাই পেয়েছি,যেমনটা চেয়েছি তেমনটাই পেয়েছি
+ecb08030,ecb15156,0.9339,Positive,Positive,English,this product is recommended .,"this is good product , recommended"
+ecb06625,ecb06694,0.9331,Positive,Positive,English,Good charger authentic,authentic Charger
+ecb19239,ecb12591,0.9316,Positive,Positive,English,Good quality product for price .,good quality for price
+ecb03929,ecb03504,0.9302,Negative,Negative,English,Worst product,Worst
+ecb07825,ecb02807,0.9256,Positive,Positive,English,Product quality good recommend,good quality . recommend
+ecb02598,ecb14404,0.9255,Negative,Negative,English,Sound Quality very bad ⛔ 🚫,sound quality is very bad
+ecb03092,ecb00437,0.9248,Positive,Positive,English,Good as per the price .,Product is good as per the price .
+ecb14964,ecb14377,0.9239,Positive,Positive,Bangla,আলহামদুল্লাহ ভালো,আলহামদুল্লাহ অনেক ভালো
+ecb12142,ecb02762,0.923,Positive,Positive,English,"Received the product today , perfectly in time . I am so happy and satisfied with their service and care . . it was fast and perfect , the product is completely fine , Alhamdulillah , and inshaallah they will work fine and I won't face any issues with them . . and definitely I recommend everyone to have complete trust on their services .","Received the product today along with a keyboard , both from them , perfectly in time . I am so happy and satisfied with their service and care . . it was fast and perfect , the product is completely fine , Alhamdulillah , and inshaallah they will work fine and I won't face any issues with them . . and definitely I recommend them to everyone and you guys can have complete trust on their services ."
+ecb10008,ecb09940,0.9225,Positive,Positive,Mixed,"I am having the best possible experience from my connectivity ever . I took M1300 as base and M1200 as extended mesh setup . But I would suggest to take both M1300 for better experience . Thanks Daraz and Cudy ভালো পণ্য দাম বিবেচনায় । পারফমেন্স ভালো , রেঞ্জ ভালো ।",I am having the best possible experience from my connectivity ever . I took M1300 as base and M1200 as extended mesh setup . But I would suggest to take both M1300 for better experience . Thanks Daraz and Cudy
+ecb00190,ecb18137,0.9222,Positive,Positive,English,Very good product . recommended .,very good . recommended
+ecb11837,ecb07939,0.9211,Positive,Positive,Banglish,joss product .,joss product Good Product
+ecb15302,ecb16720,0.921,Positive,Positive,Bangla,এক কথায় অসাধারণ হেডফোন টা,এক কথায় অসাধারণ হেডফোন
+ecb04747,ecb04891,0.9206,Negative,Negative,Banglish,charger ta kaj kore na,charger kaj kore na
+ecb01100,ecb15074,0.9202,Positive,Positive,Banglish,khub valo,product khub valo
+ecb07911,ecb11888,0.9198,Positive,Positive,English,very fast delivery and product quality good,Very Good Product and fast delivery . good
+ecb12502,ecb15082,0.9194,Negative,Negative,Banglish,baje,baje product
+ecb14181,ecb12296,0.9191,Positive,Positive,Bangla,কম টাকার মধ্যে ভালো প্রোডাক্ট,কম টাকার মধ্যে খুবই ভালো প্রোডাক্ট
+ecb20333,ecb02428,0.919,Positive,Positive,English,Sound quality is good .,Good product . . . . Sound quality is good . . .
+ecb18371,ecb18300,0.9189,Positive,Positive,Bangla,খুব ভালো দ্রুত ডেলিভারি,খুব দ্রুত ডেলিভারি ভালো প্রোডাক্ট
+ecb05974,ecb00058,0.918,Positive,Positive,Banglish,good first charging support Kore 🥳,"valo , first charging support kore"
+ecb08283,ecb05853,0.9177,Neutral,Positive,English,very 🔥 🔥 🔥,very very good
+ecb06749,ecb12231,0.9166,Positive,Positive,English,very good product . I like it,Good product . . i like it
+ecb10101,ecb16620,0.916,Positive,Neutral,Bangla,আমার কাছে খুবই ভালো লাগছে,ভালো লাগছে আমার কাছে
+ecb01183,ecb01380,0.9145,Positive,Positive,Bangla,"ভালো , সবাই নিতে পারেন ।","অনেক ভালো , সবাই নিতে পারেন ,"
+ecb10919,ecb11573,0.9143,Positive,Positive,English,good and authentic product,good quality and authentic product
+ecb04702,ecb11604,0.9124,Positive,Positive,English,Good & authentic product,Product very good & authentic
+ecb09855,ecb02465,0.9119,Positive,Positive,Bangla,ভালো আপনারা নিতে পারেন 😊,অনেক ভালো আপনারা নিতে পারেন । 👌
+ecb10317,ecb17284,0.9096,Positive,Positive,Bangla,"আলহামদুলিল্লাহ , , অনেক ভালো পাইছি , ,",আলহামদুলিল্লাহ ভালো পাইছি
+ecb18732,ecb11865,0.9085,Positive,Positive,English,good product good price for the product,Good product for good price .
+ecb08606,ecb13365,0.9062,Positive,Positive,English,Good quality . Packaging was good .,Packaging was good .
+ecb03346,ecb01781,0.9052,Positive,Positive,English,good recommend,Good Product . . . Recommend . . .
+ecb07352,ecb12979,0.9051,Positive,Positive,English,very good product excellent quality,Excellent Product very good sound quality
+ecb02604,ecb14975,0.9035,Positive,Positive,English,sound quality good,Good product . Good sound quality .
+ecb18479,ecb14975,0.9035,Positive,Positive,English,Good quality sound,Good product . Good sound quality .
+ecb04191,ecb04172,0.9033,Positive,Positive,English,Very good cable,very good quality cable
+ecb02241,ecb16106,0.903,Positive,Positive,English,i love it,Good product i love it
+ecb08735,ecb16106,0.9027,Positive,Positive,English,"Good Product , love it",Good product i love it
+ecb07752,ecb02433,0.9015,Positive,Positive,English,Original product . fast delivery . .,Original Product . very fast delivery 👍
+ecb07829,ecb02433,0.9015,Positive,Positive,English,"fast delivery , original product",Original Product . very fast delivery 👍
+ecb04346,ecb05281,0.9006,Negative,Negative,English,Poor charging speed,poor quality and charging speed

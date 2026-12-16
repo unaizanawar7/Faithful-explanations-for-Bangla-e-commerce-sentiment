@@ -1,0 +1,2082 @@
+﻿id,category,orig_row,label,sentence,reason
+ecb00004,PowerBank,5,Positive,it’s good,"same text, conflicting labels"
+ecb00065,PowerBank,66,Positive,Good 👍 product,"same text, conflicting labels"
+ecb00070,PowerBank,71,Positive,onek valo,"same text, conflicting labels"
+ecb00072,PowerBank,73,Positive,10= 9.5,"no letters (emoji, digits or punctuation only)"
+ecb00123,PowerBank,124,Positive,Nice Product,"same text, conflicting labels"
+ecb00126,PowerBank,127,Positive,Gd quality,"same text, conflicting labels"
+ecb00127,PowerBank,128,Positive,it's good,"same text, conflicting labels"
+ecb00128,PowerBank,129,Positive,valoi🥰,"same text, conflicting labels"
+ecb00129,PowerBank,130,Positive,ভালো,"same text, conflicting labels"
+ecb00130,PowerBank,131,Positive,Good,"same text, conflicting labels"
+ecb00131,PowerBank,132,Positive,Alhamdulillah,"same text, conflicting labels"
+ecb00135,PowerBank,136,Positive,Very good,"same text, conflicting labels"
+ecb00136,PowerBank,137,Positive,Joss,"same text, conflicting labels"
+ecb00168,PowerBank,169,Positive,good 👍👍👍👍👍👍👍👍👍👍👍👍👍,"same text, conflicting labels"
+ecb00169,PowerBank,170,Positive,Very Good Product👌🏻👌🏻,duplicate of an earlier row
+ecb00170,PowerBank,171,Positive,authentic product,"same text, conflicting labels"
+ecb00171,PowerBank,172,Positive,good ..,"same text, conflicting labels"
+ecb00194,PowerBank,195,Positive,Good quality 👍🏼👍🏼,"same text, conflicting labels"
+ecb00197,PowerBank,198,Positive,nice product ❤️💥,"same text, conflicting labels"
+ecb00199,PowerBank,200,Positive,Good quality,"same text, conflicting labels"
+ecb00200,PowerBank,201,Positive,valo product,"same text, conflicting labels"
+ecb00201,PowerBank,202,Positive,Good Product,"same text, conflicting labels"
+ecb00204,PowerBank,205,Positive,nice,"same text, conflicting labels"
+ecb00317,PowerBank,318,Positive,👍👍👍👍👍👍👍👍👍👍👍👍👍👍👍👍👍👍 good,"same text, conflicting labels"
+ecb00352,PowerBank,353,Positive,good quality 💯,"same text, conflicting labels"
+ecb00357,PowerBank,358,Neutral,Not bad,"same text, conflicting labels"
+ecb00359,PowerBank,360,Positive,ভালোই🥰,"same text, conflicting labels"
+ecb00452,PowerBank,453,Neutral,দাম অনুযায়ী মোটামুটি ভালোই,"same text, conflicting labels"
+ecb00465,PowerBank,466,Neutral,মোটামুটি ভালো আছে 👍,duplicate of an earlier row
+ecb00469,PowerBank,470,Positive,nice.. product..,"same text, conflicting labels"
+ecb00472,PowerBank,473,Neutral,দাম অনুযায়ী ভালো,"same text, conflicting labels"
+ecb00473,PowerBank,474,Positive,value for money,"same text, conflicting labels"
+ecb00475,PowerBank,476,Positive,ভালো নিতে পারেন,"same text, conflicting labels"
+ecb00476,PowerBank,477,Positive,good product 😁,"same text, conflicting labels"
+ecb00477,PowerBank,478,Positive,good product 👍,"same text, conflicting labels"
+ecb00484,PowerBank,485,Positive,Good product.,"same text, conflicting labels"
+ecb00487,PowerBank,488,Positive,Good so far,"same text, conflicting labels"
+ecb00488,PowerBank,489,Positive,Great product,"same text, conflicting labels"
+ecb00489,PowerBank,490,Positive,it was good,"same text, conflicting labels"
+ecb00492,PowerBank,493,Positive,ভালোই ❤️😄,"same text, conflicting labels"
+ecb00495,PowerBank,496,Positive,supper,"same text, conflicting labels"
+ecb00496,PowerBank,497,Positive,valoi,"same text, conflicting labels"
+ecb00497,PowerBank,498,Positive,well,"same text, conflicting labels"
+ecb00498,PowerBank,499,Positive,Joss😍❤️,"same text, conflicting labels"
+ecb00500,PowerBank,501,Positive,sundor,"same text, conflicting labels"
+ecb00501,PowerBank,502,Positive,gd,"same text, conflicting labels"
+ecb00504,PowerBank,505,Positive,great,"same text, conflicting labels"
+ecb00506,PowerBank,507,Positive,good one,"same text, conflicting labels"
+ecb00510,PowerBank,511,Positive,Sei,duplicate of an earlier row
+ecb00584,PowerBank,585,Positive,good products 😍😍,duplicate of an earlier row
+ecb00585,PowerBank,586,Positive,Good product 🌸,"same text, conflicting labels"
+ecb00586,PowerBank,587,Neutral,মোটামুটি ভালোই,"same text, conflicting labels"
+ecb00588,PowerBank,589,Positive,Good quality.,"same text, conflicting labels"
+ecb00670,PowerBank,671,Positive,Good Quality...,"same text, conflicting labels"
+ecb00673,PowerBank,674,Positive,nice 👍👍👍👍👍,"same text, conflicting labels"
+ecb00674,PowerBank,675,Positive,😊😊☺️🥰😍😍😍,"no letters (emoji, digits or punctuation only)"
+ecb00677,PowerBank,678,Positive,খুবই ভালো ❤️❤️,duplicate of an earlier row
+ecb00685,PowerBank,686,Positive,super,"same text, conflicting labels"
+ecb00686,PowerBank,687,Positive,xoss,"same text, conflicting labels"
+ecb00687,PowerBank,688,Positive,vlo,"same text, conflicting labels"
+ecb00688,PowerBank,689,Negative,not good,"same text, conflicting labels"
+ecb00689,PowerBank,690,Positive,nice 👍,"same text, conflicting labels"
+ecb00722,CellPhone,31,Positive,Best,duplicate of an earlier row
+ecb00723,CellPhone,32,Positive,very good,"same text, conflicting labels"
+ecb00724,CellPhone,33,Positive,satisfied,"same text, conflicting labels"
+ecb00725,CellPhone,34,Positive,nice,"same text, conflicting labels"
+ecb00755,CellPhone,64,Positive,Good product,"same text, conflicting labels"
+ecb00756,CellPhone,65,Positive,good,"same text, conflicting labels"
+ecb00758,CellPhone,67,Neutral,ভালো,"same text, conflicting labels"
+ecb00764,CellPhone,73,Neutral,not good,"same text, conflicting labels"
+ecb00898,CellPhone,207,Positive,Very good product,duplicate of an earlier row
+ecb00902,CellPhone,211,Neutral,not bad,"same text, conflicting labels"
+ecb00906,CellPhone,215,Positive,Good ☺️,"same text, conflicting labels"
+ecb00907,CellPhone,216,Positive,original product,duplicate of an earlier row
+ecb00910,CellPhone,219,Positive,good quality 🤍,"same text, conflicting labels"
+ecb00913,CellPhone,222,Positive,good products,duplicate of an earlier row
+ecb00915,CellPhone,224,Positive,Good Deal,"same text, conflicting labels"
+ecb00917,CellPhone,226,Neutral,okay,duplicate of an earlier row
+ecb00918,CellPhone,227,Positive,excellent products,duplicate of an earlier row
+ecb00919,CellPhone,228,Positive,Great 👍,"same text, conflicting labels"
+ecb00959,CellPhone,268,Positive,আলহামদুলিল্লাহ,"same text, conflicting labels"
+ecb01021,CellPhone,330,Positive,nice product.,"same text, conflicting labels"
+ecb01044,CellPhone,353,Neutral,👍,"no letters (emoji, digits or punctuation only)"
+ecb01051,CellPhone,360,Positive,RECOMMENDED,duplicate of an earlier row
+ecb01057,CellPhone,366,Positive,ভালো ফোন।,duplicate of an earlier row
+ecb01074,CellPhone,383,Positive,Good product 👌 👍 👏 ☺️ ✨️,"same text, conflicting labels"
+ecb01076,CellPhone,385,Positive,good working,"same text, conflicting labels"
+ecb01085,CellPhone,394,Positive,Satisfied.,"same text, conflicting labels"
+ecb01092,CellPhone,401,Positive,all good,"same text, conflicting labels"
+ecb01106,CellPhone,415,Positive,very nice 🙂🙂🙂🙂🙂,duplicate of an earlier row
+ecb01151,CellPhone,460,Positive,Valo cilo,"same text, conflicting labels"
+ecb01152,CellPhone,461,Positive,Good phone.,duplicate of an earlier row
+ecb01190,CellPhone,499,Positive,Good quality product,"same text, conflicting labels"
+ecb01191,CellPhone,500,Positive,ভালো চাইলে নিতে পারেন,"same text, conflicting labels"
+ecb01193,CellPhone,502,Positive,আলহামদুলিল্লাহ ভালো,duplicate of an earlier row
+ecb01194,CellPhone,503,Positive,nice product,"same text, conflicting labels"
+ecb01205,CellPhone,514,Positive,"good products,",duplicate of an earlier row
+ecb01206,CellPhone,515,Positive,এক কথায় অসাধারণ,"same text, conflicting labels"
+ecb01209,CellPhone,518,Positive,Best in budget.,duplicate of an earlier row
+ecb01210,CellPhone,519,Positive,Nice Product 🤙,"same text, conflicting labels"
+ecb01214,CellPhone,523,Neutral,alhamdulillah,"same text, conflicting labels"
+ecb01215,CellPhone,524,Neutral,motamoti valo.,"same text, conflicting labels"
+ecb01218,CellPhone,527,Positive,nice 🔥🔥🔥🔥,"same text, conflicting labels"
+ecb01219,CellPhone,528,Positive,bhalo chilo,"same text, conflicting labels"
+ecb01220,CellPhone,529,Positive,Very good 👍,"same text, conflicting labels"
+ecb01221,CellPhone,530,Positive,good quality,"same text, conflicting labels"
+ecb01223,CellPhone,532,Positive,Good Phone,duplicate of an earlier row
+ecb01229,CellPhone,538,Positive,Excellent,duplicate of an earlier row
+ecb01231,CellPhone,540,Neutral,gd,"same text, conflicting labels"
+ecb01232,CellPhone,541,Positive,awesome,duplicate of an earlier row
+ecb01233,CellPhone,542,Positive,good✨,"same text, conflicting labels"
+ecb01234,CellPhone,543,Positive,good 😊😊,"same text, conflicting labels"
+ecb01235,CellPhone,544,Neutral,সেরা,"same text, conflicting labels"
+ecb01236,CellPhone,545,Positive,good 👍👍,"same text, conflicting labels"
+ecb01237,CellPhone,546,Neutral,ভাল,"same text, conflicting labels"
+ecb01238,CellPhone,547,Neutral,ok,"same text, conflicting labels"
+ecb01239,CellPhone,548,Neutral,❤️❤️,"no letters (emoji, digits or punctuation only)"
+ecb01243,CellPhone,552,Positive,Good Product.,"same text, conflicting labels"
+ecb01250,CellPhone,559,Positive,Nice one .,duplicate of an earlier row
+ecb01251,CellPhone,560,Positive,ভালো আছে,"same text, conflicting labels"
+ecb01310,CellPhone,619,Positive,"Very nice product,,,,","same text, conflicting labels"
+ecb01313,CellPhone,622,Positive,working well.,"same text, conflicting labels"
+ecb01322,CellPhone,631,Neutral,product same as picture and discretion,"same text, conflicting labels"
+ecb01323,CellPhone,632,Neutral,√,"no letters (emoji, digits or punctuation only)"
+ecb01348,CellPhone,657,Positive,very good product....recommended,duplicate of an earlier row
+ecb01350,CellPhone,659,Positive,Good.,"same text, conflicting labels"
+ecb01355,CellPhone,664,Positive,very good 👍😊,"same text, conflicting labels"
+ecb01375,CellPhone,684,Positive,Sundor,"same text, conflicting labels"
+ecb01378,CellPhone,687,Positive,Recommended...,duplicate of an earlier row
+ecb01383,CellPhone,692,Positive,onk valo,"same text, conflicting labels"
+ecb01391,CellPhone,700,Positive,onek valo phone,duplicate of an earlier row
+ecb01392,CellPhone,701,Positive,Nice 👍,"same text, conflicting labels"
+ecb01394,CellPhone,703,Positive,good product 💯,"same text, conflicting labels"
+ecb01399,CellPhone,708,Positive,Good quality product..,"same text, conflicting labels"
+ecb01408,CellPhone,717,Positive,"মোটামুটি ভাল,","same text, conflicting labels"
+ecb01409,CellPhone,718,Positive,good 👍,"same text, conflicting labels"
+ecb01410,CellPhone,719,Positive,valo,"same text, conflicting labels"
+ecb01522,CellPhone,831,Neutral,"2,3","no letters (emoji, digits or punctuation only)"
+ecb01554,CellPhone,863,Neutral,just wow❤️,"same text, conflicting labels"
+ecb01577,CellPhone,886,Positive,Average good.,"same text, conflicting labels"
+ecb01580,CellPhone,889,Positive,Great 👍👍👍,"same text, conflicting labels"
+ecb01583,CellPhone,892,Positive,দাম অনুযায়ী মোটামুটি ভালোই !!!!,"same text, conflicting labels"
+ecb01627,CellPhone,936,Positive,100% authentic product,"same text, conflicting labels"
+ecb01630,CellPhone,939,Neutral,Orginal product 👍👍👍,"same text, conflicting labels"
+ecb01632,CellPhone,941,Neutral,👍 😊,"no letters (emoji, digits or punctuation only)"
+ecb01667,HDMI_Cable,9,Positive,ভালো জিনিস।,"same text, conflicting labels"
+ecb01668,HDMI_Cable,10,Positive,good item,duplicate of an earlier row
+ecb01683,HDMI_Cable,25,Positive,good quality,"same text, conflicting labels"
+ecb01684,HDMI_Cable,26,Positive,good ☺️,"same text, conflicting labels"
+ecb01732,HDMI_Cable,74,Positive,thank you 😊,"same text, conflicting labels"
+ecb01742,HDMI_Cable,84,Positive,Good Product. Recommended 💯,duplicate of an earlier row
+ecb01746,HDMI_Cable,88,Positive,"Satisfied, Thanks! 😊👍","same text, conflicting labels"
+ecb01749,HDMI_Cable,91,Positive,Good product.,"same text, conflicting labels"
+ecb01750,HDMI_Cable,92,Positive,gets the job done.,"same text, conflicting labels"
+ecb01751,HDMI_Cable,93,Positive,Great product,"same text, conflicting labels"
+ecb01752,HDMI_Cable,94,Neutral,motamoti valo,"same text, conflicting labels"
+ecb01753,HDMI_Cable,95,Positive,working good,"same text, conflicting labels"
+ecb01754,HDMI_Cable,96,Positive,very good,"same text, conflicting labels"
+ecb01756,HDMI_Cable,98,Positive,onek valo,"same text, conflicting labels"
+ecb01757,HDMI_Cable,99,Positive,good,"same text, conflicting labels"
+ecb01768,HDMI_Cable,110,Positive,😍😍😍,"no letters (emoji, digits or punctuation only)"
+ecb01785,HDMI_Cable,127,Positive,Valo,"same text, conflicting labels"
+ecb01786,HDMI_Cable,128,Positive,Good Quality..,"same text, conflicting labels"
+ecb01788,HDMI_Cable,130,Positive,nice product,"same text, conflicting labels"
+ecb01789,HDMI_Cable,131,Neutral,ok,"same text, conflicting labels"
+ecb01791,HDMI_Cable,133,Positive,Good quality.,"same text, conflicting labels"
+ecb01800,HDMI_Cable,142,Positive,good one,"same text, conflicting labels"
+ecb01806,HDMI_Cable,148,Neutral,well,"same text, conflicting labels"
+ecb01816,HDMI_Cable,158,Positive,BEst,duplicate of an earlier row
+ecb01818,HDMI_Cable,160,Positive,Good Deal,"same text, conflicting labels"
+ecb01819,HDMI_Cable,161,Positive,good product,"same text, conflicting labels"
+ecb01842,HDMI_Cable,184,Positive,Excellent,duplicate of an earlier row
+ecb01871,HDMI_Cable,213,Positive,Good quality product.,"same text, conflicting labels"
+ecb01873,HDMI_Cable,215,Positive,Good Quality Product,"same text, conflicting labels"
+ecb01876,HDMI_Cable,218,Positive,Very Good Product.,duplicate of an earlier row
+ecb01879,HDMI_Cable,221,Positive,good as expected!,"same text, conflicting labels"
+ecb01882,HDMI_Cable,224,Positive,excellent product,duplicate of an earlier row
+ecb01883,HDMI_Cable,225,Positive,good recommended,duplicate of an earlier row
+ecb01884,HDMI_Cable,226,Positive,good product ❤️❤️,"same text, conflicting labels"
+ecb01889,HDMI_Cable,231,Positive,good product..,"same text, conflicting labels"
+ecb01891,HDMI_Cable,233,Positive,Recommended,duplicate of an earlier row
+ecb01892,HDMI_Cable,234,Positive,recommended.,duplicate of an earlier row
+ecb01893,HDMI_Cable,235,Positive,bhalo chilo,"same text, conflicting labels"
+ecb01903,HDMI_Cable,245,Positive,Great,"same text, conflicting labels"
+ecb02005,Microphone,102,Positive,Original product,duplicate of an earlier row
+ecb02011,Microphone,108,Positive,100% authentic product,"same text, conflicting labels"
+ecb02106,Microphone,203,Positive,Good Product,"same text, conflicting labels"
+ecb02166,Microphone,263,Neutral,It was good.,"same text, conflicting labels"
+ecb02173,Microphone,270,Neutral,"good............,..............","same text, conflicting labels"
+ecb02203,Microphone,300,Positive,Great Product.,"same text, conflicting labels"
+ecb02204,Microphone,301,Positive,Authentic Product.,"same text, conflicting labels"
+ecb02206,Microphone,303,Positive,Original Product ✅,duplicate of an earlier row
+ecb02208,Microphone,305,Positive,☺️😍🥰 খুবই ভালো,duplicate of an earlier row
+ecb02209,Microphone,306,Neutral,ভালো প্রোডাক্ট,"same text, conflicting labels"
+ecb02211,Microphone,308,Neutral,onk valo,"same text, conflicting labels"
+ecb02212,Microphone,309,Neutral,very good,"same text, conflicting labels"
+ecb02213,Microphone,310,Positive,nice,"same text, conflicting labels"
+ecb02214,Microphone,311,Neutral,good,"same text, conflicting labels"
+ecb02230,Microphone,327,Neutral,ভালো ছিলো,"same text, conflicting labels"
+ecb02236,Microphone,333,Positive,অসাধারণ,duplicate of an earlier row
+ecb02249,Microphone,346,Neutral,vlo,"same text, conflicting labels"
+ecb02252,Microphone,349,Neutral,ভাল কাজ করে,"same text, conflicting labels"
+ecb02253,Microphone,350,Positive,Satisfied,"same text, conflicting labels"
+ecb02266,Microphone,363,Neutral,Thank You,"same text, conflicting labels"
+ecb02267,Microphone,364,Positive,Original,duplicate of an earlier row
+ecb02270,Microphone,367,Neutral,ভালো জিনিস,"same text, conflicting labels"
+ecb02274,Microphone,371,Neutral,👌,"no letters (emoji, digits or punctuation only)"
+ecb02332,Microphone,429,Positive,অনেক ভালো একটা প্রোডাক্ট,duplicate of an earlier row
+ecb02350,Microphone,447,Neutral,Well,"same text, conflicting labels"
+ecb02377,Microphone,474,Positive,Authentic 👍,duplicate of an earlier row
+ecb02455,Microphone,552,Positive,"Good Quality Product, recommended",duplicate of an earlier row
+ecb02484,Microphone,581,Positive,"original product, thanks",duplicate of an earlier row
+ecb02491,Microphone,588,Positive,Original product..Thanks,duplicate of an earlier row
+ecb02516,Microphone,613,Positive,excellent product,duplicate of an earlier row
+ecb02517,Microphone,614,Positive,onek valo product..,"same text, conflicting labels"
+ecb02519,Microphone,616,Positive,original product.,duplicate of an earlier row
+ecb02520,Microphone,617,Positive,authentic product,"same text, conflicting labels"
+ecb02523,Microphone,620,Positive,value for money 💰,"same text, conflicting labels"
+ecb02533,Microphone,630,Positive,Good product 😊,"same text, conflicting labels"
+ecb02535,Microphone,632,Neutral,মোটা মুটি ভালো,"same text, conflicting labels"
+ecb02546,Microphone,643,Positive,Great Product,"same text, conflicting labels"
+ecb02547,Microphone,644,Positive,nice product,"same text, conflicting labels"
+ecb02549,Microphone,646,Neutral,good enough,"same text, conflicting labels"
+ecb02552,Microphone,649,Positive,Recommended,duplicate of an earlier row
+ecb02562,Microphone,659,Neutral,😑😑,"no letters (emoji, digits or punctuation only)"
+ecb02564,Microphone,661,Positive,Original.,duplicate of an earlier row
+ecb02566,Microphone,663,Positive,excellent,duplicate of an earlier row
+ecb02567,Microphone,664,Positive,VERY NICE,duplicate of an earlier row
+ecb02568,Microphone,665,Neutral,ভালো না,"same text, conflicting labels"
+ecb02569,Microphone,666,Neutral,Just wow,"same text, conflicting labels"
+ecb02570,Microphone,667,Positive,খুব ভালো,duplicate of an earlier row
+ecb02571,Microphone,668,Neutral,not bad,"same text, conflicting labels"
+ecb02572,Microphone,669,Neutral,ভালোনা,"same text, conflicting labels"
+ecb02573,Microphone,670,Neutral,ভালোই,"same text, conflicting labels"
+ecb02574,Microphone,671,Neutral,Good.,"same text, conflicting labels"
+ecb02575,Microphone,672,Positive,great,"same text, conflicting labels"
+ecb02576,Microphone,673,Neutral,Valo,"same text, conflicting labels"
+ecb02577,Microphone,674,Neutral,ভালো,"same text, conflicting labels"
+ecb02578,Microphone,675,Neutral,ভালই,"same text, conflicting labels"
+ecb02580,Microphone,677,Neutral,Good👍,"same text, conflicting labels"
+ecb02581,Microphone,678,Positive,good product 👍,"same text, conflicting labels"
+ecb02594,Microphone,691,Positive,খুব ভালো সবাই নিতে পারেন।,duplicate of an earlier row
+ecb02596,Microphone,693,Neutral,super 😊👍👍,"same text, conflicting labels"
+ecb02623,Microphone,720,Positive,Very good quality,duplicate of an earlier row
+ecb02624,Microphone,721,Positive,nice 👍,"same text, conflicting labels"
+ecb02660,Microphone,757,Neutral,Ok,"same text, conflicting labels"
+ecb02661,Microphone,758,Positive,nice product....,"same text, conflicting labels"
+ecb02701,Microphone,798,Neutral,good one....,"same text, conflicting labels"
+ecb02704,Microphone,801,Positive,recommended 🔥,duplicate of an earlier row
+ecb02706,Microphone,803,Positive,awesome,duplicate of an earlier row
+ecb02714,Microphone,811,Positive,best one,duplicate of an earlier row
+ecb02724,Microphone,821,Positive,Good Quality,"same text, conflicting labels"
+ecb02729,Microphone,826,Neutral,valoi mota moti 🙂,duplicate of an earlier row
+ecb02768,Microphone,865,Positive,Great product 😁,"same text, conflicting labels"
+ecb02780,Microphone,877,Neutral,Good 👍,"same text, conflicting labels"
+ecb02813,Microphone,910,Neutral,this product is good,"same text, conflicting labels"
+ecb02817,Microphone,914,Neutral,good 👍🏻 product,"same text, conflicting labels"
+ecb02818,Microphone,915,Positive,Great! Products,duplicate of an earlier row
+ecb02819,Microphone,916,Positive,very nice product,"same text, conflicting labels"
+ecb02821,Microphone,918,Positive,Good product.,"same text, conflicting labels"
+ecb02822,Microphone,919,Neutral,it was good,"same text, conflicting labels"
+ecb02952,ChargingCable,128,Positive,Very nice product,"same text, conflicting labels"
+ecb02955,ChargingCable,131,Positive,মোটামুটি ভালোই,"same text, conflicting labels"
+ecb02959,ChargingCable,135,Positive,ভালো,"same text, conflicting labels"
+ecb02961,ChargingCable,137,Neutral,🤍🌸,"no letters (emoji, digits or punctuation only)"
+ecb02962,ChargingCable,138,Positive,awesome,duplicate of an earlier row
+ecb02963,ChargingCable,139,Positive,good,"same text, conflicting labels"
+ecb03098,ChargingCable,274,Positive,This product is good,"same text, conflicting labels"
+ecb03100,ChargingCable,276,Positive,আলহামদুলিল্লাহ ভালো,duplicate of an earlier row
+ecb03102,ChargingCable,278,Positive,very good quality.,duplicate of an earlier row
+ecb03105,ChargingCable,281,Positive,very good quality,duplicate of an earlier row
+ecb03111,ChargingCable,287,Positive,ভালো নিতে পারেন,"same text, conflicting labels"
+ecb03112,ChargingCable,288,Positive,Good quality. ..,"same text, conflicting labels"
+ecb03117,ChargingCable,293,Positive,Good overall 😁,"same text, conflicting labels"
+ecb03118,ChargingCable,294,Positive,Good product,"same text, conflicting labels"
+ecb03119,ChargingCable,295,Positive,মোটামুটি ভালো,"same text, conflicting labels"
+ecb03120,ChargingCable,296,Positive,Nice product👍,"same text, conflicting labels"
+ecb03123,ChargingCable,299,Positive,good quality,"same text, conflicting labels"
+ecb03124,ChargingCable,300,Neutral,মোটামুটি ভাল,"same text, conflicting labels"
+ecb03125,ChargingCable,301,Positive,nice product,"same text, conflicting labels"
+ecb03127,ChargingCable,303,Positive,Very useful,"same text, conflicting labels"
+ecb03128,ChargingCable,304,Positive,recommended,duplicate of an earlier row
+ecb03134,ChargingCable,310,Positive,Very nice,duplicate of an earlier row
+ecb03136,ChargingCable,312,Positive,onk valo..,"same text, conflicting labels"
+ecb03138,ChargingCable,314,Positive,Very good,"same text, conflicting labels"
+ecb03140,ChargingCable,316,Positive,great,"same text, conflicting labels"
+ecb03141,ChargingCable,317,Positive,Nice,"same text, conflicting labels"
+ecb03142,ChargingCable,318,Positive,best,duplicate of an earlier row
+ecb03143,ChargingCable,319,Neutral,ok,"same text, conflicting labels"
+ecb03144,ChargingCable,320,Positive,valo,"same text, conflicting labels"
+ecb03145,ChargingCable,321,Negative,bad,"same text, conflicting labels"
+ecb03149,ChargingCable,325,Positive,অনেক ভালো,duplicate of an earlier row
+ecb03150,ChargingCable,326,Positive,ভালো আছে,"same text, conflicting labels"
+ecb03152,ChargingCable,328,Positive,খুব ভালো,duplicate of an earlier row
+ecb03154,ChargingCable,330,Neutral,fine,"same text, conflicting labels"
+ecb03155,ChargingCable,331,Neutral,not good,"same text, conflicting labels"
+ecb03156,ChargingCable,332,Positive,Good.,"same text, conflicting labels"
+ecb03157,ChargingCable,333,Neutral,Valoi,"same text, conflicting labels"
+ecb03158,ChargingCable,334,Neutral,মোটামুটি,duplicate of an earlier row
+ecb03160,ChargingCable,336,Positive,vlo,"same text, conflicting labels"
+ecb03219,ChargingCable,395,Positive,"genuine product, recommended",duplicate of an earlier row
+ecb03222,ChargingCable,398,Neutral,ভালোই,"same text, conflicting labels"
+ecb03295,ChargingCable,471,Positive,🥰🥰🥰🥰🥰🥰🥰🥰,"no letters (emoji, digits or punctuation only)"
+ecb03296,ChargingCable,472,Positive,good quality product,"same text, conflicting labels"
+ecb03307,ChargingCable,483,Neutral,Alhamdulillah 🥰,"same text, conflicting labels"
+ecb03320,ChargingCable,496,Positive,👍,"no letters (emoji, digits or punctuation only)"
+ecb03339,ChargingCable,515,Positive,Very Good Product.,duplicate of an earlier row
+ecb03341,ChargingCable,517,Positive,valo...ase nite paren!!!!,"same text, conflicting labels"
+ecb03348,ChargingCable,524,Positive,Great product,"same text, conflicting labels"
+ecb03349,ChargingCable,525,Negative,মোটামুটি খারাপ না,"same text, conflicting labels"
+ecb03350,ChargingCable,526,Positive,good cable.,duplicate of an earlier row
+ecb03352,ChargingCable,528,Neutral,wonderful,"same text, conflicting labels"
+ecb03353,ChargingCable,529,Positive,good quality.,"same text, conflicting labels"
+ecb03354,ChargingCable,530,Neutral,not bad,"same text, conflicting labels"
+ecb03377,ChargingCable,553,Positive,Good 👍,"same text, conflicting labels"
+ecb03382,ChargingCable,558,Positive,Good product. Recommend.,duplicate of an earlier row
+ecb03385,ChargingCable,561,Positive,good Enough,"same text, conflicting labels"
+ecb03395,ChargingCable,571,Positive,"excellent,thanks",duplicate of an earlier row
+ecb03409,ChargingCable,585,Neutral,Authentic product,"same text, conflicting labels"
+ecb03417,ChargingCable,593,Neutral,thank you,"same text, conflicting labels"
+ecb03433,ChargingCable,609,Neutral,Super fast delivery,"same text, conflicting labels"
+ecb03447,ChargingCable,623,Positive,Satisfied.....,"same text, conflicting labels"
+ecb03457,ChargingCable,633,Positive,Good product . Recommend !,duplicate of an earlier row
+ecb03458,ChargingCable,634,Positive,Good Quality. recommended,duplicate of an earlier row
+ecb03459,ChargingCable,635,Positive,Good product।। Satisfied ❤️,duplicate of an earlier row
+ecb03465,ChargingCable,641,Positive,nice.,"same text, conflicting labels"
+ecb03466,ChargingCable,642,Positive,Good Products.,duplicate of an earlier row
+ecb03468,ChargingCable,644,Positive,Best one ❤️,duplicate of an earlier row
+ecb03469,ChargingCable,645,Positive,nice cable,duplicate of an earlier row
+ecb03499,ChargingCable,675,Positive,Good product.,"same text, conflicting labels"
+ecb03506,ChargingCable,682,Negative,ফাস্ট চার্জ হয় না।,duplicate of an earlier row
+ecb03507,ChargingCable,683,Neutral,Average🙂,duplicate of an earlier row
+ecb03514,ChargingCable,690,Positive,Satisfied,"same text, conflicting labels"
+ecb03515,ChargingCable,691,Positive,🎯🎯 good,"same text, conflicting labels"
+ecb03516,ChargingCable,692,Neutral,Well,"same text, conflicting labels"
+ecb03522,ChargingCable,698,Positive,khub valo,duplicate of an earlier row
+ecb03587,ChargingCable,763,Neutral,দাম অনুযায়ী ঠিক আছে ❤️,"same text, conflicting labels"
+ecb03596,ChargingCable,772,Positive,খুবই ভালো,duplicate of an earlier row
+ecb03606,ChargingCable,782,Neutral,fast charge hoy,"same text, conflicting labels"
+ecb03607,ChargingCable,783,Positive,Valo...chaile nite paren...,"same text, conflicting labels"
+ecb03700,ChargingCable,876,Positive,Alhamdulillah good product,duplicate of an earlier row
+ecb03704,ChargingCable,880,Neutral,100% authentic product 👍,"same text, conflicting labels"
+ecb03715,ChargingCable,891,Positive,Great Product👌🏻👌🏻,"same text, conflicting labels"
+ecb03720,ChargingCable,896,Positive,value for money,"same text, conflicting labels"
+ecb03725,ChargingCable,901,Positive,Good product!,"same text, conflicting labels"
+ecb03732,ChargingCable,908,Positive,It's good,"same text, conflicting labels"
+ecb03736,ChargingCable,912,Neutral,গুড,"same text, conflicting labels"
+ecb03739,ChargingCable,915,Positive,ভালো ছিলো,"same text, conflicting labels"
+ecb03740,ChargingCable,916,Positive,nice 👍,"same text, conflicting labels"
+ecb03742,ChargingCable,918,Positive,ভাল,"same text, conflicting labels"
+ecb03748,ChargingCable,924,Positive,"good, recommended",duplicate of an earlier row
+ecb03757,ChargingCable,933,Positive,❤️❤️❤️❤️❤️,"no letters (emoji, digits or punctuation only)"
+ecb03763,ChargingCable,939,Positive,"onek valo product,,,,","same text, conflicting labels"
+ecb03766,ChargingCable,942,Positive,nice 🥰🥰,"same text, conflicting labels"
+ecb03768,ChargingCable,944,Positive,very good product,duplicate of an earlier row
+ecb03769,ChargingCable,945,Positive,worth the price 👌,duplicate of an earlier row
+ecb03784,ChargingCable,960,Negative,ফাস্ট চার্জ হয় না 😑,duplicate of an earlier row
+ecb03788,ChargingCable,964,Positive,চমৎকার।,duplicate of an earlier row
+ecb03794,ChargingCable,970,Positive,Good product... fast charging,duplicate of an earlier row
+ecb03803,ChargingCable,979,Positive,সুন্দর,duplicate of an earlier row
+ecb03804,ChargingCable,980,Positive,good product🙂,"same text, conflicting labels"
+ecb03806,ChargingCable,982,Positive,Alhamdulillah vlo,duplicate of an earlier row
+ecb03816,ChargingCable,992,Positive,Good product … recommended,duplicate of an earlier row
+ecb03828,ChargingCable,1004,Neutral,poor quality,"same text, conflicting labels"
+ecb03868,ChargingCable,1044,Positive,Its good,"same text, conflicting labels"
+ecb03901,ChargingCable,1077,Positive,Product quality is good.,duplicate of an earlier row
+ecb03916,ChargingCable,1092,Positive,অনেক ভালো সবাই নিতে পারেন,duplicate of an earlier row
+ecb03931,ChargingCable,1107,Neutral,Gd product✌🏿,"same text, conflicting labels"
+ecb03933,ChargingCable,1109,Positive,❤️❤️,"no letters (emoji, digits or punctuation only)"
+ecb03938,ChargingCable,1114,Positive,Good one,"same text, conflicting labels"
+ecb03940,ChargingCable,1116,Neutral,Valona,"same text, conflicting labels"
+ecb03944,ChargingCable,1120,Positive,good service,"same text, conflicting labels"
+ecb03980,ChargingCable,1156,Neutral,Works.,duplicate of an earlier row
+ecb03981,ChargingCable,1157,Positive,Cable is good,duplicate of an earlier row
+ecb03992,ChargingCable,1168,Positive,Good for price,"same text, conflicting labels"
+ecb04055,ChargingCable,1231,Positive,Best............ .. .... .........,duplicate of an earlier row
+ecb04065,ChargingCable,1241,Neutral,working perfectly,"same text, conflicting labels"
+ecb04067,ChargingCable,1243,Positive,Good 👍😊😊,"same text, conflicting labels"
+ecb04068,ChargingCable,1244,Positive,valoi ase,"same text, conflicting labels"
+ecb04070,ChargingCable,1246,Positive,good products,duplicate of an earlier row
+ecb04082,ChargingCable,1258,Positive,good product ❤️,"same text, conflicting labels"
+ecb04086,ChargingCable,1262,Positive,🥰🥰,"no letters (emoji, digits or punctuation only)"
+ecb04087,ChargingCable,1263,Neutral,এক কথায় অসাধারণ।,"same text, conflicting labels"
+ecb04114,ChargingCable,1290,Neutral,Проводом для зарядки полностью доволен. поддерживает функцию быстрой зарядки.рекомендую.,letters of another script only
+ecb04159,ChargingCable,1335,Positive,Nice product.,"same text, conflicting labels"
+ecb04168,ChargingCable,1344,Positive,দাম অনুযায়ী অনেক ভালো 💙🤍,duplicate of an earlier row
+ecb04186,ChargingCable,1362,Positive,Good products 😍,duplicate of an earlier row
+ecb04190,ChargingCable,1366,Positive,Overall good 😊,"same text, conflicting labels"
+ecb04196,ChargingCable,1372,Positive,Very good✔️💝,"same text, conflicting labels"
+ecb04204,ChargingCable,1380,Neutral,gd product,"same text, conflicting labels"
+ecb04205,ChargingCable,1381,Positive,good item,duplicate of an earlier row
+ecb04212,ChargingCable,1388,Neutral,Valoi...,"same text, conflicting labels"
+ecb04220,ChargingCable,1396,Positive,onek valo,"same text, conflicting labels"
+ecb04221,ChargingCable,1397,Positive,Excellent 👌,duplicate of an earlier row
+ecb04230,ChargingCable,1406,Positive,Same as pictures. Excellent item.,duplicate of an earlier row
+ecb04245,ChargingCable,1421,Positive,Good product! 👍,"same text, conflicting labels"
+ecb04250,ChargingCable,1426,Neutral,xoss,"same text, conflicting labels"
+ecb04259,ChargingCable,1435,Positive,Good working.,"same text, conflicting labels"
+ecb04262,ChargingCable,1438,Positive,vlo product,duplicate of an earlier row
+ecb04278,ChargingCable,1454,Positive,excellent,duplicate of an earlier row
+ecb04280,ChargingCable,1456,Positive,"Good product, recommended",duplicate of an earlier row
+ecb04282,ChargingCable,1458,Neutral,supper,"same text, conflicting labels"
+ecb04289,ChargingCable,1465,Negative,Very bad,duplicate of an earlier row
+ecb04296,ChargingCable,1472,Positive,Good quality product.,"same text, conflicting labels"
+ecb04327,ChargingCable,1503,Negative,"No fast charging support, this is copy. Buy from other seller 50tk more. Instead of 1h it takes 4h to charge with 30w charger",duplicate of an earlier row
+ecb04349,ChargingCable,1525,Negative,fake product,duplicate of an earlier row
+ecb04367,ChargingCable,1543,Negative,worst product,duplicate of an earlier row
+ecb04438,ChargingAdapter,18,Positive,nice product,"same text, conflicting labels"
+ecb04527,ChargingAdapter,107,Positive,Nice product.,"same text, conflicting labels"
+ecb04529,ChargingAdapter,109,Positive,Nice one. 💕,duplicate of an earlier row
+ecb04547,ChargingAdapter,127,Positive,very good product highly recommended,duplicate of an earlier row
+ecb04565,ChargingAdapter,145,Positive,good Quality.,"same text, conflicting labels"
+ecb04566,ChargingAdapter,146,Positive,good product,"same text, conflicting labels"
+ecb04569,ChargingAdapter,149,Positive,very good😍,"same text, conflicting labels"
+ecb04581,ChargingAdapter,161,Positive,সেরা,"same text, conflicting labels"
+ecb04599,ChargingAdapter,179,Positive,Good product,"same text, conflicting labels"
+ecb04602,ChargingAdapter,182,Positive,Fully Satisfied,duplicate of an earlier row
+ecb04609,ChargingAdapter,189,Neutral,Good one,"same text, conflicting labels"
+ecb04610,ChargingAdapter,190,Neutral,ok,"same text, conflicting labels"
+ecb04618,ChargingAdapter,198,Neutral,🩴,"no letters (emoji, digits or punctuation only)"
+ecb04624,ChargingAdapter,204,Positive,nice .....,"same text, conflicting labels"
+ecb04637,ChargingAdapter,217,Positive,Good Product,"same text, conflicting labels"
+ecb04638,ChargingAdapter,218,Positive,Nice,"same text, conflicting labels"
+ecb04640,ChargingAdapter,220,Positive,good products,duplicate of an earlier row
+ecb04641,ChargingAdapter,221,Positive,Nice,"same text, conflicting labels"
+ecb04644,ChargingAdapter,224,Neutral,👍👍,"no letters (emoji, digits or punctuation only)"
+ecb04645,ChargingAdapter,225,Neutral,Good one!,"same text, conflicting labels"
+ecb04648,ChargingAdapter,228,Positive,Fast charge hoy.Recommended Quality good. Recommended.,duplicate of an earlier row
+ecb04649,ChargingAdapter,229,Negative,fake product. Qr code match kore na. Doesn’t charge at all.,duplicate of an earlier row
+ecb04650,ChargingAdapter,230,Neutral,faltu adapter. r theke 10 watt r adapter valo perform kore,duplicate of an earlier row
+ecb04652,ChargingAdapter,232,Neutral,Though it has some heating issue but it's working fine. Support fast charging.quality is good.price was 310/-.,duplicate of an earlier row
+ecb04653,ChargingAdapter,233,Negative,Ank slow charge hoi...1A o ase na. waste of money.,duplicate of an earlier row
+ecb04654,ChargingAdapter,234,Positive,ধন্যবাদ সেলারকে ভালো একটা প্রোডাক্ট দেওয়ার জন্য ❤️ worth buying this,duplicate of an earlier row
+ecb04655,ChargingAdapter,235,Neutral,মোটামোটি ভাল।টিকবে কতদিন তা নিয়ে সন্দেহ থেকেই যায়।,duplicate of an earlier row
+ecb04656,ChargingAdapter,236,Positive,"khub e valo peyechi, jar jar lage nite paren.....",duplicate of an earlier row
+ecb04657,ChargingAdapter,237,Negative,"Fraud Seller, They have sent me damaged charger",duplicate of an earlier row
+ecb04658,ChargingAdapter,238,Positive,good Quality.,"same text, conflicting labels"
+ecb04659,ChargingAdapter,239,Positive,good product,"same text, conflicting labels"
+ecb04660,ChargingAdapter,240,Positive,Product same as described. Highly recommend!,duplicate of an earlier row
+ecb04661,ChargingAdapter,241,Positive,very good😍,"same text, conflicting labels"
+ecb04662,ChargingAdapter,242,Positive,Quality Good. but heat hoy phone and chaeger,duplicate of an earlier row
+ecb04663,ChargingAdapter,243,Negative,faltu keu niyen na charge onek late kore hoy,duplicate of an earlier row
+ecb04664,ChargingAdapter,244,Negative,খুব বাজে একটা চার্জার 5 মিনিটে 1 পার্সেন হয়,duplicate of an earlier row
+ecb04666,ChargingAdapter,246,Positive,received original product tnx seller,duplicate of an earlier row
+ecb04703,ChargingAdapter,283,Neutral,gd products tnx u Daraz,duplicate of an earlier row
+ecb04704,ChargingAdapter,284,Positive,Good Product satisfied 🤩,duplicate of an earlier row
+ecb04709,ChargingAdapter,289,Neutral,good.,"same text, conflicting labels"
+ecb04711,ChargingAdapter,291,Neutral,Good,"same text, conflicting labels"
+ecb04744,ChargingAdapter,324,Positive,value for money,"same text, conflicting labels"
+ecb04750,ChargingAdapter,330,Positive,very good product ❤️,duplicate of an earlier row
+ecb04820,ChargingAdapter,400,Negative,not working properly,duplicate of an earlier row
+ecb04824,ChargingAdapter,404,Neutral,works as expected,"same text, conflicting labels"
+ecb04841,ChargingAdapter,421,Positive,works perfectly,duplicate of an earlier row
+ecb04843,ChargingAdapter,423,Negative,charger ta kaj kore na,duplicate of an earlier row
+ecb04845,ChargingAdapter,425,Neutral,heating problem ache,duplicate of an earlier row
+ecb04849,ChargingAdapter,429,Neutral,product ta motamuti,duplicate of an earlier row
+ecb04853,ChargingAdapter,433,Positive,nice product,"same text, conflicting labels"
+ecb04856,ChargingAdapter,436,Positive,value for money,"same text, conflicting labels"
+ecb04859,ChargingAdapter,439,Neutral,average quality,"same text, conflicting labels"
+ecb04862,ChargingAdapter,442,Positive,fast charge hoy,"same text, conflicting labels"
+ecb04864,ChargingAdapter,444,Negative,fake product,duplicate of an earlier row
+ecb04866,ChargingAdapter,446,Neutral,charger ta thik ache,duplicate of an earlier row
+ecb04868,ChargingAdapter,448,Negative,ekdom baje charger,duplicate of an earlier row
+ecb04873,ChargingAdapter,453,Negative,slow charging issue,duplicate of an earlier row
+ecb04875,ChargingAdapter,455,Neutral,usable product,duplicate of an earlier row
+ecb04877,ChargingAdapter,457,Positive,excellent product,duplicate of an earlier row
+ecb04886,ChargingAdapter,466,Neutral,good overall,"same text, conflicting labels"
+ecb04887,ChargingAdapter,467,Neutral,charging time beshi,duplicate of an earlier row
+ecb04888,ChargingAdapter,468,Negative,quality kharap,duplicate of an earlier row
+ecb04890,ChargingAdapter,470,Neutral,average performance,duplicate of an earlier row
+ecb04895,ChargingAdapter,475,Negative,very bad quality,duplicate of an earlier row
+ecb04900,ChargingAdapter,480,Negative,slow charging,duplicate of an earlier row
+ecb04904,ChargingAdapter,484,Positive,value for money,"same text, conflicting labels"
+ecb04907,ChargingAdapter,487,Neutral,average charger,duplicate of an earlier row
+ecb04912,ChargingAdapter,492,Negative,fake product,duplicate of an earlier row
+ecb05000,ChargingAdapter,580,Positive,Good product and condition of it was nice,duplicate of an earlier row
+ecb05020,ChargingAdapter,600,Positive,fully satisfied 💜💜,duplicate of an earlier row
+ecb05024,ChargingAdapter,604,Positive,Great product,"same text, conflicting labels"
+ecb05025,ChargingAdapter,605,Neutral,good charger,duplicate of an earlier row
+ecb05026,ChargingAdapter,606,Positive,good product,"same text, conflicting labels"
+ecb05028,ChargingAdapter,608,Neutral,average!,duplicate of an earlier row
+ecb05029,ChargingAdapter,609,Neutral,good,"same text, conflicting labels"
+ecb05030,ChargingAdapter,610,Neutral,good,"same text, conflicting labels"
+ecb05031,ChargingAdapter,611,Neutral,good,"same text, conflicting labels"
+ecb05039,ChargingAdapter,619,Positive,ভালো,"same text, conflicting labels"
+ecb05146,ChargingAdapter,726,Positive,good quality product ♥️,"same text, conflicting labels"
+ecb05156,ChargingAdapter,736,Positive,Very good product 💯,duplicate of an earlier row
+ecb05157,ChargingAdapter,737,Positive,Original product 👌❤️,duplicate of an earlier row
+ecb05158,ChargingAdapter,738,Positive,good products 💞💗,duplicate of an earlier row
+ecb05164,ChargingAdapter,744,Positive,Very good product❤️,duplicate of an earlier row
+ecb05167,ChargingAdapter,747,Neutral,Alhamdulillah 🤘🔥,"same text, conflicting labels"
+ecb05168,ChargingAdapter,748,Positive,very good quality,duplicate of an earlier row
+ecb05171,ChargingAdapter,751,Positive,Good Product 🥰🥰,"same text, conflicting labels"
+ecb05172,ChargingAdapter,752,Positive,quality is good,duplicate of an earlier row
+ecb05173,ChargingAdapter,753,Positive,ভালো নিতে পারেন,"same text, conflicting labels"
+ecb05175,ChargingAdapter,755,Neutral,Average Quality,"same text, conflicting labels"
+ecb05178,ChargingAdapter,758,Positive,ভাল।নিতে পারেন,duplicate of an earlier row
+ecb05179,ChargingAdapter,759,Positive,Good Product,"same text, conflicting labels"
+ecb05180,ChargingAdapter,760,Positive,good Product,"same text, conflicting labels"
+ecb05181,ChargingAdapter,761,Positive,good product,"same text, conflicting labels"
+ecb05182,ChargingAdapter,762,Positive,Good product!,"same text, conflicting labels"
+ecb05183,ChargingAdapter,763,Positive,good product,"same text, conflicting labels"
+ecb05184,ChargingAdapter,764,Positive,Good product,"same text, conflicting labels"
+ecb05185,ChargingAdapter,765,Positive,Good quality,"same text, conflicting labels"
+ecb05187,ChargingAdapter,767,Positive,Good product,"same text, conflicting labels"
+ecb05188,ChargingAdapter,768,Positive,good quality.,"same text, conflicting labels"
+ecb05190,ChargingAdapter,770,Neutral,Motamuti valo,"same text, conflicting labels"
+ecb05192,ChargingAdapter,772,Positive,Good Quality.,"same text, conflicting labels"
+ecb05195,ChargingAdapter,775,Positive,recommended,duplicate of an earlier row
+ecb05196,ChargingAdapter,776,Positive,good product,"same text, conflicting labels"
+ecb05198,ChargingAdapter,778,Positive,good product,"same text, conflicting labels"
+ecb05200,ChargingAdapter,780,Positive,good product,"same text, conflicting labels"
+ecb05201,ChargingAdapter,781,Positive,good product,"same text, conflicting labels"
+ecb05202,ChargingAdapter,782,Neutral,Good charger,duplicate of an earlier row
+ecb05203,ChargingAdapter,783,Positive,ভালো জিনিস,"same text, conflicting labels"
+ecb05204,ChargingAdapter,784,Positive,onek valo,"same text, conflicting labels"
+ecb05207,ChargingAdapter,787,Positive,Perfect 👌,"same text, conflicting labels"
+ecb05208,ChargingAdapter,788,Positive,অনেক ভালো,duplicate of an earlier row
+ecb05209,ChargingAdapter,789,Neutral,Good,"same text, conflicting labels"
+ecb05210,ChargingAdapter,790,Neutral,good,"same text, conflicting labels"
+ecb05211,ChargingAdapter,791,Neutral,good,"same text, conflicting labels"
+ecb05212,ChargingAdapter,792,Neutral,good,"same text, conflicting labels"
+ecb05213,ChargingAdapter,793,Positive,ভালো,"same text, conflicting labels"
+ecb05215,ChargingAdapter,795,Positive,very nice,duplicate of an earlier row
+ecb05216,ChargingAdapter,796,Positive,valo,"same text, conflicting labels"
+ecb05217,ChargingAdapter,797,Neutral,good,"same text, conflicting labels"
+ecb05219,ChargingAdapter,799,Neutral,All good,"same text, conflicting labels"
+ecb05220,ChargingAdapter,800,Positive,valo,"same text, conflicting labels"
+ecb05221,ChargingAdapter,801,Neutral,good,"same text, conflicting labels"
+ecb05222,ChargingAdapter,802,Neutral,good,"same text, conflicting labels"
+ecb05223,ChargingAdapter,803,Neutral,good,"same text, conflicting labels"
+ecb05224,ChargingAdapter,804,Positive,nice,"same text, conflicting labels"
+ecb05225,ChargingAdapter,805,Positive,nice,"same text, conflicting labels"
+ecb05226,ChargingAdapter,806,Neutral,good,"same text, conflicting labels"
+ecb05227,ChargingAdapter,807,Neutral,Good,"same text, conflicting labels"
+ecb05228,ChargingAdapter,808,Neutral,good,"same text, conflicting labels"
+ecb05229,ChargingAdapter,809,Neutral,Good,"same text, conflicting labels"
+ecb05231,ChargingAdapter,811,Neutral,good,"same text, conflicting labels"
+ecb05232,ChargingAdapter,812,Neutral,good,"same text, conflicting labels"
+ecb05234,ChargingAdapter,814,Neutral,good,"same text, conflicting labels"
+ecb05235,ChargingAdapter,815,Neutral,good,"same text, conflicting labels"
+ecb05236,ChargingAdapter,816,Neutral,good,"same text, conflicting labels"
+ecb05238,ChargingAdapter,818,Neutral,good,"same text, conflicting labels"
+ecb05239,ChargingAdapter,819,Neutral,Good,"same text, conflicting labels"
+ecb05240,ChargingAdapter,820,Neutral,great,"same text, conflicting labels"
+ecb05241,ChargingAdapter,821,Neutral,Okay,duplicate of an earlier row
+ecb05242,ChargingAdapter,822,Neutral,okay,duplicate of an earlier row
+ecb05243,ChargingAdapter,823,Positive,valoi,"same text, conflicting labels"
+ecb05244,ChargingAdapter,824,Neutral,Good,"same text, conflicting labels"
+ecb05259,ChargingAdapter,839,Neutral,"low quality product, er cheye Hoco/Foneng er 18w charger gulo valo. Hotas",duplicate of an earlier row
+ecb05269,ChargingAdapter,849,Neutral,bad,"same text, conflicting labels"
+ecb05293,ChargingAdapter,873,Positive,very satisfied,duplicate of an earlier row
+ecb05294,ChargingAdapter,874,Positive,good product.,"same text, conflicting labels"
+ecb05295,ChargingAdapter,875,Positive,Recommended,duplicate of an earlier row
+ecb05296,ChargingAdapter,876,Positive,nice,"same text, conflicting labels"
+ecb05326,ChargingAdapter,906,Neutral,Good good,"same text, conflicting labels"
+ecb05327,ChargingAdapter,907,Positive,মোটামুটি ভালো,"same text, conflicting labels"
+ecb05335,ChargingAdapter,915,Positive,good product,"same text, conflicting labels"
+ecb05337,ChargingAdapter,917,Positive,valo,"same text, conflicting labels"
+ecb05340,ChargingAdapter,920,Positive,মোটামুটি ভালো,"same text, conflicting labels"
+ecb05341,ChargingAdapter,921,Positive,অনেক ভালো ☺️,duplicate of an earlier row
+ecb05343,ChargingAdapter,923,Positive,nice,"same text, conflicting labels"
+ecb05357,ChargingAdapter,937,Positive,Quality is good,duplicate of an earlier row
+ecb05358,ChargingAdapter,938,Positive,good product,"same text, conflicting labels"
+ecb05374,ChargingAdapter,954,Neutral,Good!,"same text, conflicting labels"
+ecb05376,ChargingAdapter,956,Positive,Nice 👍,"same text, conflicting labels"
+ecb05391,ChargingAdapter,971,Positive,very good product....,duplicate of an earlier row
+ecb05393,ChargingAdapter,973,Positive,good products,duplicate of an earlier row
+ecb05394,ChargingAdapter,974,Positive,Good Product,"same text, conflicting labels"
+ecb05395,ChargingAdapter,975,Positive,perfect,"same text, conflicting labels"
+ecb05407,ChargingAdapter,987,Positive,Genuine Product😍,duplicate of an earlier row
+ecb05408,ChargingAdapter,988,Positive,Very good product,duplicate of an earlier row
+ecb05416,ChargingAdapter,996,Positive,Good product. Satisfied,duplicate of an earlier row
+ecb05418,ChargingAdapter,998,Positive,Very good product,duplicate of an earlier row
+ecb05419,ChargingAdapter,999,Positive,Authentic product.,"same text, conflicting labels"
+ecb05420,ChargingAdapter,1000,Neutral,Good,"same text, conflicting labels"
+ecb05429,ChargingAdapter,1009,Positive,"Alhamdulillah, Valo",duplicate of an earlier row
+ecb05431,ChargingAdapter,1011,Neutral,good deal,"same text, conflicting labels"
+ecb05434,ChargingAdapter,1014,Neutral,👍,"no letters (emoji, digits or punctuation only)"
+ecb05464,ChargingAdapter,1044,Positive,Thanks seller,duplicate of an earlier row
+ecb05465,ChargingAdapter,1045,Neutral,alhamdulillah,"same text, conflicting labels"
+ecb05467,ChargingAdapter,1047,Positive,Genuine product. Recommended.,duplicate of an earlier row
+ecb05487,ChargingAdapter,1067,Positive,Recommend 👌,duplicate of an earlier row
+ecb05515,ChargingAdapter,1095,Positive,valo,"same text, conflicting labels"
+ecb05546,ChargingAdapter,1126,Positive,Vai Sob thik ache but turbo charger na eta 3.0 quick charger. Authentic product... very well packaged.. received on time... would recommend the seller..,duplicate of an earlier row
+ecb05548,ChargingAdapter,1128,Neutral,good,"same text, conflicting labels"
+ecb05596,ChargingAdapter,1176,Positive,original product🥰,duplicate of an earlier row
+ecb05601,ChargingAdapter,1181,Positive,Best Product ❤️‍🔥,duplicate of an earlier row
+ecb05616,ChargingAdapter,1196,Positive,Original Product 🙂,duplicate of an earlier row
+ecb05656,ChargingAdapter,1236,Neutral,good one,"same text, conflicting labels"
+ecb05657,ChargingAdapter,1237,Neutral,👍 good,"same text, conflicting labels"
+ecb05658,ChargingAdapter,1238,Positive,valoi ❤️,"same text, conflicting labels"
+ecb05668,ChargingAdapter,1248,Positive,good Product,"same text, conflicting labels"
+ecb05675,ChargingAdapter,1255,Neutral,good,"same text, conflicting labels"
+ecb05686,ChargingAdapter,1266,Positive,nice,"same text, conflicting labels"
+ecb05687,ChargingAdapter,1267,Positive,Original 🥰,duplicate of an earlier row
+ecb05688,ChargingAdapter,1268,Neutral,good charger,duplicate of an earlier row
+ecb05690,ChargingAdapter,1270,Neutral,good,"same text, conflicting labels"
+ecb05691,ChargingAdapter,1271,Positive,good product,"same text, conflicting labels"
+ecb05692,ChargingAdapter,1272,Positive,good product,"same text, conflicting labels"
+ecb05694,ChargingAdapter,1274,Neutral,good,"same text, conflicting labels"
+ecb05695,ChargingAdapter,1275,Neutral,great,"same text, conflicting labels"
+ecb05725,ChargingAdapter,1305,Positive,100% original product,duplicate of an earlier row
+ecb05728,ChargingAdapter,1308,Positive,satisfied,"same text, conflicting labels"
+ecb05729,ChargingAdapter,1309,Neutral,Good,"same text, conflicting labels"
+ecb05768,ChargingAdapter,1348,Neutral,1,"no letters (emoji, digits or punctuation only)"
+ecb05772,ChargingAdapter,1352,Neutral,good,"same text, conflicting labels"
+ecb05833,ChargingAdapter,1413,Positive,Very Good product,duplicate of an earlier row
+ecb05835,ChargingAdapter,1415,Positive,এক কথায় অসাধারণ 👌👌,"same text, conflicting labels"
+ecb05837,ChargingAdapter,1417,Positive,Very good product😁,duplicate of an earlier row
+ecb05838,ChargingAdapter,1418,Positive,খুব ভালো প্রোডাক্ট,duplicate of an earlier row
+ecb05839,ChargingAdapter,1419,Positive,Best at this price.,duplicate of an earlier row
+ecb05846,ChargingAdapter,1426,Positive,Very good product,duplicate of an earlier row
+ecb05848,ChargingAdapter,1428,Neutral,Good as expected.,"same text, conflicting labels"
+ecb05849,ChargingAdapter,1429,Positive,onek valo product,"same text, conflicting labels"
+ecb05850,ChargingAdapter,1430,Positive,Very good product,duplicate of an earlier row
+ecb05856,ChargingAdapter,1436,Positive,original.....,duplicate of an earlier row
+ecb05858,ChargingAdapter,1438,Positive,good product,"same text, conflicting labels"
+ecb05859,ChargingAdapter,1439,Positive,good product,"same text, conflicting labels"
+ecb05860,ChargingAdapter,1440,Positive,Good Quality,"same text, conflicting labels"
+ecb05861,ChargingAdapter,1441,Positive,Good product,"same text, conflicting labels"
+ecb05862,ChargingAdapter,1442,Positive,Good Product,"same text, conflicting labels"
+ecb05863,ChargingAdapter,1443,Positive,good product,"same text, conflicting labels"
+ecb05864,ChargingAdapter,1444,Neutral,good charger,duplicate of an earlier row
+ecb05865,ChargingAdapter,1445,Positive,good product,"same text, conflicting labels"
+ecb05866,ChargingAdapter,1446,Positive,good product,"same text, conflicting labels"
+ecb05867,ChargingAdapter,1447,Neutral,Not so good,"same text, conflicting labels"
+ecb05879,ChargingAdapter,1459,Neutral,👎🏼👎🏼👎🏼,"no letters (emoji, digits or punctuation only)"
+ecb05884,ChargingAdapter,1464,Neutral,মোটামুটি,duplicate of an earlier row
+ecb05885,ChargingAdapter,1465,Neutral,🙂🙂,"no letters (emoji, digits or punctuation only)"
+ecb05886,ChargingAdapter,1466,Neutral,good,"same text, conflicting labels"
+ecb05887,ChargingAdapter,1467,Neutral,good,"same text, conflicting labels"
+ecb05888,ChargingAdapter,1468,Neutral,Good,"same text, conflicting labels"
+ecb05889,ChargingAdapter,1469,Positive,best,duplicate of an earlier row
+ecb05890,ChargingAdapter,1470,Neutral,গুড,"same text, conflicting labels"
+ecb05892,ChargingAdapter,1472,Neutral,Ok,"same text, conflicting labels"
+ecb05911,ChargingAdapter,1491,Positive,good product,"same text, conflicting labels"
+ecb05987,ChargingAdapter,1567,Positive,orginal Product,"same text, conflicting labels"
+ecb05990,ChargingAdapter,1570,Neutral,joss,"same text, conflicting labels"
+ecb06012,ChargingAdapter,1592,Positive,Excellent Products,duplicate of an earlier row
+ecb06096,ChargingAdapter,1676,Neutral,good charger,duplicate of an earlier row
+ecb06100,ChargingAdapter,1680,Positive,good quality 💯💯💯💯💯💯😁😁😁,"same text, conflicting labels"
+ecb06111,ChargingAdapter,1691,Positive,fully satisfied,duplicate of an earlier row
+ecb06126,ChargingAdapter,1706,Positive,Very good charger.,duplicate of an earlier row
+ecb06137,ChargingAdapter,1717,Positive,Good product,"same text, conflicting labels"
+ecb06155,ChargingAdapter,1735,Positive,খুব ভালো 😘😘😘😘,duplicate of an earlier row
+ecb06156,ChargingAdapter,1736,Positive,excellent product,duplicate of an earlier row
+ecb06167,ChargingAdapter,1747,Neutral,good,"same text, conflicting labels"
+ecb06168,ChargingAdapter,1748,Positive,good product,"same text, conflicting labels"
+ecb06169,ChargingAdapter,1749,Positive,good product,"same text, conflicting labels"
+ecb06186,ChargingAdapter,1766,Positive,good product value for money,duplicate of an earlier row
+ecb06199,ChargingAdapter,1779,Positive,"Good product,thanks",duplicate of an earlier row
+ecb06201,ChargingAdapter,1781,Positive,Excellent product.,duplicate of an earlier row
+ecb06203,ChargingAdapter,1783,Positive,Very good charger,duplicate of an earlier row
+ecb06204,ChargingAdapter,1784,Positive,good product,"same text, conflicting labels"
+ecb06209,ChargingAdapter,1789,Positive,original product,duplicate of an earlier row
+ecb06213,ChargingAdapter,1793,Positive,Very Good Quality,duplicate of an earlier row
+ecb06217,ChargingAdapter,1797,Positive,good product 👌,"same text, conflicting labels"
+ecb06218,ChargingAdapter,1798,Positive,good product 😀,"same text, conflicting labels"
+ecb06220,ChargingAdapter,1800,Positive,Good quality!,"same text, conflicting labels"
+ecb06222,ChargingAdapter,1802,Neutral,Alhamdulillah,"same text, conflicting labels"
+ecb06223,ChargingAdapter,1803,Positive,Great product,"same text, conflicting labels"
+ecb06224,ChargingAdapter,1804,Positive,nice product..,"same text, conflicting labels"
+ecb06225,ChargingAdapter,1805,Neutral,It's good. 😄,"same text, conflicting labels"
+ecb06226,ChargingAdapter,1806,Positive,Good Product,"same text, conflicting labels"
+ecb06227,ChargingAdapter,1807,Positive,good product,"same text, conflicting labels"
+ecb06228,ChargingAdapter,1808,Positive,good product,"same text, conflicting labels"
+ecb06229,ChargingAdapter,1809,Positive,good product,"same text, conflicting labels"
+ecb06231,ChargingAdapter,1811,Positive,good product,"same text, conflicting labels"
+ecb06233,ChargingAdapter,1813,Positive,good product,"same text, conflicting labels"
+ecb06234,ChargingAdapter,1814,Positive,good product,"same text, conflicting labels"
+ecb06235,ChargingAdapter,1815,Neutral,good enough,"same text, conflicting labels"
+ecb06236,ChargingAdapter,1816,Positive,recommended,duplicate of an earlier row
+ecb06237,ChargingAdapter,1817,Positive,Best Product,duplicate of an earlier row
+ecb06238,ChargingAdapter,1818,Positive,good product,"same text, conflicting labels"
+ecb06239,ChargingAdapter,1819,Positive,good product,"same text, conflicting labels"
+ecb06240,ChargingAdapter,1820,Positive,good product,"same text, conflicting labels"
+ecb06241,ChargingAdapter,1821,Positive,Best Product,duplicate of an earlier row
+ecb06242,ChargingAdapter,1822,Positive,Good Product,"same text, conflicting labels"
+ecb06243,ChargingAdapter,1823,Positive,Good Product,"same text, conflicting labels"
+ecb06244,ChargingAdapter,1824,Positive,good quality,"same text, conflicting labels"
+ecb06246,ChargingAdapter,1826,Positive,nice product,"same text, conflicting labels"
+ecb06247,ChargingAdapter,1827,Neutral,very useful,"same text, conflicting labels"
+ecb06248,ChargingAdapter,1828,Positive,nice product,"same text, conflicting labels"
+ecb06249,ChargingAdapter,1829,Positive,Good Products,duplicate of an earlier row
+ecb06256,ChargingAdapter,1836,Neutral,good,"same text, conflicting labels"
+ecb06257,ChargingAdapter,1837,Positive,perfect..,"same text, conflicting labels"
+ecb06258,ChargingAdapter,1838,Neutral,good,"same text, conflicting labels"
+ecb06259,ChargingAdapter,1839,Positive,valo,"same text, conflicting labels"
+ecb06260,ChargingAdapter,1840,Neutral,mutamuti,duplicate of an earlier row
+ecb06261,ChargingAdapter,1841,Positive,very good,"same text, conflicting labels"
+ecb06262,ChargingAdapter,1842,Positive,ভালোই,"same text, conflicting labels"
+ecb06263,ChargingAdapter,1843,Neutral,good,"same text, conflicting labels"
+ecb06266,ChargingAdapter,1846,Neutral,Good,"same text, conflicting labels"
+ecb06267,ChargingAdapter,1847,Positive,very good,"same text, conflicting labels"
+ecb06268,ChargingAdapter,1848,Neutral,Good!!,"same text, conflicting labels"
+ecb06269,ChargingAdapter,1849,Neutral,Good one,"same text, conflicting labels"
+ecb06270,ChargingAdapter,1850,Positive,খুবই ভালো,duplicate of an earlier row
+ecb06272,ChargingAdapter,1852,Neutral,good,"same text, conflicting labels"
+ecb06274,ChargingAdapter,1854,Neutral,good,"same text, conflicting labels"
+ecb06275,ChargingAdapter,1855,Positive,nice 🙂,"same text, conflicting labels"
+ecb06276,ChargingAdapter,1856,Neutral,Good,"same text, conflicting labels"
+ecb06277,ChargingAdapter,1857,Neutral,good,"same text, conflicting labels"
+ecb06280,ChargingAdapter,1860,Neutral,good 😊,"same text, conflicting labels"
+ecb06281,ChargingAdapter,1861,Positive,Really Good,duplicate of an earlier row
+ecb06282,ChargingAdapter,1862,Positive,best in budget,duplicate of an earlier row
+ecb06285,ChargingAdapter,1865,Positive,good product,"same text, conflicting labels"
+ecb06286,ChargingAdapter,1866,Positive,best,duplicate of an earlier row
+ecb06288,ChargingAdapter,1868,Neutral,Gets the job done.,"same text, conflicting labels"
+ecb06292,ChargingAdapter,1872,Neutral,good,"same text, conflicting labels"
+ecb06298,ChargingAdapter,1878,Neutral,Good,"same text, conflicting labels"
+ecb06299,ChargingAdapter,1879,Positive,recommended,duplicate of an earlier row
+ecb06310,ChargingAdapter,1890,Neutral,Not bad,"same text, conflicting labels"
+ecb06322,ChargingAdapter,1902,Positive,Best quality,duplicate of an earlier row
+ecb06323,ChargingAdapter,1903,Positive,ভালো,"same text, conflicting labels"
+ecb06326,ChargingAdapter,1906,Positive,satisfied,"same text, conflicting labels"
+ecb06329,ChargingAdapter,1909,Positive,Good Product,"same text, conflicting labels"
+ecb06330,ChargingAdapter,1910,Positive,Good quality,"same text, conflicting labels"
+ecb06332,ChargingAdapter,1912,Positive,ভালোই,"same text, conflicting labels"
+ecb06336,ChargingAdapter,1916,Positive,excellent product,duplicate of an earlier row
+ecb06337,ChargingAdapter,1917,Neutral,Good Charger,duplicate of an earlier row
+ecb06342,ChargingAdapter,1922,Positive,ভালো সবাই নিতে পারেন ❤️❤️,duplicate of an earlier row
+ecb06343,ChargingAdapter,1923,Positive,good product 😄. recommended.,duplicate of an earlier row
+ecb06356,ChargingAdapter,1936,Neutral,great,"same text, conflicting labels"
+ecb06360,ChargingAdapter,1940,Neutral,not bad,"same text, conflicting labels"
+ecb06366,ChargingAdapter,1946,Positive,good quality 🥰🥰😍,"same text, conflicting labels"
+ecb06382,ChargingAdapter,1962,Positive,Good quality product,"same text, conflicting labels"
+ecb06385,ChargingAdapter,1965,Neutral,good 👍,"same text, conflicting labels"
+ecb06391,ChargingAdapter,1971,Positive,Good quality product!,"same text, conflicting labels"
+ecb06395,ChargingAdapter,1975,Neutral,gd......Quality,"same text, conflicting labels"
+ecb06396,ChargingAdapter,1976,Neutral,alhamdulillah,"same text, conflicting labels"
+ecb06397,ChargingAdapter,1977,Positive,very good product.,duplicate of an earlier row
+ecb06399,ChargingAdapter,1979,Positive,satisfied 😃,"same text, conflicting labels"
+ecb06406,ChargingAdapter,1986,Positive,excellent,duplicate of an earlier row
+ecb06410,ChargingAdapter,1990,Positive,very good product. recommended.,duplicate of an earlier row
+ecb06418,ChargingAdapter,1998,Neutral,joss,"same text, conflicting labels"
+ecb06419,ChargingAdapter,1999,Positive,Nice Products,duplicate of an earlier row
+ecb06421,ChargingAdapter,2001,Positive,Good product. Recommended,duplicate of an earlier row
+ecb06423,ChargingAdapter,2003,Positive,good product,"same text, conflicting labels"
+ecb06424,ChargingAdapter,2004,Positive,Nice one,duplicate of an earlier row
+ecb06425,ChargingAdapter,2005,Neutral,good,"same text, conflicting labels"
+ecb06427,ChargingAdapter,2007,Positive,Good product ❤️,"same text, conflicting labels"
+ecb06428,ChargingAdapter,2008,Neutral,noice😙,duplicate of an earlier row
+ecb06431,ChargingAdapter,2011,Neutral,ok,"same text, conflicting labels"
+ecb06445,ChargingAdapter,2025,Neutral,good deal,"same text, conflicting labels"
+ecb06447,ChargingAdapter,2027,Neutral,"আমি এই প্রোডাক্টটি ব্যবহার করে সন্তুষ্ট নই। বাহ্যিকভাবে দেখতে ভালো হলেও, ব্যবহার শুরু করার আগেই কানেকশন ও ভোল্টেজ সমস্যার কারণে ফোনে টেকনিক্যাল ইস্যু দেখা দেয়। এমনকি একদিনও ঠিকভাবে ব্যবহার করতে পারিনি। ওয়ারেন্টির উল্লেখ থাকলেও এখনো কোনো সহায়তা পাইনি। আমার অভিজ্ঞতা অনুযায়ী, প্রোডাক্টটি প্রত্যাশা পূরণ করতে পারেনি।",duplicate of an earlier row
+ecb06448,ChargingAdapter,2028,Positive,ভালো it’s good!!!,duplicate of an earlier row
+ecb06449,ChargingAdapter,2029,Negative,"নষ্ট চার্জার দিলেন। রিটার্ন দিলাম, আবার ব্যাক পাঠাচ্ছেন। আমি তো চার্জার কিনে ফেলছি আপনাদেরএই চার্জার দিয়ে কি করবো এখন?",duplicate of an earlier row
+ecb06450,ChargingAdapter,2030,Negative,৬ মাসে নষ্ট হয়ে গেছে। প্রোডাক্ট এ এক বছরের ওয়ারেন্টি দেওয়া কিন্তু আমি কোন ভাবে ওয়ারেন্ট নিতে পারছি না। সেলারের কাছ থেকে আমি চার দিন ধরে কিভাবে ওয়ারেন্টি নেব তা জানতে চাচ্ছি কিন্তু সে প্রথম দিন একটা কথা বলে আর মেসেজ দেখে না।,duplicate of an earlier row
+ecb06451,ChargingAdapter,2031,Negative,Not working after few months. Claimed warranty and was provided a new charger. That also went dead after few months.,duplicate of an earlier row
+ecb06452,ChargingAdapter,2032,Positive,excellent,duplicate of an earlier row
+ecb06453,ChargingAdapter,2033,Positive,"It's pretty good, recommended",duplicate of an earlier row
+ecb06454,ChargingAdapter,2034,Positive,"Original item, excellent service.",duplicate of an earlier row
+ecb06455,ChargingAdapter,2035,Positive,Good product. satisfactory level.,duplicate of an earlier row
+ecb06456,ChargingAdapter,2036,Positive,very good product. recommended.,duplicate of an earlier row
+ecb06457,ChargingAdapter,2037,Positive,Nice product with ontime delivery,duplicate of an earlier row
+ecb06458,ChargingAdapter,2038,Positive,"good product, fast charging compatible",duplicate of an earlier row
+ecb06459,ChargingAdapter,2039,Positive,Best Quality Charger for Pixel Phones,duplicate of an earlier row
+ecb06460,ChargingAdapter,2040,Neutral,I got what I wanted....,duplicate of an earlier row
+ecb06461,ChargingAdapter,2041,Neutral,I bought 2 charger from the seller but one is okay but other one is empty nothing in the box,duplicate of an earlier row
+ecb06462,ChargingAdapter,2042,Neutral,Works ok but looks cheap,duplicate of an earlier row
+ecb06463,ChargingAdapter,2043,Neutral,Received without cable & warranty card.,duplicate of an earlier row
+ecb06464,ChargingAdapter,2044,Neutral,joss,"same text, conflicting labels"
+ecb06465,ChargingAdapter,2045,Positive,Nice Products,duplicate of an earlier row
+ecb06466,ChargingAdapter,2046,Neutral,Bery good. মোটামুটি,duplicate of an earlier row
+ecb06467,ChargingAdapter,2047,Positive,Good product. Recommended,duplicate of an earlier row
+ecb06468,ChargingAdapter,2048,Neutral,tamon Valo na motamoti,duplicate of an earlier row
+ecb06469,ChargingAdapter,2049,Positive,good product,"same text, conflicting labels"
+ecb06470,ChargingAdapter,2050,Positive,Nice one,duplicate of an earlier row
+ecb06471,ChargingAdapter,2051,Neutral,good,"same text, conflicting labels"
+ecb06472,ChargingAdapter,2052,Neutral,wonder full,duplicate of an earlier row
+ecb06473,ChargingAdapter,2053,Positive,Good product ❤️,"same text, conflicting labels"
+ecb06474,ChargingAdapter,2054,Neutral,noice😙,duplicate of an earlier row
+ecb06475,ChargingAdapter,2055,Neutral,আস্তে আস্তে হয়..বাল দিছে এটা আমার ১৮ ওয়াট সাপোর্ট করে না। বুঝেশুনে কিনবেন,duplicate of an earlier row
+ecb06476,ChargingAdapter,2056,Neutral,অনেকদিন পর ব্যবহার করে তারপর রেখে দিচ্ছি আমার ব্যবহার করা বেস্ট প্রডাক্ট,duplicate of an earlier row
+ecb06477,ChargingAdapter,2057,Neutral,ok,"same text, conflicting labels"
+ecb06478,ChargingAdapter,2058,Neutral,onk hit hoy fast charger support kore na,duplicate of an earlier row
+ecb06479,ChargingAdapter,2059,Negative,The charger was good but a few months later it stopped working 🙂,duplicate of an earlier row
+ecb06480,ChargingAdapter,2060,Positive,Charger valona eita,duplicate of an earlier row
+ecb06481,ChargingAdapter,2061,Positive,"Valo na,,10-12 watt pawa jay. Er beshi watt uthe na",duplicate of an earlier row
+ecb06482,ChargingAdapter,2062,Neutral,আজকে হাতে পাইলাম কিন্তু টাইপ সি টু সি কাজ করছে না,duplicate of an earlier row
+ecb06483,ChargingAdapter,2063,Neutral,অনেক ধন্যবাদ দারাজ,duplicate of an earlier row
+ecb06484,ChargingAdapter,2064,Negative,Very bad one. Nosto hoia geche 2 week por.,duplicate of an earlier row
+ecb06485,ChargingAdapter,2065,Neutral,Totally disappointed with the service. I bought this from positive reviews that it can adapt with any type of fast charging. my realme 6 gets fully charged with the official charger within 1 hour 5/10 minutes whereas it takes almost 2 hour 10 minutes from 1 to 100 %. It is a quick charger that supports highest 7/8 watts not that 30 watts. if anyone is looking for a substitute of 18 watt charger it's good but not the replacement of 30 watt. Totally disappointed.,duplicate of an earlier row
+ecb06486,ChargingAdapter,2066,Negative,দুইবার বিদ্যুৎ টানা আসা-যাওয়ার ফলে এ চার্জারটি নষ্ট হয়ে গেল ….শুধু এইটুকুর জন্য একটা চার্জ নষ্ট হয়ে যাবে এটা কি মানা যায়… আরো যেগুলি বাসায় ইলেকট্রিক জিনিসপত্র আছে আরো চার্জার আছে ওই গুলির তো কোন সমস্যা হয়নি …,duplicate of an earlier row
+ecb06487,ChargingAdapter,2067,Negative,ফালতু আর বাজে চার্জার। মোটেও ফাস্ট চার্জ হয় না।,duplicate of an earlier row
+ecb06488,ChargingAdapter,2068,Positive,প্রডাক্ট ভালো ছিলোনা,duplicate of an earlier row
+ecb06489,ChargingAdapter,2069,Negative,"I recently encountered an unfortunate situation with a certified product I purchased on Daraz. The item I received did not match the certified specifications, prompting me to initiate a refund promptly. While I appreciate the initial steps taken for the refund process, I am disappointed that the refund amount has not been credited to my account as expected. Timely refunds are crucial for customer satisfaction, and this delay has been inconvenient for me. I urge Daraz to expedite the resolution",duplicate of an earlier row
+ecb06490,ChargingAdapter,2070,Negative,ekdom baje jinish type-c teke jokon cherge dei tokon 1st time 30w kaj kore pore adapter gorom howar por 18w o tik moto kaj kore na,duplicate of an earlier row
+ecb06491,ChargingAdapter,2071,Neutral,good deal,"same text, conflicting labels"
+ecb06492,ChargingAdapter,2072,Neutral,3.8 watt e charge hcche.. baaler charger,duplicate of an earlier row
+ecb06497,ChargingAdapter,2077,Positive,good quality,"same text, conflicting labels"
+ecb06512,ChargingAdapter,2092,Positive,Satisfied.,"same text, conflicting labels"
+ecb06533,ChargingAdapter,2113,Positive,good product,"same text, conflicting labels"
+ecb06537,ChargingAdapter,2117,Neutral,Good,"same text, conflicting labels"
+ecb06543,ChargingAdapter,2123,Positive,Alhamdulillah 100% original product with best price 100% recommended,duplicate of an earlier row
+ecb06551,ChargingAdapter,2131,Positive,Authentic product🤩,"same text, conflicting labels"
+ecb06554,ChargingAdapter,2134,Positive,Good Product 🥀👍🏻,"same text, conflicting labels"
+ecb06557,ChargingAdapter,2137,Positive,Excellent 👌,duplicate of an earlier row
+ecb06558,ChargingAdapter,2138,Positive,good product,"same text, conflicting labels"
+ecb06586,ChargingAdapter,2166,Positive,Good product..,"same text, conflicting labels"
+ecb06594,ChargingAdapter,2174,Positive,Authentic Product,"same text, conflicting labels"
+ecb06595,ChargingAdapter,2175,Positive,original product.,duplicate of an earlier row
+ecb06598,ChargingAdapter,2178,Positive,Authentic product,"same text, conflicting labels"
+ecb06610,ChargingAdapter,2190,Positive,Original product,duplicate of an earlier row
+ecb06620,ChargingAdapter,2200,Positive,Good Product.. Recommend!!,duplicate of an earlier row
+ecb06626,ChargingAdapter,2206,Positive,authentic products,duplicate of an earlier row
+ecb06630,ChargingAdapter,2210,Positive,Excellent product,duplicate of an earlier row
+ecb06631,ChargingAdapter,2211,Positive,authentic Product,"same text, conflicting labels"
+ecb06632,ChargingAdapter,2212,Positive,authentic product.,"same text, conflicting labels"
+ecb06634,ChargingAdapter,2214,Positive,original products,duplicate of an earlier row
+ecb06635,ChargingAdapter,2215,Positive,original product,duplicate of an earlier row
+ecb06636,ChargingAdapter,2216,Positive,original product,duplicate of an earlier row
+ecb06637,ChargingAdapter,2217,Positive,original product,duplicate of an earlier row
+ecb06641,ChargingAdapter,2221,Positive,Good quality 👍,"same text, conflicting labels"
+ecb06642,ChargingAdapter,2222,Positive,good products,duplicate of an earlier row
+ecb06644,ChargingAdapter,2224,Positive,good product 🤍,"same text, conflicting labels"
+ecb06645,ChargingAdapter,2225,Neutral,great charger,duplicate of an earlier row
+ecb06648,ChargingAdapter,2228,Positive,good quality,"same text, conflicting labels"
+ecb06649,ChargingAdapter,2229,Positive,Good product,"same text, conflicting labels"
+ecb06650,ChargingAdapter,2230,Positive,Good product,"same text, conflicting labels"
+ecb06656,ChargingAdapter,2236,Positive,very good,"same text, conflicting labels"
+ecb06657,ChargingAdapter,2237,Neutral,good,"same text, conflicting labels"
+ecb06659,ChargingAdapter,2239,Neutral,good,"same text, conflicting labels"
+ecb06660,ChargingAdapter,2240,Positive,khub valo,duplicate of an earlier row
+ecb06661,ChargingAdapter,2241,Neutral,good,"same text, conflicting labels"
+ecb06662,ChargingAdapter,2242,Positive,Nice 👍🙂,"same text, conflicting labels"
+ecb06663,ChargingAdapter,2243,Positive,Best,duplicate of an earlier row
+ecb06664,ChargingAdapter,2244,Positive,সেরা✊🖤,"same text, conflicting labels"
+ecb06665,ChargingAdapter,2245,Positive,best,duplicate of an earlier row
+ecb06666,ChargingAdapter,2246,Neutral,Good,"same text, conflicting labels"
+ecb06667,ChargingAdapter,2247,Positive,good products,duplicate of an earlier row
+ecb06668,ChargingAdapter,2248,Positive,ভালো,"same text, conflicting labels"
+ecb06669,ChargingAdapter,2249,Neutral,Good.,"same text, conflicting labels"
+ecb06670,ChargingAdapter,2250,Neutral,Good,"same text, conflicting labels"
+ecb06671,ChargingAdapter,2251,Positive,Best😇,duplicate of an earlier row
+ecb06672,ChargingAdapter,2252,Neutral,good,"same text, conflicting labels"
+ecb06673,ChargingAdapter,2253,Positive,bhalo chilo,"same text, conflicting labels"
+ecb06676,ChargingAdapter,2256,Positive,Authentic product,"same text, conflicting labels"
+ecb06681,ChargingAdapter,2261,Positive,valo,"same text, conflicting labels"
+ecb06682,ChargingAdapter,2262,Positive,ভাল কাজ করে,"same text, conflicting labels"
+ecb06690,ChargingAdapter,2270,Positive,best,duplicate of an earlier row
+ecb06691,ChargingAdapter,2271,Positive,valo,"same text, conflicting labels"
+ecb06692,ChargingAdapter,2272,Positive,valo cilo,"same text, conflicting labels"
+ecb06698,ChargingAdapter,2278,Positive,Original product ❤️‍🩹,duplicate of an earlier row
+ecb06700,ChargingAdapter,2280,Positive,দাম অনুযায়ী ঠিকঠাক 🙂,"same text, conflicting labels"
+ecb06702,ChargingAdapter,2282,Positive,Good product!,"same text, conflicting labels"
+ecb06703,ChargingAdapter,2283,Positive,Good product 🩶,"same text, conflicting labels"
+ecb06705,ChargingAdapter,2285,Positive,Nice,"same text, conflicting labels"
+ecb06711,ChargingAdapter,2291,Positive,best,duplicate of an earlier row
+ecb06712,ChargingAdapter,2292,Neutral,Good one,"same text, conflicting labels"
+ecb06713,ChargingAdapter,2293,Positive,Valo,"same text, conflicting labels"
+ecb06715,ChargingAdapter,2295,Positive,valo cilo,"same text, conflicting labels"
+ecb06716,ChargingAdapter,2296,Positive,This product is very good,duplicate of an earlier row
+ecb06718,ChargingAdapter,2298,Positive,Authentic Product,"same text, conflicting labels"
+ecb06719,ChargingAdapter,2299,Neutral,Good,"same text, conflicting labels"
+ecb06730,ChargingAdapter,2310,Positive,valo,"same text, conflicting labels"
+ecb06731,ChargingAdapter,2311,Positive,nice product,"same text, conflicting labels"
+ecb06732,ChargingAdapter,2312,Neutral,the product is good,"same text, conflicting labels"
+ecb06735,ChargingAdapter,2315,Neutral,Good,"same text, conflicting labels"
+ecb06737,ChargingAdapter,2317,Neutral,good,"same text, conflicting labels"
+ecb06738,ChargingAdapter,2318,Neutral,good,"same text, conflicting labels"
+ecb06739,ChargingAdapter,2319,Positive,Nice Quality 😘😘,duplicate of an earlier row
+ecb06745,ChargingAdapter,2325,Positive,authentic product,"same text, conflicting labels"
+ecb06747,ChargingAdapter,2327,Positive,Authentic Product,"same text, conflicting labels"
+ecb06748,ChargingAdapter,2328,Positive,good quality,"same text, conflicting labels"
+ecb06750,ChargingAdapter,2330,Neutral,working well,"same text, conflicting labels"
+ecb06751,ChargingAdapter,2331,Positive,100% authentic,duplicate of an earlier row
+ecb06753,ChargingAdapter,2333,Neutral,Thanks,"same text, conflicting labels"
+ecb06755,ChargingAdapter,2335,Positive,good Product,"same text, conflicting labels"
+ecb06756,ChargingAdapter,2336,Positive,original,duplicate of an earlier row
+ecb06757,ChargingAdapter,2337,Positive,Original,duplicate of an earlier row
+ecb06766,ChargingAdapter,2346,Negative,Fake product,duplicate of an earlier row
+ecb06778,SmartPhone,12,Positive,balo product,duplicate of an earlier row
+ecb06797,SmartPhone,31,Negative,Valo na,"same text, conflicting labels"
+ecb06802,SmartPhone,36,Positive,Nice Product,"same text, conflicting labels"
+ecb06810,SmartPhone,44,Positive,good phone.,duplicate of an earlier row
+ecb06818,SmartPhone,52,Neutral,আশা করা যায় ভালো হবে দেখা যাক কেমন হয়।,duplicate of an earlier row
+ecb06832,SmartPhone,66,Positive,very good 👍,"same text, conflicting labels"
+ecb06833,SmartPhone,67,Positive,nice,"same text, conflicting labels"
+ecb06851,SmartPhone,85,Positive,good,"same text, conflicting labels"
+ecb06853,SmartPhone,87,Positive,good good,"same text, conflicting labels"
+ecb06855,SmartPhone,89,Positive,good nice,"same text, conflicting labels"
+ecb06863,SmartPhone,97,Positive,good phone,duplicate of an earlier row
+ecb06879,SmartPhone,113,Positive,authentic.....,duplicate of an earlier row
+ecb06880,SmartPhone,114,Positive,as expected,"same text, conflicting labels"
+ecb06882,SmartPhone,116,Positive,Valo,"same text, conflicting labels"
+ecb06889,SmartPhone,123,Positive,Best in price,duplicate of an earlier row
+ecb06890,SmartPhone,124,Positive,💕🫰,"no letters (emoji, digits or punctuation only)"
+ecb06897,SmartPhone,131,Positive,ভালো,"same text, conflicting labels"
+ecb06924,WebCam,8,Positive,good,"same text, conflicting labels"
+ecb06925,WebCam,9,Positive,Satisfied,"same text, conflicting labels"
+ecb06931,WebCam,15,Positive,good quality,"same text, conflicting labels"
+ecb06932,WebCam,16,Positive,very nice,duplicate of an earlier row
+ecb06933,WebCam,17,Positive,awesome,duplicate of an earlier row
+ecb06936,WebCam,20,Positive,very good,"same text, conflicting labels"
+ecb06939,WebCam,23,Positive,Got the right product.,duplicate of an earlier row
+ecb06941,WebCam,25,Positive,good,"same text, conflicting labels"
+ecb06947,WebCam,31,Positive,Good product,"same text, conflicting labels"
+ecb06948,WebCam,32,Positive,Good product,"same text, conflicting labels"
+ecb06952,WebCam,36,Positive,ভালোই,"same text, conflicting labels"
+ecb06957,WebCam,41,Positive,Nice product.,"same text, conflicting labels"
+ecb06960,WebCam,44,Positive,nice Product,"same text, conflicting labels"
+ecb06961,WebCam,45,Positive,Overall good,"same text, conflicting labels"
+ecb06973,WebCam,57,Positive,good product,"same text, conflicting labels"
+ecb06974,WebCam,58,Positive,product valo,duplicate of an earlier row
+ecb06976,WebCam,60,Neutral,okay,duplicate of an earlier row
+ecb06980,WebCam,64,Positive,Awesome 🤩,duplicate of an earlier row
+ecb07010,WebCam,94,Positive,satisfied,"same text, conflicting labels"
+ecb07015,WebCam,99,Positive,great,"same text, conflicting labels"
+ecb07020,WebCam,104,Positive,Good,"same text, conflicting labels"
+ecb07066,SmartWatch,26,Neutral,মোটামুটি ভালো আছে,duplicate of an earlier row
+ecb07067,SmartWatch,27,Positive,Good product,"same text, conflicting labels"
+ecb07069,SmartWatch,29,Negative,ভালো না,"same text, conflicting labels"
+ecb07070,SmartWatch,30,Positive,Valo,"same text, conflicting labels"
+ecb07079,SmartWatch,39,Positive,"আলহামদুলিল্লাহ, ভাল মানের এবং যত্নসহকারে প্যাকেট করা ছিল পণ্যটি।চার্জ ব্যাকাপ ভালো থাকছে।সবমিলিয়ে ভালো মানের প্রডাক্ট পেয়েছি। সেলার এবং ডেলিভারিকারক ভাইকে অসংখ্য ধন্যবাদ।",duplicate of an earlier row
+ecb07080,SmartWatch,40,Neutral,"সত্যিই ঘড়িটা অসাধারণ খুব ভালো এবং কোয়ালিটি বিল অনেক ভালো আর চার্জ দশ দিন যায় ম্যাক্সিমাম, যা নিতে চান তারা অবশ্যই নিতে পারেন নিঃসন্দে 🌞",duplicate of an earlier row
+ecb07102,SmartWatch,62,Positive,good product,"same text, conflicting labels"
+ecb07104,SmartWatch,64,Positive,nice watch,duplicate of an earlier row
+ecb07105,SmartWatch,65,Positive,Good,"same text, conflicting labels"
+ecb07140,SmartWatch,100,Positive,Recommended 👍 ⭐️⭐️⭐️⭐️⭐️,duplicate of an earlier row
+ecb07147,SmartWatch,107,Neutral,মোটামুটি ভালো আছে,duplicate of an earlier row
+ecb07148,SmartWatch,108,Positive,এক কথায় অসাধারণ,"same text, conflicting labels"
+ecb07150,SmartWatch,110,Neutral,Fast delivery,"same text, conflicting labels"
+ecb07151,SmartWatch,111,Neutral,mota moti 😅😅,duplicate of an earlier row
+ecb07152,SmartWatch,112,Neutral,মোটামুটি ভালো,"same text, conflicting labels"
+ecb07153,SmartWatch,113,Positive,Thanks You 🥰,"same text, conflicting labels"
+ecb07154,SmartWatch,114,Positive,অনেক সুন্দর,duplicate of an earlier row
+ecb07155,SmartWatch,115,Positive,nice product,"same text, conflicting labels"
+ecb07156,SmartWatch,116,Positive,Good Product,"same text, conflicting labels"
+ecb07157,SmartWatch,117,Positive,Good Product,"same text, conflicting labels"
+ecb07158,SmartWatch,118,Positive,Good Product,"same text, conflicting labels"
+ecb07159,SmartWatch,119,Positive,Good product,"same text, conflicting labels"
+ecb07160,SmartWatch,120,Positive,nice product,"same text, conflicting labels"
+ecb07162,SmartWatch,122,Positive,very good,"same text, conflicting labels"
+ecb07164,SmartWatch,124,Positive,excellent,duplicate of an earlier row
+ecb07165,SmartWatch,125,Positive,so good,duplicate of an earlier row
+ecb07166,SmartWatch,126,Positive,nice,"same text, conflicting labels"
+ecb07168,SmartWatch,128,Positive,good,"same text, conflicting labels"
+ecb07169,SmartWatch,129,Positive,good,"same text, conflicting labels"
+ecb07170,SmartWatch,130,Positive,good,"same text, conflicting labels"
+ecb07171,SmartWatch,131,Positive,good,"same text, conflicting labels"
+ecb07188,SmartWatch,148,Neutral,quality dam onujai thik asea...but Bluetooth er satha connect korea use korle a... charge 1 din thake...amny amar moton time ar steps dekhar jonno nitah chaila valo aktah watch... display quality onk valo.....2nd time o nilam abbu r jonno,duplicate of an earlier row
+ecb07221,SmartWatch,181,Positive,Awesome,duplicate of an earlier row
+ecb07227,SmartWatch,187,Positive,valo nite paren,"same text, conflicting labels"
+ecb07232,SmartWatch,192,Positive,Good,"same text, conflicting labels"
+ecb07235,SmartWatch,195,Positive,nice,"same text, conflicting labels"
+ecb07240,SmartWatch,200,Positive,best,duplicate of an earlier row
+ecb07245,SmartWatch,205,Positive,Very good,"same text, conflicting labels"
+ecb07246,SmartWatch,206,Positive,great,"same text, conflicting labels"
+ecb07247,SmartWatch,207,Neutral,💯gd,"same text, conflicting labels"
+ecb07248,SmartWatch,208,Positive,ভালো ছিলো,"same text, conflicting labels"
+ecb07249,SmartWatch,209,Positive,good,"same text, conflicting labels"
+ecb07250,SmartWatch,210,Positive,ভালো ছিলো,"same text, conflicting labels"
+ecb07251,SmartWatch,211,Positive,good,"same text, conflicting labels"
+ecb07255,SmartWatch,215,Negative,চার্জ থাকে না,"same text, conflicting labels"
+ecb07263,SmartWatch,223,Neutral,মোটামুটি ভালো,"same text, conflicting labels"
+ecb07273,SmartWatch,233,Positive,Excellent product,duplicate of an earlier row
+ecb07274,SmartWatch,234,Positive,excellent product,duplicate of an earlier row
+ecb07278,SmartWatch,238,Positive,অনেক ভালো।,duplicate of an earlier row
+ecb07279,SmartWatch,239,Positive,good,"same text, conflicting labels"
+ecb07281,SmartWatch,241,Positive,good 😊,"same text, conflicting labels"
+ecb07282,SmartWatch,242,Positive,good,"same text, conflicting labels"
+ecb07362,SmartWatch,322,Positive,amazing product,"same text, conflicting labels"
+ecb07382,SmartWatch,342,Positive,very nice,duplicate of an earlier row
+ecb07387,SmartWatch,347,Neutral,দাম হিসাবে মোটামুটি ভালো,duplicate of an earlier row
+ecb07388,SmartWatch,348,Positive,good product 👍,"same text, conflicting labels"
+ecb07389,SmartWatch,349,Positive,good watch 👍,duplicate of an earlier row
+ecb07390,SmartWatch,350,Neutral,хорошие,letters of another script only
+ecb07391,SmartWatch,351,Positive,ভালোই,"same text, conflicting labels"
+ecb07394,SmartWatch,354,Positive,"It came quite quickly, the order is so far satisfied, the price corresponds to the quality, I recommend",duplicate of an earlier row
+ecb07400,SmartWatch,360,Positive,Delivery is super fast! This is my second order because I found it good with my previous order. May you prosper!,duplicate of an earlier row
+ecb07410,SmartWatch,370,Neutral,Very cool watch. The quality of performance is very high. Very similar to Apple Watch. The screen is just super quality.,duplicate of an earlier row
+ecb07415,SmartWatch,375,Neutral,"Great watch. The order arrived in 3 weeks. I ordered it as a present for my nephew. The nephew is happy, everything works.",duplicate of an earlier row
+ecb07417,SmartWatch,377,Positive,"Loved the product, excellent quality, beautiful, arrived before than I expected, fast delivery. Super indicate.",duplicate of an earlier row
+ecb07421,SmartWatch,381,Neutral,"The strap is very comfortable. The watch's display is clear and bright, and it turns on automatically when you turn your wrist",duplicate of an earlier row
+ecb07434,SmartWatch,394,Positive,Good,"same text, conflicting labels"
+ecb07541,Mouse,105,Positive,ভালো চাইলে নিতে পারেন,"same text, conflicting labels"
+ecb07554,Mouse,118,Positive,Nice quality,duplicate of an earlier row
+ecb07555,Mouse,119,Positive,ভালোই 🤍❤️‍🩹,"same text, conflicting labels"
+ecb07557,Mouse,121,Positive,very good 👍,"same text, conflicting labels"
+ecb07561,Mouse,125,Positive,Nice,"same text, conflicting labels"
+ecb07563,Mouse,127,Positive,Good product,"same text, conflicting labels"
+ecb07572,Mouse,136,Positive,Best product❤️‍🩹❤️‍🩹,duplicate of an earlier row
+ecb07702,Mouse,266,Positive,ভালো।,"same text, conflicting labels"
+ecb07703,Mouse,267,Positive,joss,"same text, conflicting labels"
+ecb07706,Mouse,270,Positive,Original product.,duplicate of an earlier row
+ecb07720,Mouse,284,Positive,Nice product,"same text, conflicting labels"
+ecb07721,Mouse,285,Positive,nice good,"same text, conflicting labels"
+ecb07723,Mouse,287,Neutral,fatafati,duplicate of an earlier row
+ecb07725,Mouse,289,Positive,Good product.,"same text, conflicting labels"
+ecb07728,Mouse,292,Positive,ভালোই চলছে।,duplicate of an earlier row
+ecb07756,Mouse,320,Positive,Good 👍,"same text, conflicting labels"
+ecb07762,Mouse,326,Positive,Great.,"same text, conflicting labels"
+ecb07773,Mouse,337,Positive,এক কথায় অসাধারণ ❣️,"same text, conflicting labels"
+ecb07795,Mouse,359,Positive,good products,duplicate of an earlier row
+ecb07806,Mouse,370,Positive,Good Product!,"same text, conflicting labels"
+ecb07837,Mouse,401,Positive,Genuine Product,duplicate of an earlier row
+ecb07840,Mouse,404,Positive,Good quality,"same text, conflicting labels"
+ecb07843,Mouse,407,Positive,best product,duplicate of an earlier row
+ecb07849,Mouse,413,Positive,valo,"same text, conflicting labels"
+ecb07851,Mouse,415,Positive,valoi,"same text, conflicting labels"
+ecb07852,Mouse,416,Positive,Best products,duplicate of an earlier row
+ecb07894,Mouse,458,Positive,অনেক ভালো,duplicate of an earlier row
+ecb07909,Mouse,473,Positive,খুব ভালো,duplicate of an earlier row
+ecb07910,Mouse,474,Positive,Recommended,duplicate of an earlier row
+ecb07913,Mouse,477,Positive,it’s good,"same text, conflicting labels"
+ecb07914,Mouse,478,Neutral,❣️🔥,"no letters (emoji, digits or punctuation only)"
+ecb07924,Mouse,488,Positive,good,"same text, conflicting labels"
+ecb07935,Mouse,499,Positive,খুব ভালো প্রোডাক্ট,duplicate of an earlier row
+ecb07941,Mouse,505,Positive,good one,"same text, conflicting labels"
+ecb07942,Mouse,506,Positive,অসাধারণ,duplicate of an earlier row
+ecb07957,Mouse,521,Positive,authentic product,"same text, conflicting labels"
+ecb07972,Mouse,536,Positive,working perfectly,"same text, conflicting labels"
+ecb07976,Mouse,540,Positive,Good deal,"same text, conflicting labels"
+ecb07977,Mouse,541,Positive,Nice one,duplicate of an earlier row
+ecb07978,Mouse,542,Neutral,ok,"same text, conflicting labels"
+ecb07980,Mouse,544,Positive,Very nice,duplicate of an earlier row
+ecb07982,Mouse,546,Positive,very nice product,"same text, conflicting labels"
+ecb08056,Mouse,620,Positive,VERY GOOD PRODUCT.,duplicate of an earlier row
+ecb08058,Mouse,622,Positive,vlo product,duplicate of an earlier row
+ecb08108,Mouse,672,Positive,Good product.Thanks Daraz.,duplicate of an earlier row
+ecb08124,Mouse,688,Neutral,Thank you.,"same text, conflicting labels"
+ecb08131,Mouse,695,Neutral,Everything is ok .😊😊,duplicate of an earlier row
+ecb08159,Mouse,723,Positive,quality product,duplicate of an earlier row
+ecb08194,Mouse,758,Positive,valo product,"same text, conflicting labels"
+ecb08200,Mouse,764,Neutral,wow,"same text, conflicting labels"
+ecb08208,Mouse,772,Positive,onek valo,"same text, conflicting labels"
+ecb08274,Mouse,838,Positive,good product recommended 😊,duplicate of an earlier row
+ecb08279,Mouse,843,Positive,Valo nite paren,"same text, conflicting labels"
+ecb08282,Mouse,846,Positive,Excellent 👍,duplicate of an earlier row
+ecb08285,Mouse,849,Positive,Excellent thanks,duplicate of an earlier row
+ecb08286,Mouse,850,Positive,Amazing!,duplicate of an earlier row
+ecb08288,Mouse,852,Positive,good.,"same text, conflicting labels"
+ecb08295,Mouse,859,Positive,very good product,duplicate of an earlier row
+ecb08316,Mouse,880,Positive,Good recommend,duplicate of an earlier row
+ecb08328,Mouse,892,Positive,Very good products 👍👍👍👍👍👍👍,duplicate of an earlier row
+ecb08337,Mouse,901,Positive,Very very good product.,duplicate of an earlier row
+ecb08400,Mouse,964,Positive,Recommended product ❤️,duplicate of an earlier row
+ecb08402,Mouse,966,Positive,Great product 👍🏻,"same text, conflicting labels"
+ecb08405,Mouse,969,Neutral,same as shown,duplicate of an earlier row
+ecb08406,Mouse,970,Positive,Working Fine,duplicate of an earlier row
+ecb08408,Mouse,972,Neutral,Works,duplicate of an earlier row
+ecb08467,Mouse,1031,Positive,Best in price,duplicate of an earlier row
+ecb08615,Mouse,1179,Positive,good product 👍🏼,"same text, conflicting labels"
+ecb08620,Mouse,1184,Positive,Satisfied,"same text, conflicting labels"
+ecb08621,Mouse,1185,Positive,not bad.,"same text, conflicting labels"
+ecb08622,Mouse,1186,Positive,nice great,"same text, conflicting labels"
+ecb08643,Mouse,1207,Positive,"working well by far, but I'd suggest to buy from the nearest tech store to claim the warranty","same text, conflicting labels"
+ecb08662,Mouse,1226,Positive,authentic product.,"same text, conflicting labels"
+ecb08677,Mouse,1241,Positive,excellent,duplicate of an earlier row
+ecb08689,Mouse,1253,Positive,ভালো প্রোডাক্ট,"same text, conflicting labels"
+ecb08711,Mouse,1275,Positive,Good quality ❤️❤️,"same text, conflicting labels"
+ecb08729,Mouse,1293,Positive,ভালো,"same text, conflicting labels"
+ecb08730,Mouse,1294,Positive,great,"same text, conflicting labels"
+ecb08731,Mouse,1295,Positive,darun,duplicate of an earlier row
+ecb08738,Mouse,1302,Positive,Good Service,"same text, conflicting labels"
+ecb08739,Mouse,1303,Positive,perfect,"same text, conflicting labels"
+ecb08742,Mouse,1306,Positive,Nice Products,duplicate of an earlier row
+ecb08753,Mouse,1317,Neutral,Thanks you,"same text, conflicting labels"
+ecb08767,Mouse,1331,Positive,Good good,"same text, conflicting labels"
+ecb08768,Mouse,1332,Positive,সেরা,"same text, conflicting labels"
+ecb08771,Mouse,1335,Positive,very nice!,duplicate of an earlier row
+ecb08781,Mouse,1345,Positive,খুবই ভালো একটা প্রোডাক্ট,duplicate of an earlier row
+ecb08791,Mouse,1355,Positive,Original product,duplicate of an earlier row
+ecb08792,Mouse,1356,Positive,best products👌,duplicate of an earlier row
+ecb08794,Mouse,1358,Positive,Great product,"same text, conflicting labels"
+ecb08795,Mouse,1359,Positive,Good product Good Product.,duplicate of an earlier row
+ecb08796,Mouse,1360,Positive,best,duplicate of an earlier row
+ecb08819,Mouse,1383,Positive,overall good,"same text, conflicting labels"
+ecb08887,Mouse,1451,Neutral,👍,"no letters (emoji, digits or punctuation only)"
+ecb08924,Mouse,1488,Positive,BEST ONE ?,duplicate of an earlier row
+ecb08946,Mouse,1510,Positive,good not bad👍👍👍👍👍👍,"same text, conflicting labels"
+ecb08948,Mouse,1512,Positive,nice product 👍👍👍👍❤️,"same text, conflicting labels"
+ecb08968,Mouse,1532,Neutral,মোটামুটি ভাল।,"same text, conflicting labels"
+ecb08972,Mouse,1536,Negative,খুবই বাজে,duplicate of an earlier row
+ecb09007,Mouse,1571,Positive,Very nice product ❤️❤️,"same text, conflicting labels"
+ecb09083,Mouse,1647,Positive,Good product ❤️,"same text, conflicting labels"
+ecb09106,Mouse,1670,Positive,Good product in this price.,duplicate of an earlier row
+ecb09114,Mouse,1678,Positive,Good product 🤟🤟,"same text, conflicting labels"
+ecb09121,Mouse,1685,Positive,Nice product...,"same text, conflicting labels"
+ecb09131,Mouse,1695,Positive,Good quality.Thanks Daraz.,duplicate of an earlier row
+ecb09206,Mouse,1770,Positive,অনেক ভালো সবাই নিতে পারেন,duplicate of an earlier row
+ecb09207,Mouse,1771,Positive,Good quality mouse,duplicate of an earlier row
+ecb09211,Mouse,1775,Positive,good quality...,"same text, conflicting labels"
+ecb09213,Mouse,1777,Positive,Very Good,"same text, conflicting labels"
+ecb09214,Mouse,1778,Negative,bad,"same text, conflicting labels"
+ecb09215,Mouse,1779,Neutral,as expected...!!!,"same text, conflicting labels"
+ecb09217,Mouse,1781,Positive,excellent product,duplicate of an earlier row
+ecb09239,Mouse,1803,Positive,good quality.,"same text, conflicting labels"
+ecb09245,Mouse,1809,Positive,good product .love it,duplicate of an earlier row
+ecb09253,Mouse,1817,Positive,good product 😀💯,"same text, conflicting labels"
+ecb09306,Mouse,1870,Positive,Good. Recommended,duplicate of an earlier row
+ecb09377,Mouse,1941,Positive,excellent 🤩,duplicate of an earlier row
+ecb09381,Mouse,1945,Negative,very bad,duplicate of an earlier row
+ecb09473,Router,93,Positive,Good Product,"same text, conflicting labels"
+ecb09483,Router,103,Neutral,nice,"same text, conflicting labels"
+ecb09510,Router,130,Positive,Authentic Product,"same text, conflicting labels"
+ecb09596,Router,216,Positive,AWESOME 😎💯,duplicate of an earlier row
+ecb09636,Router,256,Positive,Authentic!,duplicate of an earlier row
+ecb09657,Router,277,Neutral,good,"same text, conflicting labels"
+ecb09658,Router,278,Positive,Good product 🤚🏿,"same text, conflicting labels"
+ecb09659,Router,279,Neutral,Amazing product.,"same text, conflicting labels"
+ecb09660,Router,280,Positive,Good product.,"same text, conflicting labels"
+ecb09661,Router,281,Positive,excellent ❣️,duplicate of an earlier row
+ecb09737,Router,357,Positive,অনেক ভালো সবাই নিতে পারেন 🙂,duplicate of an earlier row
+ecb09741,Router,361,Positive,very good product. ☺,duplicate of an earlier row
+ecb09744,Router,364,Neutral,valo nite paren,"same text, conflicting labels"
+ecb09747,Router,367,Neutral,good service,"same text, conflicting labels"
+ecb09754,Router,374,Neutral,আলহামদুলিল্লাহ ❤️❤️❤️,"same text, conflicting labels"
+ecb09832,Router,452,Positive,খুব ভালো,duplicate of an earlier row
+ecb09852,Router,472,Neutral,এক কথায় সেরা,"same text, conflicting labels"
+ecb09886,Router,506,Positive,authentic products....,duplicate of an earlier row
+ecb09890,Router,510,Neutral,nice 👍,"same text, conflicting labels"
+ecb09903,Router,523,Neutral,everything is good 💯,"same text, conflicting labels"
+ecb09904,Router,524,Neutral,good Nice,"same text, conflicting labels"
+ecb09905,Router,525,Neutral,value for money.,"same text, conflicting labels"
+ecb09909,Router,529,Neutral,gd products,duplicate of an earlier row
+ecb09937,Router,557,Neutral,মোটামুটি,duplicate of an earlier row
+ecb09947,Router,567,Neutral,Nice product,"same text, conflicting labels"
+ecb10036,Router,656,Neutral,it's good,"same text, conflicting labels"
+ecb10040,Router,660,Neutral,Always ok,duplicate of an earlier row
+ecb10042,Router,662,Neutral,great product ☺️,"same text, conflicting labels"
+ecb10044,Router,664,Positive,very good,"same text, conflicting labels"
+ecb10059,Router,679,Positive,ভালো,"same text, conflicting labels"
+ecb10060,Router,680,Neutral,Satisfied,"same text, conflicting labels"
+ecb10088,Router,708,Neutral,fast delivery 🫡,"same text, conflicting labels"
+ecb10106,Router,726,Positive,Recommended,duplicate of an earlier row
+ecb10108,Router,728,Negative,not bad,"same text, conflicting labels"
+ecb10123,Router,743,Neutral,good quality product,"same text, conflicting labels"
+ecb10147,Router,767,Neutral,Onk valo product,"same text, conflicting labels"
+ecb10148,Router,768,Positive,ভালো সবাই নিতে পারেন 🥰,duplicate of an earlier row
+ecb10152,Router,772,Positive,good products,duplicate of an earlier row
+ecb10154,Router,774,Neutral,nice🥰,"same text, conflicting labels"
+ecb10155,Router,775,Neutral,🤟🤟🤟,"no letters (emoji, digits or punctuation only)"
+ecb10192,Router,812,Neutral,Thanks ❤❤❤❤,"same text, conflicting labels"
+ecb10195,Router,815,Neutral,valo product.,"same text, conflicting labels"
+ecb10196,Router,816,Positive,খুব ভালো।,duplicate of an earlier row
+ecb10199,Router,819,Neutral,Good Quality Product 😍👍❤️,"same text, conflicting labels"
+ecb10200,Router,820,Positive,ভালো💝👎👎👎👎👍👍👎🫶🫶👍,"same text, conflicting labels"
+ecb10229,Router,849,Neutral,Very nice product,"same text, conflicting labels"
+ecb10263,Router,883,Positive,আলহামদুলিল্লাহ ভালো,duplicate of an earlier row
+ecb10266,Router,886,Neutral,valo chaile nite paren,"same text, conflicting labels"
+ecb10269,Router,889,Positive,ভালো নিতে পারেন,"same text, conflicting labels"
+ecb10270,Router,890,Positive,মোটামুটি ভালো।,"same text, conflicting labels"
+ecb10272,Router,892,Positive,ভালো❤️❤️❤️,"same text, conflicting labels"
+ecb10274,Router,894,Neutral,works good,"same text, conflicting labels"
+ecb10277,Router,897,Neutral,good good,"same text, conflicting labels"
+ecb10278,Router,898,Neutral,valo cilo,"same text, conflicting labels"
+ecb10279,Router,899,Neutral,nice Good,"same text, conflicting labels"
+ecb10281,Router,901,Positive,best product,duplicate of an earlier row
+ecb10318,Router,938,Neutral,...............................good,"same text, conflicting labels"
+ecb10322,Router,942,Positive,অনেক ভালো সবাই নিতে পারেন,duplicate of an earlier row
+ecb10326,Router,946,Neutral,Onek Valo Product,"same text, conflicting labels"
+ecb10329,Router,949,Neutral,satisfied 👏🏻 thanks 🫶🏼,"same text, conflicting labels"
+ecb10335,Router,955,Neutral,good quality,"same text, conflicting labels"
+ecb10337,Router,957,Neutral,great product,"same text, conflicting labels"
+ecb10340,Router,960,Neutral,valoi ase,"same text, conflicting labels"
+ecb10341,Router,961,Neutral,super,"same text, conflicting labels"
+ecb10345,Router,965,Neutral,Okay,duplicate of an earlier row
+ecb10347,Router,967,Neutral,ok,"same text, conflicting labels"
+ecb10350,Router,970,Neutral,Quality good.,"same text, conflicting labels"
+ecb10357,Router,977,Positive,best,duplicate of an earlier row
+ecb10433,Router,1053,Positive,good product... recommend,duplicate of an earlier row
+ecb10440,Router,1060,Positive,very good product,duplicate of an earlier row
+ecb10441,Router,1061,Negative,Not recommended,duplicate of an earlier row
+ecb10442,Router,1062,Positive,Good Product 👍,"same text, conflicting labels"
+ecb10444,Router,1064,Neutral,perfect..👍👍,"same text, conflicting labels"
+ecb10446,Router,1066,Neutral,Valo chilo,"same text, conflicting labels"
+ecb10447,Router,1067,Neutral,Valoi,"same text, conflicting labels"
+ecb10449,Router,1069,Neutral,sundor,"same text, conflicting labels"
+ecb10452,Router,1072,Neutral,Great,"same text, conflicting labels"
+ecb10453,Router,1073,Positive,100% valo,duplicate of an earlier row
+ecb10513,Router,1133,Positive,ভালোই চলছে আলহামদুলিল্লাহ,duplicate of an earlier row
+ecb10519,Router,1139,Positive,Very good products,duplicate of an earlier row
+ecb10520,Router,1140,Neutral,mota moti valo,"same text, conflicting labels"
+ecb10523,Router,1143,Neutral,bhalo chilo,"same text, conflicting labels"
+ecb10526,Router,1146,Neutral,Good 😌,"same text, conflicting labels"
+ecb10527,Router,1147,Neutral,ভাল,"same text, conflicting labels"
+ecb10528,Router,1148,Positive,"ভালো, নিতে পারেন।","same text, conflicting labels"
+ecb10534,Router,1154,Neutral,ঠিক আছে,"same text, conflicting labels"
+ecb10539,Router,1159,Neutral,onek valo 🥰,"same text, conflicting labels"
+ecb10545,Router,1165,Neutral,Color Family:White,duplicate of an earlier row
+ecb10577,Router,1197,Positive,Good product. Thanks,duplicate of an earlier row
+ecb10598,Router,1218,Positive,Excellent product.Recommended.,duplicate of an earlier row
+ecb10604,Router,1224,Positive,Excellent product.,duplicate of an earlier row
+ecb10606,Router,1226,Neutral,good Working,"same text, conflicting labels"
+ecb10608,Router,1228,Positive,excellent,duplicate of an earlier row
+ecb10644,Router,1264,Positive,💯👍 original product,duplicate of an earlier row
+ecb10681,Router,1301,Neutral,রাউটার টা যেইরকম আসা করছিলাম সেইরকম না।অন্য সব রাউটার এর মতোই রেঞ্জ। সমস্যা হলো একা একাই বন্ধ হয়ে যায়। আবার একা একাই চালু হয়। ফালতু একটা রাউটার।,duplicate of an earlier row
+ecb10682,Router,1302,Neutral,Your product ads show me that it will cover up to 2000 SFT. But the worst part is it's not true. ... Even I have not got signal from one room to another room properly.,duplicate of an earlier row
+ecb10692,Router,1312,Neutral,motamoti valoi,duplicate of an earlier row
+ecb10795,Router,1415,Neutral,Good so far,"same text, conflicting labels"
+ecb10797,Router,1417,Positive,Excellent.,duplicate of an earlier row
+ecb10798,Router,1418,Neutral,nice great 👍,"same text, conflicting labels"
+ecb10799,Router,1419,Neutral,valo,"same text, conflicting labels"
+ecb10800,Router,1420,Neutral,❤️❤️❤️,"no letters (emoji, digits or punctuation only)"
+ecb10846,Router,1466,Positive,very good product 🖤🤍,duplicate of an earlier row
+ecb10857,Router,1477,Neutral,wonderful,"same text, conflicting labels"
+ecb10858,Router,1478,Negative,good not bad,"same text, conflicting labels"
+ecb10869,Router,1489,Positive,good product..,"same text, conflicting labels"
+ecb10875,Router,1495,Neutral,Working good,"same text, conflicting labels"
+ecb10890,Router,1510,Negative,Not good,"same text, conflicting labels"
+ecb10909,Pendrive,19,Positive,good quality product,"same text, conflicting labels"
+ecb10910,Pendrive,20,Positive,original product,duplicate of an earlier row
+ecb10911,Pendrive,21,Positive,এককথায় অসাধারণ 👌,"same text, conflicting labels"
+ecb10914,Pendrive,24,Positive,Nice,"same text, conflicting labels"
+ecb10921,Pendrive,31,Positive,good,"same text, conflicting labels"
+ecb10933,Pendrive,43,Positive,Great,"same text, conflicting labels"
+ecb10937,Pendrive,47,Positive,মোটামুটি ভালো,"same text, conflicting labels"
+ecb10939,Pendrive,49,Positive,thank you,"same text, conflicting labels"
+ecb10942,Pendrive,52,Positive,"অনেক ভালো, আপনারা চাইলে নিতে পারেন।",duplicate of an earlier row
+ecb10943,Pendrive,53,Positive,Recommended ❤️❤️❤️,duplicate of an earlier row
+ecb10944,Pendrive,54,Neutral,Ok,"same text, conflicting labels"
+ecb10945,Pendrive,55,Positive,good 👍,"same text, conflicting labels"
+ecb10955,Pendrive,65,Positive,Nice product......,"same text, conflicting labels"
+ecb10975,Pendrive,85,Positive,Genuine product...,duplicate of an earlier row
+ecb10986,Pendrive,96,Positive,100 % recommended.,duplicate of an earlier row
+ecb11007,Pendrive,117,Positive,ভাল,"same text, conflicting labels"
+ecb11011,Pendrive,121,Positive,Good product.Recommended,duplicate of an earlier row
+ecb11014,Pendrive,124,Positive,ভালো প্রোডাক্ট,"same text, conflicting labels"
+ecb11015,Pendrive,125,Positive,very nice...,duplicate of an earlier row
+ecb11017,Pendrive,127,Positive,Very good product. Highly recommended ❤️,duplicate of an earlier row
+ecb11018,Pendrive,128,Positive,Satisfied,"same text, conflicting labels"
+ecb11019,Pendrive,129,Positive,Best product,duplicate of an earlier row
+ecb11021,Pendrive,131,Positive,Very good product.,duplicate of an earlier row
+ecb11045,Pendrive,155,Positive,Original products.,duplicate of an earlier row
+ecb11049,Pendrive,159,Positive,পারফেক্ট,"same text, conflicting labels"
+ecb11050,Pendrive,160,Positive,good product,"same text, conflicting labels"
+ecb11089,Pendrive,199,Positive,Nice.,"same text, conflicting labels"
+ecb11090,Pendrive,200,Positive,very nice,duplicate of an earlier row
+ecb11092,Pendrive,202,Positive,Best,duplicate of an earlier row
+ecb11105,Pendrive,215,Positive,Good one.,"same text, conflicting labels"
+ecb11130,Pendrive,240,Positive,"Good, thanks",duplicate of an earlier row
+ecb11132,Pendrive,242,Positive,Product quality is good.,duplicate of an earlier row
+ecb11134,Pendrive,244,Positive,good product.,"same text, conflicting labels"
+ecb11149,Pendrive,259,Positive,valo,"same text, conflicting labels"
+ecb11150,Pendrive,260,Positive,গুড,"same text, conflicting labels"
+ecb11172,Pendrive,282,Positive,Excellent,duplicate of an earlier row
+ecb11173,Pendrive,283,Positive,ভালো Good,duplicate of an earlier row
+ecb11180,Pendrive,290,Positive,Recommend 🤍,duplicate of an earlier row
+ecb11184,Pendrive,294,Positive,good!,"same text, conflicting labels"
+ecb11195,Pendrive,305,Positive,awesome product 😍,duplicate of an earlier row
+ecb11232,Pendrive,342,Positive,good good,"same text, conflicting labels"
+ecb11251,Pendrive,361,Positive,nice products,duplicate of an earlier row
+ecb11261,Pendrive,371,Neutral,Not Bad,"same text, conflicting labels"
+ecb11263,Pendrive,373,Positive,দাম অনুযায়ী অনেক ভালো,duplicate of an earlier row
+ecb11276,Pendrive,386,Positive,Alhamdulillah good product.,duplicate of an earlier row
+ecb11277,Pendrive,387,Positive,very good,"same text, conflicting labels"
+ecb11278,Pendrive,388,Positive,Its good. good,duplicate of an earlier row
+ecb11282,Pendrive,392,Positive,very good😍😍,"same text, conflicting labels"
+ecb11332,MemoryCards,24,Positive,আলহামদুলিল্লাহ ভালো ছিলো,duplicate of an earlier row
+ecb11335,MemoryCards,27,Positive,Value For Money.,"same text, conflicting labels"
+ecb11336,MemoryCards,28,Positive,alhamdulillah,"same text, conflicting labels"
+ecb11339,MemoryCards,31,Positive,good,"same text, conflicting labels"
+ecb11341,MemoryCards,33,Positive,Nice,"same text, conflicting labels"
+ecb11344,MemoryCards,36,Positive,গুড প্রোডাক্ট,"same text, conflicting labels"
+ecb11353,MemoryCards,45,Negative,Bad,"same text, conflicting labels"
+ecb11354,MemoryCards,46,Positive,good,"same text, conflicting labels"
+ecb11357,MemoryCards,49,Positive,Good stuff!,duplicate of an earlier row
+ecb11370,MemoryCards,62,Positive,ভালো ছিল,duplicate of an earlier row
+ecb11372,MemoryCards,64,Positive,Good product,"same text, conflicting labels"
+ecb11378,MemoryCards,70,Positive,👍👍👍👍,"no letters (emoji, digits or punctuation only)"
+ecb11384,MemoryCards,76,Positive,good product👍,"same text, conflicting labels"
+ecb11390,MemoryCards,82,Positive,Orginal product 👍,"same text, conflicting labels"
+ecb11404,MemoryCards,96,Neutral,Ok,"same text, conflicting labels"
+ecb11405,MemoryCards,97,Positive,nice,"same text, conflicting labels"
+ecb11416,MemoryCards,108,Positive,ভালো,"same text, conflicting labels"
+ecb11432,MemoryCards,124,Positive,ভালো 😘😘,"same text, conflicting labels"
+ecb11435,MemoryCards,127,Positive,খুবই ভালো,duplicate of an earlier row
+ecb11443,MemoryCards,135,Positive,good product,"same text, conflicting labels"
+ecb11445,MemoryCards,137,Positive,nice good,"same text, conflicting labels"
+ecb11447,MemoryCards,139,Positive,Excellent Product,duplicate of an earlier row
+ecb11451,MemoryCards,143,Positive,very nice product with budget. you can try it,duplicate of an earlier row
+ecb11455,Keyboard,5,Positive,Original product. Fast delivery.,duplicate of an earlier row
+ecb11457,Keyboard,7,Positive,Good one,"same text, conflicting labels"
+ecb11476,Keyboard,26,Positive,good,"same text, conflicting labels"
+ecb11483,Keyboard,33,Positive,ok,"same text, conflicting labels"
+ecb11494,Keyboard,44,Positive,"ভালো, নিতে পারেন।","same text, conflicting labels"
+ecb11495,Keyboard,45,Positive,Nice Product 🤍,"same text, conflicting labels"
+ecb11498,Keyboard,48,Positive,Satisfied,"same text, conflicting labels"
+ecb11499,Keyboard,49,Positive,its Good,"same text, conflicting labels"
+ecb11500,Keyboard,50,Positive,joss,"same text, conflicting labels"
+ecb11523,Keyboard,73,Positive,Good Product 👍,"same text, conflicting labels"
+ecb11577,Keyboard,127,Positive,good quality ❤️❤️,"same text, conflicting labels"
+ecb11580,Keyboard,130,Neutral,Alhamdulillah.,"same text, conflicting labels"
+ecb11582,Keyboard,132,Positive,overall good,"same text, conflicting labels"
+ecb11584,Keyboard,134,Positive,Excellent,duplicate of an earlier row
+ecb11586,Keyboard,136,Neutral,well,"same text, conflicting labels"
+ecb11597,Keyboard,147,Positive,all ok,duplicate of an earlier row
+ecb11598,Keyboard,148,Positive,Good product.,"same text, conflicting labels"
+ecb11612,Keyboard,162,Positive,ভালো আছে,"same text, conflicting labels"
+ecb11615,Keyboard,165,Positive,awesome,duplicate of an earlier row
+ecb11643,Keyboard,193,Positive,good quality,"same text, conflicting labels"
+ecb11645,Keyboard,195,Positive,nice product,"same text, conflicting labels"
+ecb11650,Keyboard,200,Positive,ভালোই,"same text, conflicting labels"
+ecb11661,Keyboard,211,Positive,Good quality.,"same text, conflicting labels"
+ecb11667,Keyboard,217,Positive,Recommend,duplicate of an earlier row
+ecb11693,Keyboard,243,Positive,The Product is good,"same text, conflicting labels"
+ecb11712,Keyboard,262,Positive,good product,"same text, conflicting labels"
+ecb11714,Keyboard,264,Positive,ভালো,"same text, conflicting labels"
+ecb11717,Keyboard,267,Positive,Best product,duplicate of an earlier row
+ecb11729,Keyboard,279,Positive,great 💯👍,"same text, conflicting labels"
+ecb11743,Keyboard,293,Positive,আলহামদুলিল্লাহ ভালো,duplicate of an earlier row
+ecb11744,Keyboard,294,Positive,Good product...,"same text, conflicting labels"
+ecb11747,Keyboard,297,Neutral,❤️❤️❤️❤️❤️,"no letters (emoji, digits or punctuation only)"
+ecb11828,Keyboard,378,Positive,"Good Product, Recommend.",duplicate of an earlier row
+ecb11850,Keyboard,400,Positive,excellent product,duplicate of an earlier row
+ecb11851,Keyboard,401,Positive,Good Product 👍🏻,"same text, conflicting labels"
+ecb11871,Keyboard,421,Positive,Just Awesome !,duplicate of an earlier row
+ecb11873,Keyboard,423,Positive,nice product.,"same text, conflicting labels"
+ecb11874,Keyboard,424,Positive,good nice,"same text, conflicting labels"
+ecb11877,Keyboard,427,Neutral,Thank you.,"same text, conflicting labels"
+ecb11886,Keyboard,436,Positive,Very Good,"same text, conflicting labels"
+ecb11935,Keyboard,485,Positive,Received in good condition,duplicate of an earlier row
+ecb11964,Keyboard,514,Positive,Good product ❤️✅,"same text, conflicting labels"
+ecb12001,Keyboard,551,Positive,Best,duplicate of an earlier row
+ecb12021,Keyboard,571,Positive,Nice 🥰🥰🥰,"same text, conflicting labels"
+ecb12038,Keyboard,588,Positive,fast delivery… good quality,duplicate of an earlier row
+ecb12042,Keyboard,592,Positive,Original product,duplicate of an earlier row
+ecb12066,Keyboard,616,Neutral,Thank you,"same text, conflicting labels"
+ecb12073,Keyboard,623,Neutral,Alhamdulillah 🙂,"same text, conflicting labels"
+ecb12122,Keyboard,672,Positive,very good service.,duplicate of an earlier row
+ecb12123,Keyboard,673,Positive,very good product.,duplicate of an earlier row
+ecb12125,Keyboard,675,Positive,Very nice product.,"same text, conflicting labels"
+ecb12128,Keyboard,678,Positive,Great product,"same text, conflicting labels"
+ecb12131,Keyboard,681,Positive,perfect,"same text, conflicting labels"
+ecb12133,Keyboard,683,Neutral,not bad,"same text, conflicting labels"
+ecb12178,Keyboard,728,Positive,অসাধারণ!,duplicate of an earlier row
+ecb12235,Keyboard,785,Positive,very good 👍,"same text, conflicting labels"
+ecb12236,Keyboard,786,Positive,Working good,"same text, conflicting labels"
+ecb12239,Keyboard,789,Positive,ঠিক আছে,"same text, conflicting labels"
+ecb12240,Keyboard,790,Positive,valo,"same text, conflicting labels"
+ecb12245,Keyboard,795,Positive,alhamdulillah good product,duplicate of an earlier row
+ecb12261,Keyboard,811,Positive,good product 💯,"same text, conflicting labels"
+ecb12267,Keyboard,817,Positive,good 🥰,"same text, conflicting labels"
+ecb12274,Keyboard,824,Positive,Very good product. Recommended,duplicate of an earlier row
+ecb12281,Keyboard,831,Neutral,wonder full,duplicate of an earlier row
+ecb12299,Keyboard,849,Positive,good enough,"same text, conflicting labels"
+ecb12304,Keyboard,854,Negative,দাম অনুযায়ী খারাপ না,"same text, conflicting labels"
+ecb12309,Keyboard,859,Neutral,🤐🤐😅,"no letters (emoji, digits or punctuation only)"
+ecb12322,Keyboard,872,Positive,দাম অনুযায়ী ভালো,"same text, conflicting labels"
+ecb12333,Keyboard,883,Positive,good product ❤️,"same text, conflicting labels"
+ecb12335,Keyboard,885,Positive,good product thanks,duplicate of an earlier row
+ecb12361,Keyboard,911,Positive,দাম অনুযায়ী বেশ ভালো,duplicate of an earlier row
+ecb12368,Keyboard,918,Positive,very good product,duplicate of an earlier row
+ecb12383,Keyboard,933,Neutral,মোটামুটি,duplicate of an earlier row
+ecb12412,Keyboard,962,Neutral,দাম অনুযায়ী মোটামুটি,duplicate of an earlier row
+ecb12416,Keyboard,966,Positive,recommended,duplicate of an earlier row
+ecb12418,Keyboard,968,Positive,very good quality,duplicate of an earlier row
+ecb12419,Keyboard,969,Positive,ভালো প্রোডাক্ট,"same text, conflicting labels"
+ecb12423,Keyboard,973,Neutral,Working well,"same text, conflicting labels"
+ecb12425,Keyboard,975,Positive,অনেক সুন্দর,duplicate of an earlier row
+ecb12426,Keyboard,976,Negative,একদম বাজে,duplicate of an earlier row
+ecb12427,Keyboard,977,Positive,ভালো চলে,duplicate of an earlier row
+ecb12430,Keyboard,980,Positive,Good good,"same text, conflicting labels"
+ecb12432,Keyboard,982,Neutral,average….,duplicate of an earlier row
+ecb12433,Keyboard,983,Positive,I'm satisfied,duplicate of an earlier row
+ecb12435,Keyboard,985,Neutral,Alhamdulillah,"same text, conflicting labels"
+ecb12447,Keyboard,997,Positive,দাম অনুযায়ী ভালোই,duplicate of an earlier row
+ecb12469,Keyboard,1019,Positive,ভালো জিনিস,"same text, conflicting labels"
+ecb12498,Keyboard,1048,Neutral,low quality,duplicate of an earlier row
+ecb12501,Keyboard,1051,Neutral,চলে,duplicate of an earlier row
+ecb12508,Keyboard,1058,Positive,ভালই,"same text, conflicting labels"
+ecb12509,Keyboard,1059,Positive,ভাল,"same text, conflicting labels"
+ecb12594,Keyboard,1144,Positive,very very good product,duplicate of an earlier row
+ecb12599,Keyboard,1149,Positive,very good service,duplicate of an earlier row
+ecb12601,Keyboard,1151,Neutral,গুড প্রোডাক্ট,"same text, conflicting labels"
+ecb12604,Keyboard,1154,Positive,nice,"same text, conflicting labels"
+ecb12605,Keyboard,1155,Positive,I like it,duplicate of an earlier row
+ecb12606,Keyboard,1156,Positive,fine,"same text, conflicting labels"
+ecb12608,Keyboard,1158,Neutral,average,duplicate of an earlier row
+ecb12627,Keyboard,1177,Positive,Great🫱🏻‍🫲🏾🫱🏻‍🫲🏾,"same text, conflicting labels"
+ecb12638,Keyboard,1188,Neutral,"working well by far, but I'd suggest to buy from the nearest tech store to claim the warranty","same text, conflicting labels"
+ecb12641,Keyboard,1191,Positive,thanks ❤️❤️❤️,"same text, conflicting labels"
+ecb12649,Keyboard,1199,Positive,অনেক ভালো,duplicate of an earlier row
+ecb12667,Keyboard,1217,Neutral,valu for money,duplicate of an earlier row
+ecb12678,Keyboard,1228,Positive,Good!😊,"same text, conflicting labels"
+ecb12682,Keyboard,1232,Positive,vlo product,duplicate of an earlier row
+ecb12686,Keyboard,1236,Positive,ভালো প্রডাক্ট,duplicate of an earlier row
+ecb12708,Keyboard,1258,Positive,authentic products,duplicate of an earlier row
+ecb12764,Keyboard,1314,Positive,good product. 👍,"same text, conflicting labels"
+ecb12808,Keyboard,1358,Positive,খুব ভালো,duplicate of an earlier row
+ecb12850,Keyboard,1400,Positive,great product💜,"same text, conflicting labels"
+ecb12851,Keyboard,1401,Positive,not that good,"same text, conflicting labels"
+ecb12861,Keyboard,1411,Neutral,chole,duplicate of an earlier row
+ecb12862,Keyboard,1412,Positive,nice 🙂🙂,"same text, conflicting labels"
+ecb12913,Keyboard,1463,Positive,মোটা মুটি ভাল,"same text, conflicting labels"
+ecb12914,Keyboard,1464,Positive,good♥️💓,"same text, conflicting labels"
+ecb12915,Keyboard,1465,Positive,valo Good 👍,duplicate of an earlier row
+ecb12959,Keyboard,1509,Positive,Alhamdulillah Onek Valo,duplicate of an earlier row
+ecb12961,Keyboard,1511,Positive,alhamdulillah valo..,duplicate of an earlier row
+ecb12963,Keyboard,1513,Positive,vlo,"same text, conflicting labels"
+ecb12968,Earbuds,3,Negative,Poor Durability/Short Lifespan,duplicate of an earlier row
+ecb13009,Earbuds,44,Negative,"ভালোই, খারাপ নাহ তবে 360 Audio টা ভালো নাহ","same text, conflicting labels"
+ecb13010,Earbuds,45,Positive,fully satisfied ❣️❣️❣️❣️,duplicate of an earlier row
+ecb13011,Earbuds,46,Positive,Nice 💥,"same text, conflicting labels"
+ecb13015,Earbuds,50,Positive,Pretty good product at that price range,"same text, conflicting labels"
+ecb13018,Earbuds,53,Neutral,average good,"same text, conflicting labels"
+ecb13019,Earbuds,54,Positive,So good!!,duplicate of an earlier row
+ecb13020,Earbuds,55,Positive,good,"same text, conflicting labels"
+ecb13021,Earbuds,56,Neutral,"durability issues like ear cushions that may peel, and a potential for the headphones to stop working within a short period","same text, conflicting labels"
+ecb13035,Earbuds,70,Positive,good product,"same text, conflicting labels"
+ecb13052,Earbuds,87,Negative,ভালো না,"same text, conflicting labels"
+ecb13095,Earbuds,130,Positive,Good quality product.,"same text, conflicting labels"
+ecb13100,Earbuds,135,Positive,best,duplicate of an earlier row
+ecb13101,Earbuds,136,Positive,value for money,"same text, conflicting labels"
+ecb13113,Earbuds,148,Positive,good as always,duplicate of an earlier row
+ecb13131,Earbuds,166,Positive,sound quality good..,duplicate of an earlier row
+ecb13132,Earbuds,167,Positive,product was good,duplicate of an earlier row
+ecb13133,Earbuds,168,Positive,100% recommended 💯,duplicate of an earlier row
+ecb13163,Earbuds,198,Positive,good.,"same text, conflicting labels"
+ecb13170,Earbuds,205,Positive,Fast delivery,"same text, conflicting labels"
+ecb13175,Earbuds,210,Positive,very good... recommend,duplicate of an earlier row
+ecb13198,Earbuds,233,Positive,আলহামদুলিল্লাহ ভালো পেয়েছি,duplicate of an earlier row
+ecb13201,Earbuds,236,Neutral,valoi...,"same text, conflicting labels"
+ecb13202,Earbuds,237,Neutral,Well 👍,"same text, conflicting labels"
+ecb13230,Earbuds,265,Positive,great product,"same text, conflicting labels"
+ecb13241,Earbuds,276,Neutral,Overall Good,"same text, conflicting labels"
+ecb13242,Earbuds,277,Positive,good quality,"same text, conflicting labels"
+ecb13257,Earbuds,292,Positive,❤️❤️good,"same text, conflicting labels"
+ecb13268,Earbuds,303,Positive,Good product 😊,"same text, conflicting labels"
+ecb13314,Earbuds,349,Positive,very good,"same text, conflicting labels"
+ecb13315,Earbuds,350,Positive,wow,"same text, conflicting labels"
+ecb13326,Earbuds,361,Negative,Very bad quality,duplicate of an earlier row
+ecb13339,Earbuds,374,Positive,good quality... ❤️❤️❤️,"same text, conflicting labels"
+ecb13340,Earbuds,375,Positive,চমৎকার,duplicate of an earlier row
+ecb13342,Earbuds,377,Positive,Very good quality,duplicate of an earlier row
+ecb13344,Earbuds,379,Positive,Authentic..,duplicate of an earlier row
+ecb13348,Earbuds,383,Positive,Good!🫰,"same text, conflicting labels"
+ecb13362,Earbuds,397,Positive,thank you seller,duplicate of an earlier row
+ecb13378,Earbuds,413,Positive,satisfied,"same text, conflicting labels"
+ecb13381,Earbuds,416,Positive,Looks good,duplicate of an earlier row
+ecb13395,Earbuds,430,Positive,amazing!!!!!,duplicate of an earlier row
+ecb13396,Earbuds,431,Neutral,ভালোই,"same text, conflicting labels"
+ecb13417,Earbuds,452,Positive,Excellent,duplicate of an earlier row
+ecb13427,Earbuds,462,Positive,খুব ভালো,duplicate of an earlier row
+ecb13444,Earbuds,479,Positive,good product...,"same text, conflicting labels"
+ecb13455,Earbuds,490,Positive,wonderful,"same text, conflicting labels"
+ecb13457,Earbuds,492,Positive,excellent product,duplicate of an earlier row
+ecb13468,Earbuds,503,Positive,valo product,"same text, conflicting labels"
+ecb13470,Earbuds,505,Neutral,Not good😥,"same text, conflicting labels"
+ecb13471,Earbuds,506,Neutral,ok,"same text, conflicting labels"
+ecb13472,Earbuds,507,Positive,Nice,"same text, conflicting labels"
+ecb13522,Earbuds,557,Positive,এক কথায় অসাধারণ😍। সবাই নিতে পারেন।,duplicate of an earlier row
+ecb13538,Earbuds,573,Positive,Excellent quality!,duplicate of an earlier row
+ecb13539,Earbuds,574,Positive,I like it,duplicate of an earlier row
+ecb13543,Earbuds,578,Positive,Good Quality.,"same text, conflicting labels"
+ecb13562,Earbuds,597,Positive,Very good product,duplicate of an earlier row
+ecb13570,Earbuds,605,Positive,value for money 😄💰,"same text, conflicting labels"
+ecb13574,Earbuds,609,Neutral,নাইস,duplicate of an earlier row
+ecb13582,Earbuds,617,Negative,very bad,duplicate of an earlier row
+ecb13586,Earbuds,621,Positive,Nice product,"same text, conflicting labels"
+ecb13592,Earbuds,627,Positive,এক কথায় অসাধারণ,"same text, conflicting labels"
+ecb13604,Earbuds,639,Positive,অনেক সুন্দর প্রোডাক্ট।,duplicate of an earlier row
+ecb13614,Earbuds,649,Positive,Recommended.,duplicate of an earlier row
+ecb13616,Earbuds,651,Positive,Valo,"same text, conflicting labels"
+ecb13665,Earbuds,700,Positive,really good,duplicate of an earlier row
+ecb13717,Earbuds,752,Positive,অনেক ভালো,duplicate of an earlier row
+ecb13743,Earbuds,778,Positive,"Just received the product in 2 days, well packaged. Haven’t tried the airbud but looks good.","same text, conflicting labels"
+ecb13744,Earbuds,779,Neutral,20-30 minit colar por bondo hoye jay bar koto khon pore connect ney airokom pblm hoy keno,"same text, conflicting labels"
+ecb13745,Earbuds,780,Positive,onek valo quality kicu din chalanor pore service somporke valo bojha jabe,"same text, conflicting labels"
+ecb13746,Earbuds,781,Positive,"Sob e vlo, kinto sound quality ektu vlo hoyle perfect heto.","same text, conflicting labels"
+ecb13747,Earbuds,782,Neutral,product ta kaj korena. Nosto jinis.,"same text, conflicting labels"
+ecb13749,Earbuds,784,Neutral,Just wow👍 It's so much cute.,"same text, conflicting labels"
+ecb13753,Earbuds,788,Positive,"প্রোডাক্ট ঠিকঠাক পেয়েছি। তবে কেসের ঢাকনাটা বেশ নরমাল। মনে হচ্ছে উলটা দিকে সামান্য চাপ পরলেই একদম ভেঙ্গে যাবে। ২দিন ইউজ করে রিভিউ দিচ্ছি। কথা ক্লিয়ার শোনা যায়। গান শুনিনা তাই বেজ কেমন বলা যাচ্ছেনা। যেহেতু মেইন প্রাইস ১৪৪০ টাকা ছিল, এটা ১২০০ এর আশেপাশে হলে ঠিক হত। প্রোডাক্ট রেটিং ৮.৫/১০।",duplicate of an earlier row
+ecb13756,Earbuds,791,Neutral,"Giving review after using 3 months. Sound quality is awesome, battery backup is satisfying. No noise cancellation, call experience bad outside. Overall budget friendly best product.","same text, conflicting labels"
+ecb13760,Earbuds,795,Neutral,❤️❤️,"no letters (emoji, digits or punctuation only)"
+ecb13761,Earbuds,796,Neutral,missing products,"same text, conflicting labels"
+ecb13763,Earbuds,798,Positive,Baseus wm01 it’s good service and delivery fantastic.,duplicate of an earlier row
+ecb13778,Earbuds,813,Neutral,ᴏɴᴋ ᴠʟᴏ ᴩʀᴏᴅᴜᴄᴛ ᴛᴀ ᴏɴᴋ ᴠʟᴏ ʟᴀɢꜱᴇ... ᴅᴏɴɴᴏʙᴀᴅ 🩵,letters of another script only
+ecb13785,Earbuds,820,Neutral,when I received the product it was good condition but I was speaking through this headphones suddenly the micro phone was cutt of or the caller cannot hear within 10 minutes in first day. So I am not satisfied with this products.,"same text, conflicting labels"
+ecb13833,Earbuds,868,Positive,অনেক ভালো প্রোডাক্ট,duplicate of an earlier row
+ecb13848,Earbuds,883,Positive,Good product according to price,duplicate of an earlier row
+ecb13853,Earbuds,888,Positive,দাম অনুযায়ী ভালো,"same text, conflicting labels"
+ecb13858,Earbuds,893,Positive,প্রোডাক্ট ভালো ছিল,duplicate of an earlier row
+ecb13859,Earbuds,894,Neutral,মোটামুটি,duplicate of an earlier row
+ecb13860,Earbuds,895,Neutral,ভুল কালার দিয়েছে,"same text, conflicting labels"
+ecb13862,Earbuds,897,Neutral,motamuti,duplicate of an earlier row
+ecb13863,Earbuds,898,Positive,ভালো,"same text, conflicting labels"
+ecb13865,Earbuds,900,Positive,"দেখতে ভালো কিন্তু কোয়ালিটি আরও ভালো হলে খুশি হতাম, ১৩০ টাকায় একেবারে খারাপ না","same text, conflicting labels"
+ecb13866,Earbuds,901,Negative,"it was okay, charge 30 minutes এর বেশি না, এই দামে বেশি আশা করা যায় না","same text, conflicting labels"
+ecb13868,Earbuds,903,Neutral,"এগুলো কেনা একদম লস, একটা অর্ডার করে আরেকটা পেয়েছি","same text, conflicting labels"
+ecb13870,Earbuds,905,Positive,"Very good, I like it",duplicate of an earlier row
+ecb13872,Earbuds,907,Positive,ভালই ছিলো,"same text, conflicting labels"
+ecb13873,Earbuds,908,Positive,super,"same text, conflicting labels"
+ecb13876,Earbuds,911,Neutral,Not the best fit for my ear. The sound quality is good for the price. The wires aren't braided unfortunately. Hold to google assistant isn't working?? Overall it's a good choice considering the horde of garbagecopy products in this price rang,"same text, conflicting labels"
+ecb13878,Earbuds,913,Positive,হেডফোনটার সাউন্ড কোয়ালিটি বেশ ভালো। তবে প্যাকেজিং বেশ খারাপ। আমি আগেও একটা কিনেছিলাম।,"same text, conflicting labels"
+ecb13879,Earbuds,914,Positive,"প্যাকেজিং কেমন ভালো ছিল না, কিন্তু আমি বিশ্বাস হয় বলতে পারি হেডফোনটি প্রাইস অনুযায়ী ভালো একটি হেডফোন আপনারা চাইলে নিতে পারেন,সাউন্ড এর কোয়ালিটি ও তেমন খুব খারাপ না।","same text, conflicting labels"
+ecb13880,Earbuds,915,Negative,দাম অনুযায়ী ঠিক আছে কিন্তু অত ভালো না।,"same text, conflicting labels"
+ecb13881,Earbuds,916,Neutral,Comportable and secure fit for long listening sessions.,"same text, conflicting labels"
+ecb13891,Earbuds,926,Negative,"কম বাজে, চার্জ ৩০ মিনিট থাকে যেখানে ৪-৬ ঘন্টা বলেছে, left earbuds ঠিকমতো চার্জ হয় না, overall সুন্দর but disappointed","same text, conflicting labels"
+ecb13893,Earbuds,928,Negative,"চার্জ থাকে না, ব্যাটারি বাজে, তাছাড়া ভালো","same text, conflicting labels"
+ecb13896,Earbuds,931,Neutral,"কিছু ভালো আশা করছিলাম কিন্তু নষ্ট জিনিস দিয়েছে, টাকা আগে নিয়ে খারাপ জিনিস দিয়েছে","same text, conflicting labels"
+ecb13944,Earbuds,979,Positive,onek valo,"same text, conflicting labels"
+ecb13983,Earbuds,1018,Positive,"onek valo, nite paren",duplicate of an earlier row
+ecb13986,Earbuds,1021,Positive,"working fine, good product",duplicate of an earlier row
+ecb13991,Earbuds,1026,Positive,valo nite paren,"same text, conflicting labels"
+ecb13994,Earbuds,1029,Positive,alhamdulillah valo,duplicate of an earlier row
+ecb13995,Earbuds,1030,Positive,good products,duplicate of an earlier row
+ecb13998,Earbuds,1033,Positive,khub valo product,duplicate of an earlier row
+ecb13999,Earbuds,1034,Positive,product is good,duplicate of an earlier row
+ecb14090,Earbuds,1125,Neutral,এটা ভালো না,duplicate of an earlier row
+ecb14091,Earbuds,1126,Positive,so good,duplicate of an earlier row
+ecb14135,Earbuds,1170,Positive,nice product.,"same text, conflicting labels"
+ecb14136,Earbuds,1171,Positive,ভালো ছিল।,duplicate of an earlier row
+ecb14138,Earbuds,1173,Neutral,gd,"same text, conflicting labels"
+ecb14253,Earbuds,1288,Positive,এক কথায় বলতে গেলে অসাধারণ অসাধারণ অসাধারণ সাউন্ড কোয়ালিটি বলতে গেলে মা সাল্লাল্লাহু এখন মুখ দিয়ে শুধু কথাই বের হতে পারে সেটা হচ্ছে Thank you Daraz আপনারা চাইলে নিতে পারেন 🥰🥰🥰,duplicate of an earlier row
+ecb14353,Earbuds,1388,Positive,mota muti Valo...,"same text, conflicting labels"
+ecb14373,Earbuds,1408,Negative,sound quality very bad,duplicate of an earlier row
+ecb14375,Earbuds,1410,Neutral,আলহামদুলিল্লাহ মোটামুটি ভালো,"same text, conflicting labels"
+ecb14526,Earbuds,1561,Neutral,ভালো না!,"same text, conflicting labels"
+ecb14581,Earbuds,1616,Positive,dam onujai onek valo,duplicate of an earlier row
+ecb14582,Earbuds,1617,Neutral,not bad,"same text, conflicting labels"
+ecb14615,Earbuds,1650,Positive,অনেক ভালো একটা প্রোডাক্ট,duplicate of an earlier row
+ecb14623,Earbuds,1658,Neutral,মোটামুটি ভালো,"same text, conflicting labels"
+ecb14626,Earbuds,1661,Positive,Khub valo,duplicate of an earlier row
+ecb14630,Earbuds,1665,Positive,joss,"same text, conflicting labels"
+ecb14642,Earbuds,1677,Positive,good products 🫴♥️,duplicate of an earlier row
+ecb14643,Earbuds,1678,Neutral,Working well,"same text, conflicting labels"
+ecb14645,Earbuds,1680,Positive,alhamdulillah,"same text, conflicting labels"
+ecb14659,Earbuds,1694,Negative,worst product,duplicate of an earlier row
+ecb14660,Earbuds,1695,Negative,very poor,duplicate of an earlier row
+ecb14718,Earbuds,1753,Positive,"অনেক ভালো, সবাই নিতে পারেন",duplicate of an earlier row
+ecb14724,Earbuds,1759,Neutral,যেমন চেয়েছিলাম তেমন পেয়েছি,"same text, conflicting labels"
+ecb14725,Earbuds,1760,Positive,দাম অনুযায়ী ভালো,"same text, conflicting labels"
+ecb14731,Earbuds,1766,Positive,খুব ভালো প্রোডাক্ট,duplicate of an earlier row
+ecb14738,Earbuds,1773,Positive,দাম অনুযায়ী ভালোই,duplicate of an earlier row
+ecb14739,Earbuds,1774,Neutral,not good,"same text, conflicting labels"
+ecb14933,Earbuds,1968,Positive,overall good.,"same text, conflicting labels"
+ecb14959,Earbuds,1994,Positive,"মোটা মুটি ভালো,,","same text, conflicting labels"
+ecb14961,Earbuds,1996,Neutral,kharap na valoi,duplicate of an earlier row
+ecb14970,Earbuds,2005,Positive,Good one,"same text, conflicting labels"
+ecb14984,Earbuds,2019,Positive,good product 👍🏻,"same text, conflicting labels"
+ecb15001,Earbuds,2036,Positive,চমৎকার!,duplicate of an earlier row
+ecb15009,Earbuds,2044,Positive,Awesome,duplicate of an earlier row
+ecb15023,Earbuds,2058,Positive,Good Quality Product,"same text, conflicting labels"
+ecb15037,Earbuds,2072,Positive,Good one recommended,duplicate of an earlier row
+ecb15039,Earbuds,2074,Positive,very good products,duplicate of an earlier row
+ecb15041,Earbuds,2076,Positive,nice products,duplicate of an earlier row
+ecb15072,Earbuds,2107,Negative,ফালতু প্রোডাক্ট,duplicate of an earlier row
+ecb15073,Earbuds,2108,Neutral,"NOT good,","same text, conflicting labels"
+ecb15093,Earbuds,2128,Neutral,average,duplicate of an earlier row
+ecb15107,Earbuds,2142,Positive,ভালই,"same text, conflicting labels"
+ecb15132,Earbuds,2167,Positive,আলহামদুলিল্লাহ অনেক ভালো নিতে পারেন,duplicate of an earlier row
+ecb15147,Earbuds,2182,Neutral,goods,duplicate of an earlier row
+ecb15150,Earbuds,2185,Positive,এক কথায় অসাধারণ ❤️,"same text, conflicting labels"
+ecb15161,Earbuds,2196,Positive,perfect...🔥🔥🔥,"same text, conflicting labels"
+ecb15162,Earbuds,2197,Positive,চার্জ থাকেনা,"same text, conflicting labels"
+ecb15191,Earbuds,2226,Neutral,মোটামুটি ঠিক আছে,duplicate of an earlier row
+ecb15230,Earbuds,2265,Negative,বাজে,duplicate of an earlier row
+ecb15245,Earbuds,2280,Neutral,চাইছি একটা দিছে আরেকটা,duplicate of an earlier row
+ecb15297,Earbuds,2332,Positive,valo ase nite paren,"same text, conflicting labels"
+ecb15337,Earbuds,2372,Positive,ভালো সবাই নিতে পারেন,duplicate of an earlier row
+ecb15338,Earbuds,2373,Positive,আলহামদুলিল্লাহ ভালো,duplicate of an earlier row
+ecb15341,Earbuds,2376,Positive,very good product 👍,duplicate of an earlier row
+ecb15346,Earbuds,2381,Negative,fake product,duplicate of an earlier row
+ecb15495,Earbuds,2530,Positive,আলহামদুলillah অনেক ভালো,duplicate of an earlier row
+ecb15506,Earbuds,2541,Positive,good product 💗💗💗,"same text, conflicting labels"
+ecb15510,Earbuds,2545,Neutral,মোটামুটি ভালো 😊🖤,"same text, conflicting labels"
+ecb15514,Earbuds,2549,Negative,চার্জ থাকে না,"same text, conflicting labels"
+ecb15515,Earbuds,2550,Positive,motamoti valo,"same text, conflicting labels"
+ecb15518,Earbuds,2553,Negative,পারফেক্ট 👍,"same text, conflicting labels"
+ecb15532,Earbuds,2567,Positive,দাম অনুযায়ী ঠিক আছে 🔥,"same text, conflicting labels"
+ecb15545,Earbuds,2580,Positive,good...,"same text, conflicting labels"
+ecb15679,Earbuds,2714,Positive,sound quality is too good 🥹🫶,duplicate of an earlier row
+ecb15731,Earbuds,2766,Positive,it's very good 💯😊💯,duplicate of an earlier row
+ecb15733,Earbuds,2768,Positive,alhamdulillah valo,duplicate of an earlier row
+ecb15736,Earbuds,2771,Positive,Product Is Good❤️‍🩹,duplicate of an earlier row
+ecb15742,Earbuds,2777,Positive,Sound Quality good.,duplicate of an earlier row
+ecb15744,Earbuds,2779,Positive,Good Product. Recommended,duplicate of an earlier row
+ecb15746,Earbuds,2781,Positive,দামের তুলনায় ভালো,"same text, conflicting labels"
+ecb15752,Earbuds,2787,Positive,Good recommended,duplicate of an earlier row
+ecb15754,Earbuds,2789,Positive,good product 💯,"same text, conflicting labels"
+ecb15758,Earbuds,2793,Positive,onek vlo product,duplicate of an earlier row
+ecb15760,Earbuds,2795,Positive,ভালো প্রোডাক্ট ✅,"same text, conflicting labels"
+ecb15761,Earbuds,2796,Positive,Nice products 😌,duplicate of an earlier row
+ecb15767,Earbuds,2802,Positive,"ভালো ,😘😘😘😘😘","same text, conflicting labels"
+ecb15769,Earbuds,2804,Positive,Good product 👌,"same text, conflicting labels"
+ecb15771,Earbuds,2806,Neutral,not bad at all,duplicate of an earlier row
+ecb15776,Earbuds,2811,Neutral,মোটামুটি ভালোই,"same text, conflicting labels"
+ecb15779,Earbuds,2814,Positive,আলহামদুলিল্লাহ খুব ভালো,duplicate of an earlier row
+ecb15859,Earbuds,2894,Positive,অনেক সুন্দর,duplicate of an earlier row
+ecb15883,Earbuds,2918,Positive,not so good,"same text, conflicting labels"
+ecb16014,Earbuds,3049,Positive,দাম অনুযায়ী অনেক ভালো প্রোডাক্ট,duplicate of an earlier row
+ecb16073,Earbuds,3108,Positive,very good product highly recommended,duplicate of an earlier row
+ecb16090,Earbuds,3125,Positive,this product is very good,duplicate of an earlier row
+ecb16105,Earbuds,3140,Positive,Good product value for money,duplicate of an earlier row
+ecb16109,Earbuds,3144,Positive,Good quality recommended,duplicate of an earlier row
+ecb16111,Earbuds,3146,Positive,alhamdulillah onek valo,duplicate of an earlier row
+ecb16114,Earbuds,3149,Positive,sound quality good,duplicate of an earlier row
+ecb16300,Earphones,39,Positive,average Quality.,"same text, conflicting labels"
+ecb16348,Earphones,87,Negative,Very Bad Product,duplicate of an earlier row
+ecb16352,Earphones,91,Positive,it too good. and sound quality is top notch ❤️‍🔥,duplicate of an earlier row
+ecb16353,Earphones,92,Neutral,"ভালোই, খারাপ নাহ তবে 360 Audio টা ভালো নাহ","same text, conflicting labels"
+ecb16354,Earphones,93,Positive,fully satisfied ❣️❣️❣️❣️,duplicate of an earlier row
+ecb16355,Earphones,94,Positive,Nice 💥,"same text, conflicting labels"
+ecb16356,Earphones,95,Positive,Excellent and lightweight.. Sound and Bass is awesome..! Best in this price range..!!,duplicate of an earlier row
+ecb16357,Earphones,96,Positive,"Too good!! Suggestion thakbe apnara chaile O kinte paren, 2k te 20k er feel",duplicate of an earlier row
+ecb16358,Earphones,97,Positive,best on this price range 👌 👏.....thanks daraz,duplicate of an earlier row
+ecb16359,Earphones,98,Neutral,Pretty good product at that price range,"same text, conflicting labels"
+ecb16360,Earphones,99,Positive,overall good at this price range,duplicate of an earlier row
+ecb16361,Earphones,100,Positive,Sound quality is really good.,duplicate of an earlier row
+ecb16362,Earphones,101,Neutral,average good,"same text, conflicting labels"
+ecb16363,Earphones,102,Positive,So good!!,duplicate of an earlier row
+ecb16364,Earphones,103,Neutral,good,"same text, conflicting labels"
+ecb16365,Earphones,104,Negative,"durability issues like ear cushions that may peel, and a potential for the headphones to stop working within a short period","same text, conflicting labels"
+ecb16385,Earphones,124,Positive,Original Product. Recommended.,duplicate of an earlier row
+ecb16387,Earphones,126,Positive,valo chilo,"same text, conflicting labels"
+ecb16419,Earphones,158,Positive,excellent. recommended,duplicate of an earlier row
+ecb16486,Earphones,225,Positive,good quality thanks,duplicate of an earlier row
+ecb16487,Earphones,226,Neutral,দাম অনুযায়ী ঠিক আছে,"same text, conflicting labels"
+ecb16490,Earphones,229,Positive,This is good,duplicate of an earlier row
+ecb16491,Earphones,230,Positive,অনেক ভালো,duplicate of an earlier row
+ecb16541,Earphones,280,Positive,দাম হিসেবে ভালো,duplicate of an earlier row
+ecb16594,Earphones,333,Positive,very nice product💙🥰,"same text, conflicting labels"
+ecb16634,Earphones,373,Positive,good Products ❤️,duplicate of an earlier row
+ecb16635,Earphones,374,Neutral,ভালো নিতে পারেন,"same text, conflicting labels"
+ecb16637,Earphones,376,Positive,good quality🖤,"same text, conflicting labels"
+ecb16638,Earphones,377,Positive,nice product,"same text, conflicting labels"
+ecb16689,Earphones,428,Positive,alhamdulillah valo,duplicate of an earlier row
+ecb16690,Earphones,429,Positive,best product,duplicate of an earlier row
+ecb16691,Earphones,430,Positive,good product,"same text, conflicting labels"
+ecb16693,Earphones,432,Negative,worst product,duplicate of an earlier row
+ecb16694,Earphones,433,Positive,onek valo,"same text, conflicting labels"
+ecb16771,Earphones,510,Positive,Original,duplicate of an earlier row
+ecb16780,Earphones,519,Positive,Product quality is very good recommended,duplicate of an earlier row
+ecb16788,Earphones,527,Neutral,বডি প্লাস্টিকের তো তেমন শক্তপোক্ত না। সাবধানে ব্যাবহার করতে হবে তা না হলে ভেঙ্গে যাবে। তবে দাম হিসাবে এমন মানই পাওয়া যায়। আমার পার্সোনাল সাজেশন একটু বেশি টাকাদিয়ে ভালো প্রডাক্ট কিনেন তবে এটা না নেওয়ায় ভালো,duplicate of an earlier row
+ecb16803,Earphones,542,Positive,"ঠিক যেমন টা দেখিয়েছে তেমনি পায়ছি ভালো সবায় নিতে পারেন, আর সাথে কেবল ও দেই আমি সবি তুলি নায় 👍🗿 সেরা 💖",duplicate of an earlier row
+ecb16835,Earphones,574,Positive,Alhamdulillah onek ta valo,duplicate of an earlier row
+ecb16836,Earphones,575,Positive,fantastic product 💫🌸🌸,duplicate of an earlier row
+ecb16839,Earphones,578,Positive,"best product,,,",duplicate of an earlier row
+ecb16896,Earphones,635,Positive,alhamdulillah Bhalo,duplicate of an earlier row
+ecb16927,Earphones,666,Positive,"দাম অনুযায়ী ভালোই, সাউন্ড কোয়ালিটি ভালো।",duplicate of an earlier row
+ecb16932,Earphones,671,Positive,Its Amazing 💗💗,duplicate of an earlier row
+ecb16935,Earphones,674,Positive,𝗷 𝗿𝗼𝗸𝗼𝗺 𝗱𝗲𝗸𝗵𝗮𝘆 𝗮 𝗿𝗼𝗸𝗼𝗺 𝗻𝗮 𝗱𝗮𝗺 𝗵𝗶𝘀𝗲𝗯𝗲 𝘃𝗮𝗹𝗼,letters of another script only
+ecb16946,Earphones,685,Positive,"আলহামদুলিল্লাহ ভালো,",duplicate of an earlier row
+ecb16964,Earphones,703,Neutral,কালার_ফ্যামিলি:কালো,duplicate of an earlier row
+ecb16965,Earphones,704,Positive,it was 👍🏻good,"same text, conflicting labels"
+ecb16968,Earphones,707,Positive,product same as picture and discretion.,"same text, conflicting labels"
+ecb16969,Earphones,708,Positive,দাম অনুযায়ী ভালো,"same text, conflicting labels"
+ecb16973,Earphones,712,Positive,nice,"same text, conflicting labels"
+ecb16974,Earphones,713,Positive,darun,duplicate of an earlier row
+ecb16979,Earphones,718,Positive,দাম অনুযায়ী অনেক ভালো।,duplicate of an earlier row
+ecb16986,Earphones,725,Negative,bad,"same text, conflicting labels"
+ecb17000,Earphones,739,Positive,good👍,"same text, conflicting labels"
+ecb17018,Earphones,757,Positive,original product,duplicate of an earlier row
+ecb17069,Earphones,808,Positive,authentic product,"same text, conflicting labels"
+ecb17093,Earphones,832,Negative,FAKE PRODUCT,duplicate of an earlier row
+ecb17153,Earphones,892,Positive,এক কথায় অসাধারণ প্রোডাক্ট।,duplicate of an earlier row
+ecb17247,Earphones,986,Negative,খুবই বাজে,duplicate of an earlier row
+ecb17249,Earphones,988,Negative,very bad experience!,duplicate of an earlier row
+ecb17289,Earphones,1028,Positive,Recommended ❤️,duplicate of an earlier row
+ecb17339,Earphones,1078,Positive,good product.,"same text, conflicting labels"
+ecb17340,Earphones,1079,Positive,Thank you 🥰,"same text, conflicting labels"
+ecb17348,Earphones,1087,Positive,Excellent,duplicate of an earlier row
+ecb17353,Earphones,1092,Positive,vlo silo,duplicate of an earlier row
+ecb17361,Earphones,1100,Positive,ভালো,"same text, conflicting labels"
+ecb17389,Earphones,1128,Negative,valo na,"same text, conflicting labels"
+ecb17391,Earphones,1130,Negative,very bad,duplicate of an earlier row
+ecb17393,Earphones,1132,Negative,faltu,duplicate of an earlier row
+ecb17394,Earphones,1133,Negative,Fake product.,duplicate of an earlier row
+ecb17462,Earphones,1201,Positive,good product...,"same text, conflicting labels"
+ecb17594,Earphones,1333,Neutral,ভালো আছে৷,"same text, conflicting labels"
+ecb17595,Earphones,1334,Neutral,average,duplicate of an earlier row
+ecb17596,Earphones,1335,Positive,Good 👍,"same text, conflicting labels"
+ecb17597,Earphones,1336,Positive,Best,duplicate of an earlier row
+ecb17617,Earphones,1356,Positive,Original product.,duplicate of an earlier row
+ecb17646,Earphones,1385,Positive,খুবই ভালো প্রোডাক্ট।,duplicate of an earlier row
+ecb17647,Earphones,1386,Positive,good.... recommended,duplicate of an earlier row
+ecb17749,Earphones,1488,Negative,একদম বাজে,duplicate of an earlier row
+ecb17750,Earphones,1489,Negative,ফালতু,duplicate of an earlier row
+ecb17754,Earphones,1493,Negative,poor quality,"same text, conflicting labels"
+ecb17758,Earphones,1497,Negative,Not Satisfied😤😤😤😤,duplicate of an earlier row
+ecb17817,Earphones,1556,Positive,good quality,"same text, conflicting labels"
+ecb17832,Earphones,1571,Neutral,goof,duplicate of an earlier row
+ecb17834,Earphones,1573,Positive,Very nice,duplicate of an earlier row
+ecb17843,Earphones,1582,Positive,অনেক ভালো প্রোডাক্ট 🥰🥰❤️❤️,duplicate of an earlier row
+ecb17889,Earphones,1628,Positive,Product received in good condition.,duplicate of an earlier row
+ecb17918,Earphones,1657,Positive,Best product,duplicate of an earlier row
+ecb17929,Earphones,1668,Positive,good,"same text, conflicting labels"
+ecb17933,Earphones,1672,Positive,Very good quality,duplicate of an earlier row
+ecb17935,Earphones,1674,Positive,valo chilo,"same text, conflicting labels"
+ecb17962,Earphones,1701,Positive,alhamdulillah. satisfied,duplicate of an earlier row
+ecb17991,Earphones,1730,Positive,😃 satisfied,"same text, conflicting labels"
+ecb17995,Earphones,1734,Positive,"Good product, recommend",duplicate of an earlier row
+ecb18000,Earphones,1739,Positive,Onek valo Alhamdulillah.,duplicate of an earlier row
+ecb18017,Earphones,1756,Positive,Perfect,"same text, conflicting labels"
+ecb18050,Earphones,1789,Positive,ok,"same text, conflicting labels"
+ecb18051,Earphones,1790,Positive,quality good,"same text, conflicting labels"
+ecb18052,Earphones,1791,Positive,value for money,"same text, conflicting labels"
+ecb18053,Earphones,1792,Positive,all ok,duplicate of an earlier row
+ecb18054,Earphones,1793,Positive,amazing,duplicate of an earlier row
+ecb18055,Earphones,1794,Positive,awesome,duplicate of an earlier row
+ecb18056,Earphones,1795,Positive,khub valo,duplicate of an earlier row
+ecb18058,Earphones,1797,Positive,good products,duplicate of an earlier row
+ecb18067,Earphones,1806,Positive,ভালোই 👍,"same text, conflicting labels"
+ecb18077,Earphones,1816,Positive,😊 nice,"same text, conflicting labels"
+ecb18113,Earphones,1852,Positive,দাম অনুযায়ী অনেক ভালো,duplicate of an earlier row
+ecb18129,Earphones,1868,Positive,onek valo ☺️☺️,"same text, conflicting labels"
+ecb18150,Earphones,1889,Positive,alhamdulillah valo sobai nite paren🥰,duplicate of an earlier row
+ecb18154,Earphones,1893,Neutral,মোটা মোটি ভালো,duplicate of an earlier row
+ecb18160,Earphones,1899,Negative,"Ekdom baja ekta product, sound খুবই কম আর চার্জ ১ ঘন্টার বেশি থাকে না, ম্যাগনেটও নাই",duplicate of an earlier row
+ecb18161,Earphones,1900,Neutral,"দেখতে ভালো কিন্তু কোয়ালিটি আরও ভালো হলে খুশি হতাম, ১৩০ টাকায় একেবারে খারাপ না","same text, conflicting labels"
+ecb18162,Earphones,1901,Neutral,"it was okay, charge 30 minutes এর বেশি না, এই দামে বেশি আশা করা যায় না","same text, conflicting labels"
+ecb18163,Earphones,1902,Negative,"just baje, একদিনও ব্যবহার করতে পারিনি, চার্জ হয় না",duplicate of an earlier row
+ecb18164,Earphones,1903,Negative,"এগুলো কেনা একদম লস, একটা অর্ডার করে আরেকটা পেয়েছি","same text, conflicting labels"
+ecb18165,Earphones,1904,Negative,"একেবারেই বাজে, কথা কেটে যায়, কেবল ছোট",duplicate of an earlier row
+ecb18166,Earphones,1905,Positive,"Very good, I like it",duplicate of an earlier row
+ecb18167,Earphones,1906,Positive,"দারুন সাউন্ড সিস্টেম, সুন্দর প্রোডাক্ট, কিনতে পারেন",duplicate of an earlier row
+ecb18168,Earphones,1907,Neutral,ভালই ছিলো,"same text, conflicting labels"
+ecb18169,Earphones,1908,Positive,super,"same text, conflicting labels"
+ecb18170,Earphones,1909,Neutral,100% original headphone and very good sound quality. But the packaging was poor,duplicate of an earlier row
+ecb18171,Earphones,1910,Positive,good product at this price point.it has good sound quality and build quality as well. after considering everything it will easily get 8 out of 10 in my point of view,duplicate of an earlier row
+ecb18172,Earphones,1911,Negative,Not the best fit for my ear. The sound quality is good for the price. The wires aren't braided unfortunately. Hold to google assistant isn't working?? Overall it's a good choice considering the horde of garbagecopy products in this price rang,"same text, conflicting labels"
+ecb18173,Earphones,1912,Neutral,"প্রোডাক্টটি যথেষ্ট লাইটওয়েট, দেখতে সুন্দর আছে, আর আমার ফেভারিট -- স্লাইড ভলিউম বাটন আছে,, সাউন্ড কোয়ালিটি ব্যালেন্সড্‌,, খুব বেশি বেজ হেভি না,,বেজ আছে,,একেবারেই যে নাই তা না,,কিন্তু কম,,আমার মনে হয় বেজ লাভার দের এটা পছন্দ হবে,,, কিন্তু ব্যালেন্সড্‌ সাউন্ড লাভার দের জন্যে এটা পারফেক্ট",duplicate of an earlier row
+ecb18174,Earphones,1913,Neutral,হেডফোনটার সাউন্ড কোয়ালিটি বেশ ভালো। তবে প্যাকেজিং বেশ খারাপ। আমি আগেও একটা কিনেছিলাম।,"same text, conflicting labels"
+ecb18175,Earphones,1914,Neutral,"প্যাকেজিং কেমন ভালো ছিল না, কিন্তু আমি বিশ্বাস হয় বলতে পারি হেডফোনটি প্রাইস অনুযায়ী ভালো একটি হেডফোন আপনারা চাইলে নিতে পারেন,সাউন্ড এর কোয়ালিটি ও তেমন খুব খারাপ না।","same text, conflicting labels"
+ecb18176,Earphones,1915,Neutral,দাম অনুযায়ী ঠিক আছে কিন্তু অত ভালো না।,"same text, conflicting labels"
+ecb18177,Earphones,1916,Positive,Comportable and secure fit for long listening sessions.,"same text, conflicting labels"
+ecb18178,Earphones,1917,Positive,Very impressive sound quality in this price range. Recommended for who wants best sound quality at a lower price point.,duplicate of an earlier row
+ecb18179,Earphones,1918,Positive,Sound quality and build quality both are good enough 😊 Thanks seller for provide an authentic product,duplicate of an earlier row
+ecb18180,Earphones,1919,Positive,It's good overall for the price.... Could've been a little better in the materials otherwise sound is good.,duplicate of an earlier row
+ecb18181,Earphones,1920,Positive,"The noise isolation is impressive, effetively blocking out external sounds. Recommended",duplicate of an earlier row
+ecb18182,Earphones,1921,Negative,"bad, very tatti. breaks easily dont buy",duplicate of an earlier row
+ecb18183,Earphones,1922,Positive,"Price অনুযায়ী best একটা product, music sound আর beats খুব ভালো, totally satisfied",duplicate of an earlier row
+ecb18184,Earphones,1923,Positive,"সবকিছু ঠিক আছে, চাইলে নিতে পারেন",duplicate of an earlier row
+ecb18185,Earphones,1924,Positive,good quality in this price everyone,duplicate of an earlier row
+ecb18186,Earphones,1925,Positive,"এটা ভালো, অনেক ভালো",duplicate of an earlier row
+ecb18187,Earphones,1926,Neutral,"কম বাজে, চার্জ ৩০ মিনিট থাকে যেখানে ৪-৬ ঘন্টা বলেছে, left earbuds ঠিকমতো চার্জ হয় না, overall সুন্দর but disappointed","same text, conflicting labels"
+ecb18188,Earphones,1927,Negative,"আপনারা কেউ নিয়েন না, ভালো না, এক পাশের ডিসপ্লে অফ হয়ে যায়, চার্জ ২০ মিনিটও থাকে না, বাম পাশে টুট টুট শব্দ হয়",duplicate of an earlier row
+ecb18189,Earphones,1928,Neutral,"চার্জ থাকে না, ব্যাটারি বাজে, তাছাড়া ভালো","same text, conflicting labels"
+ecb18190,Earphones,1929,Neutral,ভালো সব কিন্তু চার্জ কম থাকে,duplicate of an earlier row
+ecb18191,Earphones,1930,Neutral,"ভালো না কেউ নিয়েন না, আবার বলে ভালো অনেক",duplicate of an earlier row
+ecb18192,Earphones,1931,Negative,"কিছু ভালো আশা করছিলাম কিন্তু নষ্ট জিনিস দিয়েছে, টাকা আগে নিয়ে খারাপ জিনিস দিয়েছে","same text, conflicting labels"
+ecb18193,Earphones,1932,Negative,"poor quality, one of the buds does not connect",duplicate of an earlier row
+ecb18231,Earphones,1970,Positive,দাম অনুযায়ী খুব ভালো,duplicate of an earlier row
+ecb18257,Earphones,1996,Negative,ভুল কালার দিয়েছে,"same text, conflicting labels"
+ecb18262,Earphones,2001,Positive,perfect product,duplicate of an earlier row
+ecb18265,Earphones,2004,Neutral,মোটামুটি ভালো,"same text, conflicting labels"
+ecb18266,Earphones,2005,Positive,খুব ভালো,duplicate of an earlier row
+ecb18267,Earphones,2006,Negative,baje product,duplicate of an earlier row
+ecb18290,Earphones,2029,Positive,যেমন চেয়েছিলাম তেমন পেয়েছি,"same text, conflicting labels"
+ecb18312,Earphones,2051,Positive,দাম অনুযায়ী অনেক ভালো প্রোডাক্ট,duplicate of an earlier row
+ecb18356,Earphones,2095,Positive,যেমন চেয়েছিলাম তেমন পেয়েছি,"same text, conflicting labels"
+ecb18360,Earphones,2099,Positive,অনেক অনেক ভালো,duplicate of an earlier row
+ecb18372,Earphones,2111,Negative,ভুল কালার দিয়েছে,"same text, conflicting labels"
+ecb18386,Earphones,2125,Positive,প্রোডাক্ট ভালো পেয়েছি,duplicate of an earlier row
+ecb18387,Earphones,2126,Neutral,মোটামুটি খারাপ না,"same text, conflicting labels"
+ecb18394,Earphones,2133,Positive,very good quality,duplicate of an earlier row
+ecb18398,Earphones,2137,Positive,good product thanks daraz,duplicate of an earlier row
+ecb18402,Earphones,2141,Positive,good sound quality,duplicate of an earlier row
+ecb18408,Earphones,2147,Positive,very good product,duplicate of an earlier row
+ecb18437,Earphones,2176,Positive,Alhamdulillah product valo,duplicate of an earlier row
+ecb18455,Earphones,2194,Positive,আলহামদুলিল্লাহ খুব ভালো প্রোডাক্ট।,duplicate of an earlier row
+ecb18459,Earphones,2198,Positive,very good 👍👍👍👍,"same text, conflicting labels"
+ecb18460,Earphones,2199,Positive,Valo nite paren,"same text, conflicting labels"
+ecb18462,Earphones,2201,Neutral,motamuti valo,"same text, conflicting labels"
+ecb18463,Earphones,2202,Positive,gd product,"same text, conflicting labels"
+ecb18465,Earphones,2204,Positive,very good,"same text, conflicting labels"
+ecb18467,Earphones,2206,Positive,ভালোই,"same text, conflicting labels"
+ecb18468,Earphones,2207,Positive,ভাল ছিল !,duplicate of an earlier row
+ecb18474,Earphones,2213,Positive,Satisfied 👌,"same text, conflicting labels"
+ecb18491,Earphones,2230,Positive,i like this speaker 🔊🔊,duplicate of an earlier row
+ecb18510,Earphones,2249,Positive,Excellent !!,duplicate of an earlier row
+ecb18513,Earphones,2252,Positive,আলহামদুলিল্লাহ প্রোডাক্ট অনেক ভালো ❤️ ধন্যবাদ দারাজ ও সেলার কে 🥰 আল্লাহ তায়ালা আপনাদের নেক হায়াত দান করুন। 🌷,duplicate of an earlier row
+ecb18514,Earphones,2253,Positive,"প্রোডাক্টটি মোটামুটি ভালোই ছিল সাউন্ট কোয়ালিটি ভালোই এবং চার্জও ভালোই টিকে,,",duplicate of an earlier row
+ecb18515,Earphones,2254,Positive,onik Valo quality ar sounds great ar battery backup o onik Valo,duplicate of an earlier row
+ecb18516,Earphones,2255,Positive,good long lasting.goid manufacturing yes,duplicate of an earlier row
+ecb18517,Earphones,2256,Positive,good সবাই নিতে পারন ❤️‍🔥,duplicate of an earlier row
+ecb18518,Earphones,2257,Negative,"একদম বাজে একটা ব্লুটুথ দেওয়া হয়েছে এটা দারাজের কাছে আশা করিনি এতো দাম দিয়ে একটা জিনিস কিনলাম,,ঠিক কতো কাজ করেনা",duplicate of an earlier row
+ecb18519,Earphones,2258,Neutral,"Just received the product in 2 days, well packaged. Haven’t tried the airbud but looks good.","same text, conflicting labels"
+ecb18520,Earphones,2259,Negative,20-30 minit colar por bondo hoye jay bar koto khon pore connect ney airokom pblm hoy keno,"same text, conflicting labels"
+ecb18521,Earphones,2260,Neutral,onek valo quality kicu din chalanor pore service somporke valo bojha jabe,"same text, conflicting labels"
+ecb18522,Earphones,2261,Neutral,"Sob e vlo, kinto sound quality ektu vlo hoyle perfect heto.","same text, conflicting labels"
+ecb18523,Earphones,2262,Negative,product ta kaj korena. Nosto jinis.,"same text, conflicting labels"
+ecb18524,Earphones,2263,Positive,Alhamdulillah it's good enough 👍,duplicate of an earlier row
+ecb18525,Earphones,2264,Positive,Just wow👍 It's so much cute.,"same text, conflicting labels"
+ecb18526,Earphones,2265,Positive,Great Product,"same text, conflicting labels"
+ecb18527,Earphones,2266,Negative,একজন ফালতু বিক্রেতা। এতো টাকা দিয়ে প্রোডাক্ট কিনলাম কিন্তু সম্পূর্ণ নষ্ট একটা পোর্ডাক্ট দিছে।,duplicate of an earlier row
+ecb18528,Earphones,2267,Positive,Original product. Express Delivery under 24 hours. Thank you seller and Daraz.,duplicate of an earlier row
+ecb18529,Earphones,2268,Positive,good sound quality. original product. recommendable. Valoe for price ❤️,duplicate of an earlier row
+ecb18530,Earphones,2269,Negative,একদম ফালতু। আমি অর্ডার করেছি একটা দিয়েছে আর একটা। অর্ডার করলাম encok mw01 দিয়েছে Bowie mw01। ছি ছি ছি।,duplicate of an earlier row
+ecb18531,Earphones,2270,Positive,"প্রোডাক্ট ঠিকঠাক পেয়েছি। তবে কেসের ঢাকনাটা বেশ নরমাল। মনে হচ্ছে উলটা দিকে সামান্য চাপ পরলেই একদম ভেঙ্গে যাবে। ২দিন ইউজ করে রিভিউ দিচ্ছি। কথা ক্লিয়ার শোনা যায়। গান শুনিনা তাই বেজ কেমন বলা যাচ্ছেনা। যেহেতু মেইন প্রাইস ১৪৪০ টাকা ছিল, এটা ১২০০ এর আশেপাশে হলে ঠিক হত। প্রোডাক্ট রেটিং ৮.৫/১০।",duplicate of an earlier row
+ecb18532,Earphones,2271,Positive,"প্রোডাক্ট ঠিকঠাক পেয়েছি। তবে কেসের ঢাকনাটা বেশ নরমাল। মনে হচ্ছে উলটা দিকে সামান্য চাপ পরলেই একদম ভেঙ্গে যাবে। ২দিন ইউজ করে রিভিউ দিচ্ছি। কথা ক্লিয়ার শোনা যায়। গান শুনিনা তাই বেজ কেমন বলা যাচ্ছেনা। যেহেতু মেইন প্রাইস ১৪৪০ টাকা ছিল, এটা ১২০০ এর আশেপাশে হলে ঠিক হত। প্রোডাক্ট রেটিং ৮.৫/১০।",duplicate of an earlier row
+ecb18533,Earphones,2272,Positive,Just awesome. ordered on 14th & received today. Battery back up is excellent. Quality & service was superb. Recommended.,duplicate of an earlier row
+ecb18534,Earphones,2273,Negative,"প্রোডাক্ট অরজিনাল না! প্যাকেট দেখেই বোঝা যাচ্ছে! QR কোড স্ক্যান করেও ভ্যালিড কিছু পাওয়া যায় নি। battery backup valo pai nai, tai return kori dissi.",duplicate of an earlier row
+ecb18535,Earphones,2274,Positive,"Giving review after using 3 months. Sound quality is awesome, battery backup is satisfying. No noise cancellation, call experience bad outside. Overall budget friendly best product.","same text, conflicting labels"
+ecb18536,Earphones,2275,Negative,সবার ভালো মতামত দেখে অর্ডার করছিলাম কিন্তু প্রোডাক্টটি একদিনও ভালোভাবে ব্যবহার করতে পারিনি। চার্জিং কেসে চার্জ হয় কিন্তু এয়ারবাডে হয় না। রিটার্ন করতে চাই।,duplicate of an earlier row
+ecb18537,Earphones,2276,Positive,"Writing this after 5 days of usage. Sound quality decent, call voice clear, battery backup 6-8 hours. Worthy purchase for this budget.",duplicate of an earlier row
+ecb18538,Earphones,2277,Positive,khub Valo jinis.. original.. sound quality khubi Valo.. kinte paren anytime.,duplicate of an earlier row
+ecb18539,Earphones,2278,Positive,❤️❤️,"no letters (emoji, digits or punctuation only)"
+ecb18540,Earphones,2279,Negative,missing products,"same text, conflicting labels"
+ecb18541,Earphones,2280,Positive,খুব ভালো সাউন্ড কোয়ালিটি। মাত্র ০২ দিনেই হাতে পেয়েছি। সল্প দামে ভালো কিছু নিতে হলে এটি কিনতে পারেন।,duplicate of an earlier row
+ecb18542,Earphones,2281,Positive,Baseus wm01 it’s good service and delivery fantastic.,duplicate of an earlier row
+ecb18543,Earphones,2282,Positive,১১.১১ তে অর্ডার করেছিলাম। খুব দ্রুত ডেলিভারি পেয়েছি। দাম হিসেবে প্রোডাক্ট ও ভালো।,duplicate of an earlier row
+ecb18544,Earphones,2283,Negative,Very bad. Not worth to buy. I returned the goods.,duplicate of an earlier row
+ecb18545,Earphones,2284,Neutral,Case ta onk ta weak. beshi pressure dile venge jabe.. otherwise recommended.,duplicate of an earlier row
+ecb18546,Earphones,2285,Positive,"onak valo sound quality, best ear buds🥰🥰🥰🥰",duplicate of an earlier row
+ecb18547,Earphones,2286,Positive,onek din bebohar kore review dilam onek valo,duplicate of an earlier row
+ecb18548,Earphones,2287,Positive,"quality khube valo, highly recommended",duplicate of an earlier row
+ecb18549,Earphones,2288,Positive,it's a orginal. recommended,duplicate of an earlier row
+ecb18597,Earphones,2336,Positive,Alhamdulillah good product,duplicate of an earlier row
+ecb18599,Earphones,2338,Positive,অনেক ভালো একটা প্রোডাক্ট,duplicate of an earlier row
+ecb18601,Earphones,2340,Positive,good product thanks,duplicate of an earlier row
+ecb18607,Earphones,2346,Positive,nice products,duplicate of an earlier row
+ecb18609,Earphones,2348,Positive,nice quality,duplicate of an earlier row
+ecb18610,Earphones,2349,Positive,খুবই ভাল,duplicate of an earlier row
+ecb18611,Earphones,2350,Neutral,Not bad,"same text, conflicting labels"
+ecb18613,Earphones,2352,Positive,valo,"same text, conflicting labels"
+ecb18629,Earphones,2368,Positive,"ওরিজিনাল এবং ভালো প্রোডাক্ট।। দাম অনুযায়ী বেশ ভালো।। ডেলিভারি টাইমটা বেশি লেগেছিল।।ফিজিকাল সপ এর তুলনায় দাম অনেক কম ছিলো।।চাইলে নিতে পারেন, ঠকবেন না quality satisfied. packing ek kothay sey",duplicate of an earlier row
+ecb18634,Earphones,2373,Positive,"এই প্রাইজে এর থেকে ভালো হেডফোন হয় না🌼 আমি পাবজি খেলি এটা দিয়ে,আপনার ৩৫০ টাকার ৪০০ টাকার ডিএম ১০এর সাউন্ড কোয়ালিটি যেমন,সেইম এটাও তেমন🌼একদম সেইম:)",duplicate of an earlier row
+ecb18693,Earphones,2432,Neutral,Satisfied,"same text, conflicting labels"
+ecb18706,Earphones,2445,Positive,overall good,"same text, conflicting labels"
+ecb18749,Earphones,2488,Neutral,"ভালো, চাইলে নিতে পারেন","same text, conflicting labels"
+ecb18753,Earphones,2492,Positive,good enough 👍,"same text, conflicting labels"
+ecb18754,Earphones,2493,Positive,good product 😄,"same text, conflicting labels"
+ecb18761,Earphones,2500,Positive,Good product 👍,"same text, conflicting labels"
+ecb18787,Earphones,2526,Neutral,দাম অনুযায়ী খারাপ না,"same text, conflicting labels"
+ecb18792,Earphones,2531,Neutral,মোটামুটি,duplicate of an earlier row
+ecb18826,Earphones,2565,Positive,আলহামদুলিল্লাহ ভালো,duplicate of an earlier row
+ecb18827,Earphones,2566,Neutral,দামের তুলনায় ভালো,"same text, conflicting labels"
+ecb18835,Earphones,2574,Negative,not working,duplicate of an earlier row
+ecb18836,Earphones,2575,Negative,ভালো না,"same text, conflicting labels"
+ecb18838,Earphones,2577,Negative,মানুষকে ঠকানোর একটা লিমিট আছে আমি অর্ডার করছি একটা কিনলে একটা ফ্রী ভিভো কোম্পানির তা তো দেয়নি দিছে একটা তাও আবার অন্য কোম্পানির না কিছু শোনা আর বলা যা,duplicate of an earlier row
+ecb18839,Earphones,2578,Positive,Bought With 115 BDT....Good Product With Good Sound....They Actually Keep The Price Of Two Headphones But Saying Buy 1 Get 1.... You Can Buy It If You Need Two Headphones...... 👍🏼,duplicate of an earlier row
+ecb18840,Earphones,2579,Negative,akdom baje oijaigai lakha cilo aktar sathe ar akta free tai 2 ta order dicilam but free deinai ar quality akdom baje🤬🤬🤬🤬🤬🤬🤬🤬🤬🤬🤬🤬🤬🤬,duplicate of an earlier row
+ecb18841,Earphones,2580,Negative,একদম খারাপ একটু অন্য আমাকে একটার সাথে একটা ফ্রি দিয়েছে দোনো টাই নষ্ট দিয়েছে কোয়ালিটি তেমন ভালো না সাউন্ড কোয়ালিটিটা একবারই নেই সাউন্ড অনেক কম 🤬🤬🤬🤬🤬🤬🤬🤬🤬,duplicate of an earlier row
+ecb18842,Earphones,2581,Negative,when I received the product it was good condition but I was speaking through this headphones suddenly the micro phone was cutt of or the caller cannot hear within 10 minutes in first day. So I am not satisfied with this products.,"same text, conflicting labels"
+ecb18843,Earphones,2582,Neutral,১১০ টাকা হিসাবে চলে 😶😶,duplicate of an earlier row
+ecb18869,Mini_Printer,27,Positive,Good Product,"same text, conflicting labels"
+ecb18876,Mini_Printer,34,Positive,valo..😉😉🥰🥰,"same text, conflicting labels"
+ecb18883,Mini_Printer,41,Positive,𝑃𝑟𝑜𝑑𝑢𝑐𝑡 𝑤𝑎𝑠 𝑠𝑜 𝑔𝑜𝑜𝑑,letters of another script only
+ecb18891,Mini_Printer,49,Positive,Good 😊,"same text, conflicting labels"
+ecb18895,Mini_Printer,53,Positive,এক কথায় অসাধারণ 😘,"same text, conflicting labels"
+ecb18899,Mini_Printer,57,Positive,good product 👍,"same text, conflicting labels"
+ecb18901,Mini_Printer,59,Positive,wonderful 😊,"same text, conflicting labels"
+ecb18902,Mini_Printer,60,Positive,onek valo 🙂,"same text, conflicting labels"
+ecb18903,Mini_Printer,61,Positive,satisfied,"same text, conflicting labels"
+ecb18904,Mini_Printer,62,Positive,Very good,"same text, conflicting labels"
+ecb18905,Mini_Printer,63,Positive,very nice,duplicate of an earlier row
+ecb18915,Mini_Printer,73,Positive,Great 👍🏻,"same text, conflicting labels"
+ecb18919,Mini_Printer,77,Positive,good,"same text, conflicting labels"
+ecb18920,Mini_Printer,78,Positive,very good product ❤️,duplicate of an earlier row
+ecb18921,Mini_Printer,79,Positive,অসাধারণ একটা প্রডাক্ট,duplicate of an earlier row
+ecb18929,Mini_Printer,87,Positive,Good product. recommended,duplicate of an earlier row
+ecb18938,Mini_Printer,96,Positive,অনেক ভালো,duplicate of an earlier row
+ecb18988,Mini_Printer,146,Neutral,mutamuti,duplicate of an earlier row
+ecb19001,Mini_Printer,159,Positive,love it!,duplicate of an earlier row
+ecb19004,Mini_Printer,162,Positive,আলহামদুলিল্লাহ ভালো,duplicate of an earlier row
+ecb19008,Mini_Printer,166,Positive,alhamdulillah,"same text, conflicting labels"
+ecb19009,Mini_Printer,167,Positive,ভালো প্রডাক্ট,duplicate of an earlier row
+ecb19017,Mini_Printer,175,Positive,good product. thanks,duplicate of an earlier row
+ecb19032,Mini_Printer,190,Positive,Works as expected,"same text, conflicting labels"
+ecb19033,Mini_Printer,191,Positive,product is so good 👍👍👍,duplicate of an earlier row
+ecb19034,Mini_Printer,192,Positive,অনেক ভালো একটা প্রোডাক্ট সবাই নিতে পারেন 🫠🌝,duplicate of an earlier row
+ecb19036,Mini_Printer,194,Positive,product is good,duplicate of an earlier row
+ecb19041,Mini_Printer,199,Positive,Good Product.,"same text, conflicting labels"
+ecb19042,Mini_Printer,200,Positive,ভালো জিনিস,"same text, conflicting labels"
+ecb19045,Mini_Printer,203,Positive,valo chilo,"same text, conflicting labels"
+ecb19046,Mini_Printer,204,Positive,nice,"same text, conflicting labels"
+ecb19057,Mini_Printer,215,Positive,খুব সুন্দর,duplicate of an earlier row
+ecb19060,Mini_Printer,218,Positive,খুবই ভালো প্রোডাক্ট,duplicate of an earlier row
+ecb19062,Mini_Printer,220,Positive,nic 👍👍,"same text, conflicting labels"
+ecb19063,Mini_Printer,221,Positive,nice🥰,"same text, conflicting labels"
+ecb19064,Mini_Printer,222,Positive,valo,"same text, conflicting labels"
+ecb19103,Mini_Printer,261,Positive,আলহামদুলিল্লাহ ভালো ছিলো,duplicate of an earlier row
+ecb19108,Mini_Printer,266,Positive,onek valo chilo....🥰,duplicate of an earlier row
+ecb19110,Mini_Printer,268,Positive,Very good product 😍,duplicate of an earlier row
+ecb19111,Mini_Printer,269,Positive,very good product,duplicate of an earlier row
+ecb19112,Mini_Printer,270,Positive,Good Product🙂,"same text, conflicting labels"
+ecb19113,Mini_Printer,271,Positive,মোটামুটি ভালো,"same text, conflicting labels"
+ecb19115,Mini_Printer,273,Negative,𝙗𝙖𝙙 👎👎👎,letters of another script only
+ecb19116,Mini_Printer,274,Positive,nice product,"same text, conflicting labels"
+ecb19120,Mini_Printer,278,Positive,khub valo 😘,duplicate of an earlier row
+ecb19123,Mini_Printer,281,Positive,অসাধারণ 😊,duplicate of an earlier row
+ecb19124,Mini_Printer,282,Positive,খুবই ভালো,duplicate of an earlier row
+ecb19125,Mini_Printer,283,Positive,perfect,"same text, conflicting labels"
+ecb19126,Mini_Printer,284,Positive,Good...,"same text, conflicting labels"
+ecb19153,Mini_Printer,311,Positive,Best in this price😬🔥,duplicate of an earlier row
+ecb19155,Mini_Printer,313,Positive,ভালো নিতে পারেন,"same text, conflicting labels"
+ecb19156,Mini_Printer,314,Positive,GOOD QUALITY,"same text, conflicting labels"
+ecb19157,Mini_Printer,315,Positive,good 👍,"same text, conflicting labels"
+ecb19253,Mini_Printer,411,Negative,very bad,duplicate of an earlier row
+ecb19327,CC_Camera,36,Positive,Khub e valo product 👍,duplicate of an earlier row
+ecb19329,CC_Camera,38,Positive,আলহামদুলিল্লাহ অনেক ভালো 🙂,duplicate of an earlier row
+ecb19330,CC_Camera,39,Positive,খুব ভালো ❤️❤️,duplicate of an earlier row
+ecb19332,CC_Camera,41,Positive,good,"same text, conflicting labels"
+ecb19333,CC_Camera,42,Positive,nice,"same text, conflicting labels"
+ecb19342,CC_Camera,51,Positive,Good product.,"same text, conflicting labels"
+ecb19351,CC_Camera,60,Positive,very Good,"same text, conflicting labels"
+ecb19378,CC_Camera,87,Positive,সবাই নিতে পারেন,duplicate of an earlier row
+ecb19382,CC_Camera,91,Positive,😊 good,"same text, conflicting labels"
+ecb19384,CC_Camera,93,Positive,ভালো প্রোডাক্ট,"same text, conflicting labels"
+ecb19385,CC_Camera,94,Positive,onek valo,"same text, conflicting labels"
+ecb19386,CC_Camera,95,Positive,good product...,"same text, conflicting labels"
+ecb19392,CC_Camera,101,Positive,Good product,"same text, conflicting labels"
+ecb19394,CC_Camera,103,Positive,Good product 👌 👍,"same text, conflicting labels"
+ecb19395,CC_Camera,104,Positive,100% 100%,"no letters (emoji, digits or punctuation only)"
+ecb19396,CC_Camera,105,Positive,good.,"same text, conflicting labels"
+ecb19412,CC_Camera,121,Positive,everything is fine,duplicate of an earlier row
+ecb19413,CC_Camera,122,Positive,Products is good.,duplicate of an earlier row
+ecb19415,CC_Camera,124,Positive,"আলহামদুলিল্লাহ, ভালো পেয়েছি।",duplicate of an earlier row
+ecb19417,CC_Camera,126,Positive,কোয়ালিটি ভালো,duplicate of an earlier row
+ecb19418,CC_Camera,127,Positive,আলহামদুলিল্লাহ ভালো।,duplicate of an earlier row
+ecb19423,CC_Camera,132,Positive,Excellent Product.,duplicate of an earlier row
+ecb19424,CC_Camera,133,Positive,অনেক ভালো একটা প্রোডাক্ট,duplicate of an earlier row
+ecb19426,CC_Camera,135,Positive,very good.,"same text, conflicting labels"
+ecb19427,CC_Camera,136,Neutral,10/9.5,"no letters (emoji, digits or punctuation only)"
+ecb19430,CC_Camera,139,Neutral,average,duplicate of an earlier row
+ecb19435,CC_Camera,144,Positive,সুন্দর,duplicate of an earlier row
+ecb19440,CC_Camera,149,Positive,ভালই,"same text, conflicting labels"
+ecb19445,CC_Camera,154,Positive,👌,"no letters (emoji, digits or punctuation only)"
+ecb19447,CC_Camera,156,Neutral,মোটামুটি ঠিক আছে,duplicate of an earlier row
+ecb19482,CC_Camera,191,Positive,আলহামদুলিল্লাহ মোটা মুটি ভালো,"same text, conflicting labels"
+ecb19487,CC_Camera,196,Positive,"আলহামদুলিল্লাহ, ভালো",duplicate of an earlier row
+ecb19488,CC_Camera,197,Positive,অনেক ভালো নিতে পারেন,duplicate of an earlier row
+ecb19490,CC_Camera,199,Positive,as expected,"same text, conflicting labels"
+ecb19491,CC_Camera,200,Positive,Works Good,"same text, conflicting labels"
+ecb19539,CC_Camera,248,Neutral,goof,duplicate of an earlier row
+ecb19540,CC_Camera,249,Neutral,ok,"same text, conflicting labels"
+ecb19567,CC_Camera,276,Positive,ভালো আছে মোটামুটি,duplicate of an earlier row
+ecb19570,CC_Camera,279,Positive,good Quality,"same text, conflicting labels"
+ecb19572,CC_Camera,281,Positive,valo.,"same text, conflicting labels"
+ecb19574,CC_Camera,283,Positive,ভালো,"same text, conflicting labels"
+ecb19575,CC_Camera,284,Positive,Best,duplicate of an earlier row
+ecb19576,CC_Camera,285,Positive,valo,"same text, conflicting labels"
+ecb19609,CC_Camera,318,Positive,অনেক ভালো একটা প্রোডাক্ট সবাই নিতে পারেন,duplicate of an earlier row
+ecb19611,CC_Camera,320,Positive,Good product... recommended to buy,duplicate of an earlier row
+ecb19616,CC_Camera,325,Positive,Great product.,"same text, conflicting labels"
+ecb19618,CC_Camera,327,Positive,অনেক ভালো,duplicate of an earlier row
+ecb19649,CC_Camera,358,Positive,very good quality product.,duplicate of an earlier row
+ecb19656,CC_Camera,365,Positive,Good Product.. happy🤘,duplicate of an earlier row
+ecb19662,CC_Camera,371,Positive,very good product,duplicate of an earlier row
+ecb19663,CC_Camera,372,Positive,everything is good,"same text, conflicting labels"
+ecb19665,CC_Camera,374,Positive,original product,duplicate of an earlier row
+ecb19667,CC_Camera,376,Positive,good 👍 thanks,duplicate of an earlier row
+ecb19670,CC_Camera,379,Positive,ভাল প্রোডাক্ট,duplicate of an earlier row
+ecb19671,CC_Camera,380,Positive,nice product,"same text, conflicting labels"
+ecb19672,CC_Camera,381,Positive,Good one.,"same text, conflicting labels"
+ecb19673,CC_Camera,382,Neutral,ওকে,duplicate of an earlier row
+ecb19674,CC_Camera,383,Positive,Good 🥰,"same text, conflicting labels"
+ecb19675,CC_Camera,384,Positive,খুবই ভাল,duplicate of an earlier row
+ecb19676,CC_Camera,385,Positive,ভাল,"same text, conflicting labels"
+ecb19677,CC_Camera,386,Positive,good ❤️,"same text, conflicting labels"
+ecb19678,CC_Camera,387,Positive,Works fine...,duplicate of an earlier row
+ecb19679,CC_Camera,388,Positive,recommend,duplicate of an earlier row
+ecb19733,CC_Camera,442,Neutral,not bad.,"same text, conflicting labels"
+ecb19735,CC_Camera,444,Positive,perfect,"same text, conflicting labels"
+ecb19744,CC_Camera,453,Positive,Very good product.,duplicate of an earlier row
+ecb19773,CC_Camera,482,Positive,Best One.,duplicate of an earlier row
+ecb19777,CC_Camera,486,Positive,Awesome product...🥰🥰🥰,duplicate of an earlier row
+ecb19780,CC_Camera,489,Positive,এক কথায় অসাধারণ,"same text, conflicting labels"
+ecb19784,CC_Camera,493,Positive,Good product 🤩,"same text, conflicting labels"
+ecb19785,CC_Camera,494,Positive,valo product …,"same text, conflicting labels"
+ecb19788,CC_Camera,497,Positive,Very nice.,duplicate of an earlier row
+ecb19789,CC_Camera,498,Positive,Satisfied,"same text, conflicting labels"
+ecb19804,CC_Camera,513,Positive,excellent product,duplicate of an earlier row
+ecb19819,CC_Camera,528,Positive,product was good,duplicate of an earlier row
+ecb19820,CC_Camera,529,Positive,Satisfied 😄,"same text, conflicting labels"
+ecb19821,CC_Camera,530,Positive,Good product 👍,"same text, conflicting labels"
+ecb19843,CC_Camera,552,Positive,Nice Product...,"same text, conflicting labels"
+ecb19877,Speaker,32,Positive,Good product.,"same text, conflicting labels"
+ecb19881,Speaker,36,Positive,Recommended.,duplicate of an earlier row
+ecb19910,Speaker,65,Positive,Awesome product.,duplicate of an earlier row
+ecb19920,Speaker,75,Positive,Worth the money.,duplicate of an earlier row
+ecb19927,Speaker,82,Positive,Good quality.,"same text, conflicting labels"
+ecb19936,Speaker,91,Positive,Nice product.,"same text, conflicting labels"
+ecb19942,Speaker,97,Positive,Good sound quality.,duplicate of an earlier row
+ecb19943,Speaker,98,Positive,Best in budget.,duplicate of an earlier row
+ecb19945,Speaker,100,Positive,Good.,"same text, conflicting labels"
+ecb19946,Speaker,101,Positive,Works well.,duplicate of an earlier row
+ecb19950,Speaker,105,Positive,Very good.,"same text, conflicting labels"
+ecb19959,Speaker,114,Positive,"Value for money, same as shown.",duplicate of an earlier row
+ecb19964,Speaker,119,Positive,Highly recommended.,duplicate of an earlier row
+ecb19969,Speaker,124,Negative,Damaged product.,duplicate of an earlier row
+ecb19973,Speaker,128,Positive,Good quality for price.,duplicate of an earlier row
+ecb19977,Speaker,132,Positive,Best in this price.,duplicate of an earlier row
+ecb19982,Speaker,137,Neutral,Average.,duplicate of an earlier row
+ecb19985,Speaker,140,Positive,Value for money.,"same text, conflicting labels"
+ecb19993,Speaker,148,Positive,Genuine product.,duplicate of an earlier row
+ecb20001,Speaker,156,Positive,Working fine.,duplicate of an earlier row
+ecb20002,Speaker,157,Neutral,Sound quality average.,duplicate of an earlier row
+ecb20007,Speaker,162,Positive,Perfect.,"same text, conflicting labels"
+ecb20008,Speaker,163,Positive,Nice.,"same text, conflicting labels"
+ecb20009,Speaker,164,Negative,Very bad.,duplicate of an earlier row
+ecb20010,Speaker,165,Negative,Not that good.,"same text, conflicting labels"
+ecb20042,Speaker,197,Neutral,Same as picture,duplicate of an earlier row
+ecb20045,Speaker,200,Positive,excellent,duplicate of an earlier row
+ecb20049,Speaker,204,Positive,👍👍👍👍 খুব ভালো প্রোডাক্ট,duplicate of an earlier row
+ecb20050,Speaker,205,Positive,অনেক ভালো,duplicate of an earlier row
+ecb20054,Speaker,209,Neutral,valo ase nite paren,"same text, conflicting labels"
+ecb20058,Speaker,213,Positive,এক কথায় অসাধারণ,"same text, conflicting labels"
+ecb20065,Speaker,220,Positive,এক কথায় সেরা,"same text, conflicting labels"
+ecb20072,Speaker,227,Positive,Best in budget,duplicate of an earlier row
+ecb20081,Speaker,236,Positive,khub Bhalo product,duplicate of an earlier row
+ecb20100,Speaker,255,Positive,দাম অনুযায়ী অনেক ভালো,duplicate of an earlier row
+ecb20102,Speaker,257,Positive,GOOD,"same text, conflicting labels"
+ecb20104,Speaker,259,Neutral,দাম অনুযায়ী ঠিকঠাক,"same text, conflicting labels"
+ecb20107,Speaker,262,Neutral,motamuti,duplicate of an earlier row
+ecb20108,Speaker,263,Neutral,ওকে,duplicate of an earlier row
+ecb20110,Speaker,265,Neutral,ভালো,"same text, conflicting labels"
+ecb20111,Speaker,266,Neutral,good product,"same text, conflicting labels"
+ecb20112,Speaker,267,Positive,onk valo,"same text, conflicting labels"
+ecb20113,Speaker,268,Positive,Nice product,"same text, conflicting labels"
+ecb20125,Speaker,280,Positive,good speaker 👍,duplicate of an earlier row
+ecb20128,Speaker,283,Positive,চমৎকার,duplicate of an earlier row
+ecb20129,Speaker,284,Positive,so good,duplicate of an earlier row
+ecb20146,Speaker,301,Neutral,it’s good,"same text, conflicting labels"
+ecb20147,Speaker,302,Neutral,not bad,"same text, conflicting labels"
+ecb20153,Speaker,308,Positive,very good,"same text, conflicting labels"
+ecb20185,Speaker,340,Positive,great product in this price,duplicate of an earlier row
+ecb20196,Speaker,351,Neutral,good enough,"same text, conflicting labels"
+ecb20198,Speaker,353,Positive,best,duplicate of an earlier row
+ecb20203,Speaker,358,Positive,Awesome,duplicate of an earlier row
+ecb20208,Speaker,363,Positive,"good quality, recommended",duplicate of an earlier row
+ecb20210,Speaker,365,Negative,not working,duplicate of an earlier row
+ecb20213,Speaker,368,Neutral,good for price,"same text, conflicting labels"
+ecb20215,Speaker,370,Neutral,মোটামুটি ভালো,"same text, conflicting labels"
+ecb20216,Speaker,371,Neutral,দাম অনুযায়ী ভালো,"same text, conflicting labels"
+ecb20218,Speaker,373,Positive,product quality good,duplicate of an earlier row
+ecb20221,Speaker,376,Positive,best product,duplicate of an earlier row
+ecb20224,Speaker,379,Positive,value for money,"same text, conflicting labels"
+ecb20225,Speaker,380,Positive,just wow,"same text, conflicting labels"
+ecb20227,Speaker,382,Positive,super,"same text, conflicting labels"
+ecb20228,Speaker,383,Positive,working nicely,duplicate of an earlier row
+ecb20229,Speaker,384,Positive,Very nice,duplicate of an earlier row
+ecb20232,Speaker,387,Positive,great product,"same text, conflicting labels"
+ecb20251,Speaker,406,Positive,excellent product,duplicate of an earlier row
+ecb20252,Speaker,407,Positive,good as expected,"same text, conflicting labels"
+ecb20253,Speaker,408,Positive,overall good,"same text, conflicting labels"
+ecb20255,Speaker,410,Positive,original product,duplicate of an earlier row
+ecb20256,Speaker,411,Positive,highly recommend,duplicate of an earlier row
+ecb20257,Speaker,412,Positive,fast delivery,"same text, conflicting labels"
+ecb20259,Speaker,414,Positive,satisfied,"same text, conflicting labels"
+ecb20265,Speaker,420,Neutral,Average,duplicate of an earlier row
+ecb20266,Speaker,421,Neutral,nic,"same text, conflicting labels"
+ecb20273,Speaker,428,Neutral,Valo.,"same text, conflicting labels"
+ecb20302,Speaker,457,Positive,darun,duplicate of an earlier row
+ecb20312,Speaker,467,Positive,great ❤️,"same text, conflicting labels"
+ecb20313,Speaker,468,Positive,nice,"same text, conflicting labels"
+ecb20314,Speaker,469,Positive,good item,duplicate of an earlier row
+ecb20328,Speaker,483,Neutral,Thanks,"same text, conflicting labels"
+ecb20332,Speaker,487,Positive,good Quality,"same text, conflicting labels"
+ecb20361,Speaker,516,Positive,Super Fast Delivery 🔥🔥🔥,"same text, conflicting labels"
+ecb20369,Speaker,524,Neutral,Good enough!,"same text, conflicting labels"
+ecb20372,Speaker,527,Positive,Satisfied.,"same text, conflicting labels"
+ecb20373,Speaker,528,Positive,Recommend,duplicate of an earlier row
+ecb20374,Speaker,529,Neutral,ভালোই,"same text, conflicting labels"
+ecb20410,Speaker,565,Positive,সাউন্ড কোয়ালিটি ভালো,duplicate of an earlier row
+ecb20415,Speaker,570,Positive,best products,duplicate of an earlier row
+ecb20429,Speaker,584,Neutral,Over all good product but bass is not enough,duplicate of an earlier row
+ecb20432,Speaker,587,Positive,sound quality really good 👍,duplicate of an earlier row
+ecb20450,Speaker,605,Negative,টাকা নষ্ট,duplicate of an earlier row
+ecb20459,Speaker,614,Positive,ভালো পন্য,duplicate of an earlier row
+ecb20463,Speaker,618,Neutral,average product,duplicate of an earlier row
+ecb20464,Speaker,619,Negative,fake product,duplicate of an earlier row
+ecb20470,Speaker,625,Positive,highly recommended,duplicate of an earlier row
+ecb20490,Speaker,645,Positive,good products,duplicate of an earlier row
+ecb20496,Speaker,651,Positive,Authentic Products ☺️,duplicate of an earlier row
+ecb20520,Speaker,675,Positive,alhamdulillah vlo,duplicate of an earlier row
+ecb20526,Speaker,681,Neutral,মোটামুটি ঠিক আছে,duplicate of an earlier row
+ecb20533,Speaker,688,Neutral,মোটামুটি খারাপ না,"same text, conflicting labels"
+ecb20538,Speaker,693,Positive,this product is really good,duplicate of an earlier row
+ecb20543,Speaker,698,Positive,অনেক ভালো একটা জিনিস,duplicate of an earlier row
+ecb20546,Speaker,701,Positive,alhamdulillah,"same text, conflicting labels"
+ecb20551,Speaker,706,Positive,onek sundor,duplicate of an earlier row
+ecb20555,Speaker,710,Neutral,motamoti valo,"same text, conflicting labels"
+ecb20562,Speaker,717,Positive,this product is good,"same text, conflicting labels"
+ecb20578,Speaker,733,Positive,দারুন,duplicate of an earlier row
+ecb20581,Speaker,736,Positive,আলহামদুলিল্লাহ অনেক ভালো,duplicate of an earlier row
+ecb20588,Speaker,743,Positive,onk valo product,"same text, conflicting labels"
+ecb20590,Speaker,745,Positive,valo product,"same text, conflicting labels"
+ecb20591,Speaker,746,Positive,khub valo,duplicate of an earlier row
+ecb20614,Speaker,769,Positive,খুব ভালো প্রোডাক্ট,duplicate of an earlier row
+ecb20616,Speaker,771,Negative,একদম বাজে,duplicate of an earlier row
+ecb20617,Speaker,772,Positive,আলহামদুলিল্লাহ ভালো,duplicate of an earlier row
+ecb20618,Speaker,773,Positive,sound quality good,duplicate of an earlier row
+ecb20635,Speaker,790,Negative,cheap quality,duplicate of an earlier row
+ecb20677,Speaker,832,Positive,product ta valo,duplicate of an earlier row
+ecb20684,Speaker,839,Positive,happy with product,duplicate of an earlier row

@@ -1,0 +1,619 @@
+{
+  "source_file": "Product_Reviews_Main.xlsx",
+  "sheets": 19,
+  "rows_in_file": 20685,
+  "missing": {
+    "Reviews": 0,
+    "Sentiment": 0
+  },
+  "raw_label_values": {
+    "1": 13150,
+    "0": 4544,
+    "-1": 2991
+  },
+  "duplicate_groups": 588,
+  "rows_in_duplicate_groups": 2471,
+  "duplicate_groups_with_conflicting_labels": 157,
+  "rows_in_exact_duplicate_groups": 1565,
+  "steps": [
+    {
+      "step": "rows in the file",
+      "rows": 20685,
+      "labels": {
+        "Positive": 13150,
+        "Neutral": 4544,
+        "Negative": 2991
+      }
+    },
+    {
+      "step": "dropped: no Bangla or Latin letter",
+      "dropped": 41,
+      "rows": 20644,
+      "labels": {
+        "Positive": 13135,
+        "Neutral": 4519,
+        "Negative": 2990
+      }
+    },
+    {
+      "step": "dropped: every copy of a text with conflicting labels",
+      "dropped": 1159,
+      "rows": 19485,
+      "labels": {
+        "Positive": 12347,
+        "Neutral": 4183,
+        "Negative": 2955
+      }
+    },
+    {
+      "step": "dropped: later copies of a duplicated text",
+      "dropped": 881,
+      "rows": 18604,
+      "labels": {
+        "Positive": 11660,
+        "Neutral": 4068,
+        "Negative": 2876
+      }
+    }
+  ],
+  "dropped_by_reason": {
+    "same text, conflicting labels": 1159,
+    "duplicate of an earlier row": 881,
+    "no letters (emoji, digits or punctuation only)": 35,
+    "letters of another script only": 6
+  },
+  "rows_after_cleaning": 18604,
+  "label_counts": {
+    "Positive": 11660,
+    "Negative": 2876,
+    "Neutral": 4068
+  },
+  "script_counts": {
+    "Bangla": 6363,
+    "Mixed": 2240,
+    "English": 6507,
+    "Banglish": 3494
+  },
+  "labels_by_script": {
+    "Bangla": {
+      "Positive": 3797,
+      "Negative": 1117,
+      "Neutral": 1449
+    },
+    "Mixed": {
+      "Positive": 1328,
+      "Negative": 407,
+      "Neutral": 505
+    },
+    "English": {
+      "Positive": 4426,
+      "Negative": 807,
+      "Neutral": 1274
+    },
+    "Banglish": {
+      "Positive": 2109,
+      "Negative": 545,
+      "Neutral": 840
+    }
+  },
+  "script_rule": {
+    "english_words": 10000,
+    "banglish_words": 836,
+    "not_banglish_words": 368,
+    "banglish_endings": [
+      "chi",
+      "chhi",
+      "ci",
+      "si",
+      "lam",
+      "len",
+      "chilo",
+      "silo",
+      "cilo",
+      "che",
+      "chhe",
+      "cche",
+      "sse",
+      "cce",
+      "ben",
+      "bo",
+      "tesi",
+      "tese",
+      "chen",
+      "sen",
+      "gula",
+      "gulo"
+    ],
+    "min_stem": 3,
+    "min_banglish_share": 0.1,
+    "latin_only_reviews": 10001,
+    "latin_only_with_no_recognised_word": 68,
+    "latin_only_with_some_banglish_but_english": 46
+  },
+  "words_per_review": {
+    "min": 1,
+    "p25": 5.0,
+    "median": 9.0,
+    "mean": 14.0,
+    "p75": 17.0,
+    "p95": 42.0,
+    "max": 290
+  },
+  "words_per_review_by_label": {
+    "Positive": {
+      "min": 1,
+      "p25": 5.0,
+      "median": 9.0,
+      "mean": 13.85,
+      "p75": 16.0,
+      "p95": 41.0,
+      "max": 290
+    },
+    "Negative": {
+      "min": 1,
+      "p25": 6.0,
+      "median": 10.0,
+      "mean": 15.23,
+      "p75": 18.0,
+      "p95": 46.0,
+      "max": 189
+    },
+    "Neutral": {
+      "min": 1,
+      "p25": 5.0,
+      "median": 9.0,
+      "mean": 13.58,
+      "p75": 16.0,
+      "p95": 43.0,
+      "max": 206
+    }
+  },
+  "words_per_review_by_script": {
+    "Bangla": {
+      "min": 1,
+      "p25": 6.0,
+      "median": 9.0,
+      "mean": 13.33,
+      "p75": 16.0,
+      "p95": 37.0,
+      "max": 171
+    },
+    "Mixed": {
+      "min": 2,
+      "p25": 8.0,
+      "median": 15.0,
+      "mean": 24.39,
+      "p75": 31.0,
+      "p95": 75.0,
+      "max": 290
+    },
+    "English": {
+      "min": 1,
+      "p25": 5.0,
+      "median": 8.0,
+      "mean": 11.9,
+      "p75": 14.0,
+      "p95": 36.0,
+      "max": 206
+    },
+    "Banglish": {
+      "min": 1,
+      "p25": 5.0,
+      "median": 9.0,
+      "mean": 12.49,
+      "p75": 15.0,
+      "p95": 34.0,
+      "max": 140
+    }
+  },
+  "chars_per_review": {
+    "min": 2,
+    "p25": 32.0,
+    "median": 52.0,
+    "mean": 81.3,
+    "p75": 97.0,
+    "p95": 242.0,
+    "max": 1634
+  },
+  "reviews_under_3_words": 848,
+  "reviews_over_50_words": 635,
+  "with_emoji": 2199,
+  "emoji_tokens": 4910,
+  "with_emoji_by_script": {
+    "Bangla": 607,
+    "Mixed": 407,
+    "English": 667,
+    "Banglish": 518
+  },
+  "with_emoji_by_label": {
+    "Positive": 1606,
+    "Negative": 246,
+    "Neutral": 347
+  },
+  "with_negator_by_label_pct": {
+    "Positive": 10.7,
+    "Negative": 48.7,
+    "Neutral": 30.2
+  },
+  "with_contrast_word_by_label_pct": {
+    "Positive": 11.2,
+    "Negative": 18.7,
+    "Neutral": 28.1
+  },
+  "categories": {
+    "PowerBank": {
+      "rows_in_file": 692,
+      "kept": 630,
+      "Positive": 410,
+      "Negative": 92,
+      "Neutral": 128
+    },
+    "CellPhone": {
+      "rows_in_file": 967,
+      "kept": 884,
+      "Positive": 639,
+      "Negative": 76,
+      "Neutral": 169
+    },
+    "HDMI_Cable": {
+      "rows_in_file": 245,
+      "kept": 206,
+      "Positive": 167,
+      "Negative": 21,
+      "Neutral": 18
+    },
+    "Microphone": {
+      "rows_in_file": 921,
+      "kept": 844,
+      "Positive": 553,
+      "Negative": 148,
+      "Neutral": 143
+    },
+    "ChargingCable": {
+      "rows_in_file": 1596,
+      "kept": 1450,
+      "Positive": 839,
+      "Negative": 266,
+      "Neutral": 345
+    },
+    "ChargingAdapter": {
+      "rows_in_file": 2346,
+      "kept": 1880,
+      "Positive": 1127,
+      "Negative": 289,
+      "Neutral": 464
+    },
+    "SmartPhone": {
+      "rows_in_file": 150,
+      "kept": 133,
+      "Positive": 76,
+      "Negative": 38,
+      "Neutral": 19
+    },
+    "WebCam": {
+      "rows_in_file": 124,
+      "kept": 103,
+      "Positive": 62,
+      "Negative": 16,
+      "Neutral": 25
+    },
+    "SmartWatch": {
+      "rows_in_file": 396,
+      "kept": 330,
+      "Positive": 185,
+      "Negative": 37,
+      "Neutral": 108
+    },
+    "Mouse": {
+      "rows_in_file": 1944,
+      "kept": 1826,
+      "Positive": 1455,
+      "Negative": 80,
+      "Neutral": 291
+    },
+    "Router": {
+      "rows_in_file": 1510,
+      "kept": 1402,
+      "Positive": 936,
+      "Negative": 84,
+      "Neutral": 382
+    },
+    "Pendrive": {
+      "rows_in_file": 418,
+      "kept": 370,
+      "Positive": 247,
+      "Negative": 72,
+      "Neutral": 51
+    },
+    "MemoryCards": {
+      "rows_in_file": 142,
+      "kept": 119,
+      "Positive": 79,
+      "Negative": 19,
+      "Neutral": 21
+    },
+    "Keyboard": {
+      "rows_in_file": 1515,
+      "kept": 1396,
+      "Positive": 984,
+      "Negative": 145,
+      "Neutral": 267
+    },
+    "Earbuds": {
+      "rows_in_file": 3296,
+      "kept": 3098,
+      "Positive": 1705,
+      "Negative": 607,
+      "Neutral": 786
+    },
+    "Earphones": {
+      "rows_in_file": 2581,
+      "kept": 2342,
+      "Positive": 1235,
+      "Negative": 593,
+      "Neutral": 514
+    },
+    "Mini_Printer": {
+      "rows_in_file": 449,
+      "kept": 395,
+      "Positive": 274,
+      "Negative": 88,
+      "Neutral": 33
+    },
+    "CC_Camera": {
+      "rows_in_file": 554,
+      "kept": 476,
+      "Positive": 302,
+      "Negative": 73,
+      "Neutral": 101
+    },
+    "Speaker": {
+      "rows_in_file": 839,
+      "kept": 720,
+      "Positive": 385,
+      "Negative": 132,
+      "Neutral": 203
+    }
+  },
+  "model_input": {
+    "normalizer": {
+      "reviews": 18604,
+      "tokens": 306280,
+      "distinct_tokens": 21425,
+      "distinct_tokens_changed": 35,
+      "distinct_tokens_emptied_or_split": 0,
+      "distinct_tokens_checked_by_kind": {
+        "word": 21139,
+        "emoji": 263,
+        "punctuation": 23
+      },
+      "distinct_latin_tokens_checked": 11548
+    },
+    "max_length": 128,
+    "banglabert": {
+      "over_max_length": {
+        "Bangla": 9,
+        "Mixed": 92,
+        "English": 70,
+        "Banglish": 46
+      },
+      "subwords_per_review": {
+        "min": 3,
+        "p25": 11.0,
+        "median": 18.0,
+        "mean": 26.29,
+        "p75": 32.0,
+        "p95": 74.0,
+        "max": 439
+      },
+      "unk_share_of_subwords_pct": {
+        "Bangla": 0.68,
+        "Mixed": 0.69,
+        "English": 0.5,
+        "Banglish": 0.74
+      },
+      "word_tokens_with_unk_pct": {
+        "Bangla": 0.01,
+        "Mixed": 0.04,
+        "English": 0.02,
+        "Banglish": 0.01
+      },
+      "emoji_tokens_with_unk_pct": {
+        "Bangla": 55.09,
+        "Mixed": 55.19,
+        "English": 58.28,
+        "Banglish": 59.82
+      },
+      "punctuation_tokens_with_unk_pct": {
+        "Bangla": 0.0,
+        "Mixed": 0.0,
+        "English": 0.0,
+        "Banglish": 0.0
+      }
+    },
+    "xlmr": {
+      "over_max_length": {
+        "Bangla": 73,
+        "Mixed": 160,
+        "English": 27,
+        "Banglish": 28
+      },
+      "subwords_per_review": {
+        "min": 3,
+        "p25": 11.0,
+        "median": 18.0,
+        "mean": 27.75,
+        "p75": 33.0,
+        "p95": 80.0,
+        "max": 593
+      },
+      "unk_share_of_subwords_pct": {
+        "Bangla": 0.05,
+        "Mixed": 0.07,
+        "English": 0.06,
+        "Banglish": 0.16
+      },
+      "word_tokens_with_unk_pct": {
+        "Bangla": 0.0,
+        "Mixed": 0.01,
+        "English": 0.0,
+        "Banglish": 0.0
+      },
+      "emoji_tokens_with_unk_pct": {
+        "Bangla": 6.61,
+        "Mixed": 6.6,
+        "English": 5.26,
+        "Banglish": 10.65
+      },
+      "punctuation_tokens_with_unk_pct": {
+        "Bangla": 0.0,
+        "Mixed": 0.0,
+        "English": 0.0,
+        "Banglish": 0.0
+      }
+    },
+    "fit_both_encoders_whole": 18246
+  },
+  "split_sizes": {
+    "train": 13022,
+    "dev": 2791,
+    "test": 2791
+  },
+  "split_label_counts": {
+    "train": {
+      "Positive": 8162,
+      "Negative": 2012,
+      "Neutral": 2848
+    },
+    "dev": {
+      "Positive": 1749,
+      "Negative": 432,
+      "Neutral": 610
+    },
+    "test": {
+      "Positive": 1749,
+      "Negative": 432,
+      "Neutral": 610
+    }
+  },
+  "split_script_counts": {
+    "train": {
+      "Bangla": 4453,
+      "Mixed": 1568,
+      "English": 4555,
+      "Banglish": 2446
+    },
+    "dev": {
+      "Bangla": 955,
+      "Mixed": 336,
+      "English": 976,
+      "Banglish": 524
+    },
+    "test": {
+      "Bangla": 955,
+      "Mixed": 336,
+      "English": 976,
+      "Banglish": 524
+    }
+  },
+  "key_overlap_between_splits": {
+    "train_dev": 0,
+    "train_test": 0,
+    "dev_test": 0
+  },
+  "near_duplicates_test_train": {
+    "cosine_threshold": 0.9,
+    "how": "TF-IDF (sublinear tf) over lowercase words, punctuation and emoji left out, fitted on train and test",
+    "test_reviews_with_one": 79,
+    "share_of_test_pct": 2.8,
+    "same_label": 70,
+    "by_script": {
+      "Bangla": 13,
+      "Mixed": 1,
+      "English": 52,
+      "Banglish": 13
+    },
+    "removed": false
+  },
+  "annotation": {
+    "file": "annotation/ecombd_test1000.jsonl",
+    "quota": {
+      "Positive": 333,
+      "Negative": 333,
+      "Neutral": 334
+    },
+    "allocation_by_label_and_script": {
+      "Positive": {
+        "Bangla": 109,
+        "Mixed": 38,
+        "English": 126,
+        "Banglish": 60
+      },
+      "Negative": {
+        "Bangla": 130,
+        "Mixed": 47,
+        "English": 93,
+        "Banglish": 63
+      },
+      "Neutral": {
+        "Bangla": 119,
+        "Mixed": 42,
+        "English": 104,
+        "Banglish": 69
+      }
+    },
+    "test_reviews": 2791,
+    "test_reviews_that_do_not_fit_both_encoders": 58,
+    "label_counts": {
+      "Positive": 333,
+      "Negative": 333,
+      "Neutral": 334
+    },
+    "script_counts": {
+      "Bangla": 358,
+      "Mixed": 127,
+      "English": 323,
+      "Banglish": 192
+    },
+    "words_per_review": {
+      "min": 1,
+      "p25": 5.0,
+      "median": 9.0,
+      "mean": 12.51,
+      "p75": 16.0,
+      "p95": 35.0,
+      "max": 75
+    },
+    "with_emoji": 120,
+    "categories": {
+      "Earbuds": 196,
+      "Earphones": 129,
+      "ChargingAdapter": 101,
+      "ChargingCable": 91,
+      "Mouse": 87,
+      "Keyboard": 65,
+      "Router": 60,
+      "CellPhone": 47,
+      "Microphone": 46,
+      "Speaker": 44,
+      "PowerBank": 32,
+      "Mini_Printer": 20,
+      "SmartWatch": 19,
+      "CC_Camera": 18,
+      "Pendrive": 14,
+      "HDMI_Cable": 10,
+      "SmartPhone": 9,
+      "MemoryCards": 7,
+      "WebCam": 5
+    },
+    "near_duplicate_of_train": 24
+  },
+  "script_check": {
+    "file": "script_check.csv",
+    "rows": 200,
+    "predicted": {
+      "English": 138,
+      "Banglish": 62
+    }
+  }
+}
