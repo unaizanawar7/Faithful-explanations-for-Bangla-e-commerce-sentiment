@@ -17,7 +17,7 @@ The study asks four questions, each with one hypothesis that the results can con
 
 ## Data
 
-All training and evaluation uses the frozen `data/v1` split of BanglaEcomReviewCorpus v2; nothing is re-split after 14 December.
+All training and evaluation on the main corpus uses the frozen `data/v1` split of BanglaEcomReviewCorpus v2; nothing is re-split after 14 December. The second dataset has its own frozen split in `data/ecombd`, made on 16 December.
 
 | Set | Source | Size | Used for |
 | --- | --- | --- | --- |
@@ -26,9 +26,11 @@ All training and evaluation uses the frozen `data/v1` split of BanglaEcomReviewC
 | Test | Same | 1,301 | Accuracy and macro-F1 |
 | Pilot | Dev, stratified sample | 100 | Testing the guidelines; agreement of all four markers |
 | Annotation set | Test, stratified sample (347 Positive, 331 Negative, 322 Neutral) | 1,000 | Gold rationales; all faithfulness and plausibility results |
-| Second dataset | EComReviews-BD (DOI 10.17632/77dpfy4h9p.1, CC BY 4.0): Daraz reviews kept in Bangla, Banglish and English as written | 1,000 sampled by label and script | Faithfulness only, to test whether findings hold on native text and Banglish |
+| Second dataset | EComReviews-BD v1 (DOI 10.17632/77dpfy4h9p.1, CC BY 4.0): 20,685 Daraz reviews in 19 product categories, kept in Bangla, Banglish and English as written. After dropping 41 reviews with no Bangla or Latin letter, every copy of 157 texts with conflicting labels (1,159 reviews) and 881 repeat copies, 18,604 reviews are split 70/15/15 by label and script (13,022 / 2,791 / 2,791) | 1,000 test reviews (333 Positive, 333 Negative, 334 Neutral), split across scripts in proportion to each label’s test mix and drawn only from test reviews that both encoders read whole (128 subwords at most; 58 of 2,791 excluded) | Fine-tuning banglabert-ecombd and xlmr-ecombd; faithfulness only, to test whether findings hold on native text and Banglish |
 
 The audit found that Neutral reviews are mostly mixed (47% contain কিন্তু, তবে or a similar word, against about 1% elsewhere), that the main corpus has almost no Banglish (16 reviews with any English letters) and no emojis, and that part of it reads like machine translation from English. These shape the analysis breakdowns below.
+
+EComReviews-BD is 34% Bangla, 12% mixed, 35% English and 19% Banglish, and 12% of its reviews have an emoji. BanglaBERT reads 55–60% of emoji as `[UNK]` but under 0.05% of words. 2.8% of its test reviews have a train review at TF-IDF cosine 0.9 or more (main corpus 1.2%); they are kept.
 
 ## Models
 
@@ -42,6 +44,7 @@ Two fine-tuned encoders, one classical baseline and two LLMs are compared; Bangl
 | Qwen3-8B (open) | 4-bit on a free Kaggle T4, thinking mode off, greedy decoding; zero-shot and 3-shot (one example per label from train) | Deterministic |
 | One closed LLM through an API | Zero-shot, temperature 0, same prompt | Deterministic |
 | BanglaBERT 8-bit and 4-bit | bitsandbytes post-training quantization of each fine-tuned seed, following the quantization approach in the supervisor's 2025 CMES paper | 13, 42, 87 |
+| BanglaBERT and XLM-R on EComReviews-BD (banglabert-ecombd, xlmr-ecombd) | Same settings, trained and early-stopped on the data/ecombd splits | 42 |
 
 Every LLM answers in one JSON object: the label, the key words ranked by importance (copied exactly from the review), and a minimally edited review that would flip the label. Label probabilities come from the logits of the three label words; for the closed model, only its discrete answer is used.
 
@@ -94,7 +97,7 @@ Reviews that the adjudicator confirms as "label looks wrong" are left out of pla
 
 Every headline number comes with a 95% confidence interval, and every "A beats B" claim comes with a corrected significance test.
 
-- **Seeds:** encoder results are the mean and standard deviation over seeds 13, 42 and 87.
+- **Seeds:** encoder results are the mean and standard deviation over seeds 13, 42 and 87. On the second dataset, seed 42 only, so there is no standard deviation over seeds.
 - **Confidence intervals:** bootstrap over reviews, 1,000 resamples.
 - **Comparisons between methods:** paired permutation test on per-review scores (10,000 permutations), Holm correction across all comparisons, significance at 0.05.
 - **Faithfulness vs plausibility (RQ3):** Spearman correlation across reviews, per model and method.
@@ -116,19 +119,21 @@ All code follows these conventions so that every number in the paper traces back
 
 | Item | Convention |
 | --- | --- |
-| Input | `data/v1/splits/*.jsonl`; every model reads the `text` field, and `tokens[i]` is word *i* |
+| Input | `data/v1/splits/*.jsonl` or data/ecombd/splits/\*.jsonl (the same fields plus category), chosen by DATASET in notebooks 01 and 02; every model reads the `text` field, and `tokens[i]` is word *i* |
 | BanglaBERT input | Apply the BanglaBERT normalizer to each token, then join with spaces; assert the token count is unchanged |
 | Seeds | 13, 42 and 87 for training; 42 for LIME, SHAP and any sampling |
 | Predictions | `results/predictions/<model>_<seed>.jsonl`: id, predicted label, three probabilities |
 | Word scores | `results/attributions/<model>_<seed>_<method>_<review_set>.jsonl`: id, predicted label, one score per word |
 | Quantized BanglaBERT | `banglabert-8bit` and `banglabert-4bit` in every file pattern: each fine-tuned BanglaBERT seed, quantized by bitsandbytes as it loads in notebook 02, 8-bit as LLM.int8 (outlier threshold 6.0) and 4-bit as NF4 with float16 compute and no double quantization. Only the encoder's linear layers are quantized; the classifier head, embeddings and LayerNorms stay float32. Each quantized seed also gets test-set predictions and a log with accuracy, macro-F1 and model size in MB (2^20 bytes: weights, buffers and quantization scales). A diagnostic copy, `banglabert-8bit-weightonly`, keeps the 8-bit rounded weights but computes in float32 with no activation rounding, and is explained with Integrated Gradients only; it also gets test-set predictions and a log, and its model size is its float32 memory, because it holds each weight as float32 (the int8 value × its row's scale ÷ 127) |
+| Second dataset | scripts/prepare\_ecombd.py: prepare\_data.py’s cleaning and tokenization, plus three fixes for characters not in data/v1: U+FFFC becomes a space, an em dash becomes a spaced hyphen, and tokens made only of zero-width joiners are dropped. Models are banglabert-ecombd and xlmr-ecombd in every file pattern, and the review set is ecombd\_test1000 |
+| Script (second dataset) | Bangla: Bangla letters only. Mixed: Bangla and Latin letters; Bangla digits and the taka sign are not letters. A Latin-only review is Banglish if at least one of its words is Banglish and Banglish words make up at least 10% of its recognised words; otherwise it is English. A Banglish word is in scripts/lexicons/banglish.txt (836 words, built from the corpus’s Latin-only reviews), or is in no word list and ends in a Banglish verb or plural ending; an English word is one of wordfreq’s 10,000 most frequent English words (CC BY-SA 4.0); brands, tech terms, typos, taka/tk and vai/bhai count as neither (not\_banglish.txt). Its accuracy is measured by a hand check of 200 Latin-only reviews (data/ecombd/script\_check.csv) |
 | LLM outputs | `results/llm/<model>_<setting>.jsonl`: id, raw answer, parsed label, key words, counterfactual, parse status |
 | LLM honesty tests | `scripts/llm_honesty.py`. Every re-ask sends the same prompt with the changed review plus the forced answer prefix, and reads only the three label-word logits (one forward pass, no generation); the label tested is the argmax of those logits on the original review, read the same way. The key word ranked *r* of the *K* found in the review scores *K* − *r* + 1 at every occurrence, and words not named score 0. Words not named rank after the named ones in random order, with every metric averaged over the 5 random draws. The redaction test deletes the top 20% of the words (at least one), but no more words than were named. An answer that names no word of the review is left out of the redaction test and the AOPC; one without a counterfactual is left out of counterfactual success, and an edit identical to the review counts as a failure |
 | LLM test outputs | `results/llm/<model>_<setting>_honesty.jsonl`, one line per review; the AOPC rows in `results/faithfulness/<review_set>/<model>-<zeroshot or 3shot>.csv`, in the encoders' format with no seed; the counts of reviews each test left out (left\_out\_no\_review\_word and left\_out\_no\_counterfactual) go in the honesty log and in `results/metrics/llm_honesty_<review_set>.csv` |
 | Metrics | `results/metrics/<metric>.csv`, one row per model, seed and method |
 | Human marks | Excel marking workbooks, converted to Label Studio-style JSON by scripts/excel\_to\_labelstudio.py, in `annotations/pilot/` and `annotations/main/`; a 1 typed under word i marks word i |
 | Gold rationales | `annotations/gold/gold_rationales.jsonl`: id, word indices, flags, adjudication note |
-| Blinding | Word-level outputs for a review set (word scores, LLM answers and per-review scores) stay uncommitted and unopened until every marker and the adjudicator has finished that set; until then only summary tables are read |
+| Blinding | Word-level outputs for a review set (word scores, LLM answers and per-review scores) stay uncommitted and unopened until every marker and the adjudicator has finished that set; until then only summary tables are read. The second dataset has no markers, but its word-level outputs follow the same rule until the main round’s adjudication ends, because seeing the models’ chosen words could steer a marker or the adjudicator |
 | Notebooks | `notebooks/NN_name.ipynb`, run in order; GPU runs on Kaggle, with outputs copied back into `results/` |
 | Secrets | API keys live in a `.env` file that git ignores, never in code or notebooks |
 | Model weights | Stay on Kaggle or Drive and are never committed |
@@ -137,6 +142,7 @@ All code follows these conventions so that every number in the paper traces back
 
 | Date | Change | Reason |
 | --- | --- | --- |
+| 16 Dec 2026 | Second dataset prepared in data/ecombd: encoders fine-tuned on it with seed 42 only; its 1,000 reviews drawn from test reviews both encoders read whole; its word-level outputs follow the blinding rule | One seed keeps the extra runs small, as planned. A review over 128 subwords is cut, so some of its words could not be explained (58 of 2,791 test reviews). Seeing the models’ chosen words on similar reviews could steer the main round’s markers or adjudicator |
 | 15 Dec 2026 | Integrated Gradients gains a third rung: 50, then 200, then 500 steps, while the completeness error averages more than 5% of the score gap | In the pilot, 3 of 6 runs still failed at 200 steps (up to 13.4%). A check on 60 dev reviews outside the pilot found a numerical cause, not a bug: p(y) jumps from about 0.01 to 0.99 within a few percent of the path. 500 steps passed on every model tested, and word rankings were identical at 50, 200 and 500 steps (Spearman 1.00), so no faithfulness or plausibility metric changes |
 | 15 Dec 2026 | 8-bit BanglaBERT stays LLM.int8, and its Integrated Gradients completeness error is reported as a finding; a weight-only 8-bit copy of each seed is the diagnostic | LLM.int8 rounds activations in the forward pass while its gradients ignore the rounding, so the scores cannot add up to the output change at any step count (15.7% at 500 steps in the dev check); the weight-only copy passes (0.9%), which isolates the cause |
 | 15 Dec 2026 | Word-level outputs stay uncommitted and unopened until marking and adjudication of their review set end | Seeing a model's chosen words could steer a marker or the adjudicator |

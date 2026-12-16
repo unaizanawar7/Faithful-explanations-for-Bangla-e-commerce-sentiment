@@ -1,5 +1,5 @@
 # Banglish (Bangla written in Latin letters) words, for scripts/prepare_ecombd.py (English or Banglish rule).
-# Built by hand from EComReviews-BD's Latin-only reviews: every word of two or more letters that is not in
+# Built from EComReviews-BD's Latin-only reviews: every word of two or more letters that is not in
 # english_top10k.txt and occurs in at least 3 Latin-only reviews (1189 words) was judged Banglish or not; brands,
 # product and tech terms, English words and typos, abbreviations, Arabic phrases (alhamdulillah, inshallah), the
 # currency (taka, tk) and the address terms vai/bhai were left out (368 words).

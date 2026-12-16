@@ -568,7 +568,7 @@ BanglaBERT's normalizer, applied to each token on its own as in notebooks 01 and
 
 A Latin-only review is **Banglish** if at least one of its words is Banglish and Banglish words make up at least {int(100 * a['script_rule']['min_banglish_share'])}% of its words recognised as English or Banglish; otherwise it is **English**. Words are the lowercase runs of a to z.
 
-- A word is Banglish if it is in `scripts/lexicons/banglish.txt` ({a['script_rule']['banglish_words']:,} words, built by hand from this corpus, see its header), or if it is in none of the three word lists and ends in a Banglish verb or plural ending ({', '.join('-' + e for e in a['script_rule']['banglish_endings'])}) after at least {a['script_rule']['min_stem']} letters.
+- A word is Banglish if it is in `scripts/lexicons/banglish.txt` ({a['script_rule']['banglish_words']:,} words, built from this corpus, see its header), or if it is in none of the three word lists and ends in a Banglish verb or plural ending ({', '.join('-' + e for e in a['script_rule']['banglish_endings'])}) after at least {a['script_rule']['min_stem']} letters.
 - A word is English if it is in `scripts/lexicons/english_top10k.txt` (the {a['script_rule']['english_words']:,} most frequent English words in wordfreq 3.1.1) and not in the Banglish list.
 - Brands, tech terms, English typos, abbreviations, Arabic phrases (alhamdulillah), the currency (taka, tk) and the address terms vai and bhai count as neither (`scripts/lexicons/not_banglish.txt`, {a['script_rule']['not_banglish_words']:,} words).
 

@@ -107,7 +107,7 @@ BanglaBERT's normalizer, applied to each token on its own as in notebooks 01 and
 
 A Latin-only review is **Banglish** if at least one of its words is Banglish and Banglish words make up at least 10% of its words recognised as English or Banglish; otherwise it is **English**. Words are the lowercase runs of a to z.
 
-- A word is Banglish if it is in `scripts/lexicons/banglish.txt` (836 words, built by hand from this corpus, see its header), or if it is in none of the three word lists and ends in a Banglish verb or plural ending (-chi, -chhi, -ci, -si, -lam, -len, -chilo, -silo, -cilo, -che, -chhe, -cche, -sse, -cce, -ben, -bo, -tesi, -tese, -chen, -sen, -gula, -gulo) after at least 3 letters.
+- A word is Banglish if it is in `scripts/lexicons/banglish.txt` (836 words, built from this corpus, see its header), or if it is in none of the three word lists and ends in a Banglish verb or plural ending (-chi, -chhi, -ci, -si, -lam, -len, -chilo, -silo, -cilo, -che, -chhe, -cche, -sse, -cce, -ben, -bo, -tesi, -tese, -chen, -sen, -gula, -gulo) after at least 3 letters.
 - A word is English if it is in `scripts/lexicons/english_top10k.txt` (the 10,000 most frequent English words in wordfreq 3.1.1) and not in the Banglish list.
 - Brands, tech terms, English typos, abbreviations, Arabic phrases (alhamdulillah), the currency (taka, tk) and the address terms vai and bhai count as neither (`scripts/lexicons/not_banglish.txt`, 368 words).
 

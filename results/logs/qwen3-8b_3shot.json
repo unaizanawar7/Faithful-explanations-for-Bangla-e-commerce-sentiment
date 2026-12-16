@@ -1,0 +1,38 @@
+{
+  "model": "Qwen/Qwen3-8B",
+  "setting": "3shot",
+  "review_set": "annotate_test1000",
+  "n": 1000,
+  "shots": 3,
+  "parse_status": {
+    "ok": 1000,
+    "repaired": 0,
+    "failed": 0
+  },
+  "parse_rate": 1.0,
+  "accuracy": 0.844,
+  "accuracy_of_parsed": 0.844,
+  "accuracy_of_label_probabilities": 0.844,
+  "parsed_label_matches_probabilities": 1.0,
+  "key_words_kept_per_answer": 2.62,
+  "key_words_dropped": 200,
+  "with_counterfactual": 1000,
+  "hit_token_limit": 0,
+  "minutes": 141.6,
+  "quantization": "bitsandbytes NF4 4-bit, double quantization, float16 compute",
+  "settings": {
+    "thinking": false,
+    "greedy": true,
+    "max_new_tokens": 300,
+    "prefix": "{\"label\": \"",
+    "prompt": "docs/llm_prompt.md v1"
+  },
+  "gpu": "Tesla T4",
+  "versions": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "transformers": "5.20.2",
+    "bitsandbytes": "0.51.0",
+    "accelerate": "1.15.0"
+  }
+}
